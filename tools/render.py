@@ -41,6 +41,22 @@ def lint(v):
     return out
 
 
+# правило текста (STYLE.md): в сценариях, озвучке, подписях и заголовках нет длинного тире «—»; подписи и описания — без точки в конце
+CAPTION_KEYS = {'caption', 'captions', 'tiktok', 'desc', 'description', 'sub', 'subtitle', 'lead'}
+def copy_lint(art):
+    out = []
+    def walk(x, where, key=''):
+        if isinstance(x, str):
+            if '—' in x: out.append(f'{where}: длинное тире «—»: {x[:70]}')
+            if key in CAPTION_KEYS and x.rstrip().endswith('.') and not x.rstrip().endswith('..'): out.append(f'{where}: точка в конце подписи/описания: …{x.rstrip()[-40:]}')
+        elif isinstance(x, dict):
+            for k, v in x.items(): walk(v, f'{where}.{k}', k)
+        elif isinstance(x, (list, tuple)):
+            for i, v in enumerate(x): walk(v, f'{where}[{i}]', key)
+    walk({k: v for k, v in art.items() if k != 'i18n'}, 'статья')
+    return out
+
+
 def plan(art, lang):
     v = art['video3d']
     scenes = []
@@ -131,7 +147,7 @@ if __name__ == '__main__':
     opt = lambda k: args[args.index(k) + 1] if k in args else None
     for f in files:
         art = load(f)
-        for w in lint(art['video3d']): print('ВНИМАНИЕ:', os.path.basename(f), w)
+        for w in lint(art['video3d']) + copy_lint(art): print('ВНИМАНИЕ:', os.path.basename(f), w)
         if '--lint' in args: continue
         if '--stills' in args: asyncio.run(stills(art)); continue
         for lang in ([opt('--lang')] if opt('--lang') else art['video3d']['scenes'].keys()):
