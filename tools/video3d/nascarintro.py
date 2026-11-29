@@ -10,7 +10,7 @@ VIDEO = {
  "look": "cinema",
  "shots": [
   {"type": "chase", "follow": "stock", "fi": 7, "dist": 13, "dist2": 11, "h": 5.5, "h2": 4.5, "side": 0, "side2": 0, "look": 30, "drop": 10, "noCut": True, "act": {"type": "stockpack", "at": 0.02}},
-  {"type": "stage", "items": [{"o": "stock", "c": "#c27a2c", "s": 1.0}], "bg": "gold", "r": 11, "r2": 10, "h": 2.3, "h2": 2.8, "a0": -0.9, "a1": 0.3, "spin": 0.3, "ly": 0.9},
+  {"type": "stage", "items": [{"o": "stock", "c": "#c27a2c", "s": 1.0, "retro": True}], "bg": "gold", "r": 11, "r2": 10, "h": 2.3, "h2": 2.8, "a0": -0.9, "a1": 0.3, "spin": 0.3, "ly": 0.9},
   {"type": "chase", "follow": "stock", "fi": 7, "dist": 14, "dist2": 11, "h": 6, "h2": 5, "side": 2, "side2": -1.5, "look": 40, "drop": 10, "noCut": True, "act": {"type": "stockpack", "at": 0.3, "pass": 1}},
   {"type": "chase", "follow": "stock", "fi": 7, "dist": 12, "dist2": 10, "h": 5, "h2": 4.5, "side": -1.5, "side2": 1.5, "look": 35, "drop": 10, "noCut": True, "act": {"type": "stockpack", "at": 0.15, "pass": 3}},
   {"type": "stage", "items": [{"o": "trophy", "c": "#facc15", "s": 1.0}], "confetti": True, "bg": "gold", "r": 9, "r2": 8, "h": 2.2, "h2": 2.8, "a0": 0.8, "a1": -0.3, "spin": 0.3, "ly": 1.0},
