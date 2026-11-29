@@ -1691,12 +1691,12 @@ function makeCarHQ(color, tyreColor = TYRE.soft, k = 0, opt = {}) {
     add(hqRod([sx * inX, z > 0 ? 0.42 : 0.5, z + 0.05], [hx, r, z + 0.12], 0.013), carbon);
     add(new THREE.BoxGeometry(0.08, 0.26, 0.24), black, sx * (Math.abs(x) - w * 0.62), r, z, false);   /* тормозной воздуховод */
   }
-  /* наклейки LapRadar: понтоны, щитки заднего крыла, плавник, закрылок сзади */
+  /* наклейки LapRadar: понтоны, щитки заднего крыла, закрылок сзади */
   { const m = brandMat(['#f8fafc', '#ffffff', '#fde047', '#facc15', '#84cc16'].includes(String(color).toLowerCase()) ? 'dark' : 'light');
     for (const sx of [-1, 1]) {
       const d = add(new THREE.PlaneGeometry(0.6, 0.15), m, sx * 0.945, 0.47, 0.2, false); d.rotation.y = sx * Math.PI / 2; d.renderOrder = 2;
       const e = add(new THREE.PlaneGeometry(0.5, 0.125), brandMat('light'), sx * 0.782, 1.02, -2.45, false); e.rotation.y = sx * Math.PI / 2; e.renderOrder = 2;
-      const f = add(new THREE.PlaneGeometry(0.62, 0.15), m, sx * 0.011, 0.98, -1.35, false); f.rotation.y = sx * Math.PI / 2; f.rotation.z = sx * 0.12; f.renderOrder = 2; }
+      /* наклейку на плавнике убрали (29.11): плоскость входила в изогнутый капот, надпись выходила кривой и мерцала */ }
     const rw = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.2), brandMat('light')); rw.position.set(0, 0.054 - 0.81 * 0.025, -0.109 - 0.58 * 0.025); rw.rotation.set(-0.95, Math.PI, 0); rw.renderOrder = 2; rearFlap.add(rw); }
   /* мягкая тень под машиной */
   const blob = new THREE.Mesh(new THREE.PlaneGeometry(2.7, 6.4), new THREE.MeshBasicMaterial({ map: hqBlob(), transparent: true, depthWrite: false, color: '#000000', opacity: 0.8 })); blob.rotation.x = -Math.PI / 2; blob.position.set(0, 0.025, 0.1); g.add(blob);
