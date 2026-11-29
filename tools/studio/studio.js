@@ -559,7 +559,7 @@ function makePodium() {
 function stageItem(it) {
   if (it.o === 'f1') { const c = HQ ? makeCarHQ(it.c || '#3b82f6', TYRE.soft, 0, { a: it.a, p: it.p }) : makeCar(it.c || '#3b82f6'); return c.group; }
   if (it.o === 'stock') { const c = makeStock(it.c || '#facc15', it.n); c.group.visible = true; return c.group; }
-  if (it.o === 'bike') { const c = makeBike(it.c || '#ef4444'); c.group.visible = true; c.lean.rotation.z = it.lean ?? 0; return c.group; }
+  if (it.o === 'bike') { const c = HQ ? makeBikeHQ(it.c || '#ef4444', { a: it.a, w: it.w, p: it.p, n: it.n }) : makeBike(it.c || '#ef4444'); c.group.visible = true; c.lean.rotation.z = it.lean ?? 0; c.pose?.(c.lean.rotation.z); return c.group; }   /* HQ: детальный мотоцикл, c — цвет или палитра (BK_PAL) */
   if (it.o === 'brick') return makeBrickCar(it.kind || 'f1', it.c || '#3b82f6').group;
   if (it.o === 'trophy') return makeTrophy(it.c);
   if (it.o === 'vtrophy') return makeNeonTrophy(it);
@@ -694,7 +694,8 @@ function extendWorld(w, tr, toV) {
   }
   /* машина безопасности, мотоциклы, стоковые машины, механики */
   w.sc = HQ ? makeSCHQ() : makeSC(); scene.add(w.sc.group);
-  w.bikes = ['#ef4444', '#3b82f6', '#facc15', '#f3f4f6', '#22c55e', '#f97316', '#a855f7'].map(c => { const b = makeBike(c); scene.add(b.group); return b; });
+  w.bikes = HQ ? (HQO.bikes || BK_DEF).map((c, k) => { const o = typeof c === 'object' ? c : { c }, b = makeBikeHQ(o.c, { ...o, k }); scene.add(b.group); return b; })   /* HQ: детальные мотоциклы, VIDEO.hq.bikes — палитры/цвета по номерам */
+    : ['#ef4444', '#3b82f6', '#facc15', '#f3f4f6', '#22c55e', '#f97316', '#a855f7'].map(c => { const b = makeBike(c); scene.add(b.group); return b; });
   w.stock = ['#22c55e', '#f97316', '#a855f7'].map(c => { const b = makeStock(c); scene.add(b.group); return b; });
   /* пелетон NASCAR для act stockpack: свои машины с номерами */
   w.pack = [['#facc15', 5], ['#3b82f6', 20], ['#ef4444', 12], ['#f3f4f6', 24], ['#22c55e', 11], ['#f97316', 9], ['#a855f7', 45], ['#06b6d4', 8], ['#ec4899', 1], ['#111827', 3]]
@@ -958,7 +959,7 @@ function applyActs(shot, lt, T, dur) {
   w.sc.group.visible = !!ex.sc?.vis; if (ex.sc?.vis) { pose3(w.sc.group, ex.sc); const on = ex.sc.lights; w.sc.lights.forEach((l, i) => { l.visible = on; l.material.opacity = (Math.sin(lt * 14 + i * Math.PI) > 0) ? 1 : 0.15; }); }
   /* мотоциклы и стоковые машины */
   w.pack.forEach((b, k) => { const st = ex.pack?.[k]; b.group.visible = !!st; if (st) pose3(b.group, st); });
-  w.bikes.forEach((b, k) => { const st = ex.bikes?.[k]; b.group.visible = !!st; if (!st) return; pose3(b.group, st); const i = w.at(st.s).i; b.lean.rotation.z = clamp(w.curv[i] * 4, -0.75, 0.75); /* мотоцикл наклоняется внутрь поворота */ b.wheels.forEach(wh => wh.rotation.x = st.s / 0.36); });
+  w.bikes.forEach((b, k) => { const st = ex.bikes?.[k]; b.group.visible = !!st; if (!st) return; pose3(b.group, st); const i = w.at(st.s).i; b.lean.rotation.z = clamp(w.curv[i] * 4, -0.75, 0.75); /* мотоцикл наклоняется внутрь поворота */ b.wheels.forEach(wh => wh.rotation.x = st.s / 0.36); b.pose?.(b.lean.rotation.z); });
   w.stock.forEach((b, k) => { const st = ex.stock?.[k]; b.group.visible = !!st; if (st) pose3(b.group, st); });
   /* линия замера */
   w.det.visible = ex.det != null; if (w.det.visible) { const a = w.at(ex.det); w.det.position.copy(a.p).setY(a.p.y + 0.1); w.det.rotation.set(-Math.PI / 2, 0, Math.atan2(a.t.x, a.t.z) + Math.PI / 2); w.det.material.opacity = 0.6 + 0.35 * Math.sin(lt * 8); }
@@ -1733,6 +1734,269 @@ function makeSCHQ() {
   g.scale.setScalar(1.1); g.visible = false; return { group: g, lights, wheels, bar };
 }
 
+/* ---------- мотоцикл MotoGP (HQ): свой обтекатель и гонщик, без ливрей и логотипов команд ----------
+   Размеры как у настоящего прототипа: база 1,45 м, длина ~2,05 м, колёса 17" со сликами (весь мотоцикл ×1,2, как машины в студии ×1,15).
+   Ось +z — вперёд, +x — левый бок гонщика. API как у makeBike: { group, lean, wheels } + pose(rz) — гонщик свешивается внутрь поворота. */
+const BK_PAL = {   /* палитры «в цветах команд»: свой рисунок обтекателя, только цвета; c — основной, a — второй, w — акцент, p — рисунок */
+  rosso: { c: '#c8102e', a: '#f4f4f4', w: '#121316', p: 'band' },        /* красный + белый/чёрный */
+  nero: { c: '#141418', a: '#d4202c', w: '#7b3fe4', p: 'split' },         /* чёрный + красный/фиолетовый */
+  arancio: { c: '#ff6a00', a: '#121316', w: '#f4f4f4', p: 'band' },       /* оранжевый + чёрный/белый */
+  tricolore: { c: '#f4f4f4', a: '#d4202c', w: '#1f3fa8', p: 'stripe' },   /* белый + красный/синий */
+  blu: { c: '#0d1f63', a: '#4fb3ff', w: '#121316', p: 'band' },           /* тёмно-синий + голубой/чёрный */
+  giallo: { c: '#f5d000', a: '#121316', w: '#f4f4f4', p: 'split' },       /* жёлтый + чёрный */
+  azzurro: { c: '#7cc6f0', a: '#d4202c', w: '#f4f4f4', p: 'stripe' },     /* голубой + красный */
+};
+const BK_DEF = ['rosso', 'blu', 'arancio', 'tricolore', 'nero', 'azzurro', 'giallo'];   /* HQ: мотоциклы act motogp по умолчанию */
+const BK_NUM = [11, 27, 64, 8, 31, 55, 19];
+function bkPal(c, o = {}) {   /* c: ключ палитры или цвет (#rrggbb); o.a / o.w / o.p переопределяют */
+  const P = BK_PAL[c];
+  if (P) return { ...P, ...Object.fromEntries(Object.entries({ a: o.a, w: o.w, p: o.p }).filter(([, v]) => v)) };
+  const col = c || '#ef4444', lt = new THREE.Color(col).getHSL({}).l > 0.6;
+  return { c: col, a: o.a || ACCENT[col] || (lt ? '#121316' : '#f4f4f4'), w: o.w || (lt ? '#d4202c' : '#121316'), p: o.p || ['band', 'split', 'stripe'][Math.abs(CAR_COLORS.indexOf(col)) % 3] };
+}
+function bkLoft(secs, o = {}) {   /* secs: [z, w, ht, hb, y, n, x?] — суперэллипсы; u — по длине обвода от низа (0,25 — +x), v — по z (1 — перед); o.a0/a1 — открытая оболочка */
+  const M = o.M ?? 32, open = o.a1 != null, a0 = o.a0 ?? -Math.PI / 2, a1 = open ? o.a1 : a0 + Math.PI * 2, S = secs.length, pos = [], uv = [], idx = [], cen = [];
+  const zs = secs.map(s => s[0]), zmin = Math.min(...zs), zmax = Math.max(...zs);
+  secs.forEach(([z, w, ht, hb, y, n = 2.6, x = 0]) => { const e = 2 / n, row = [], acc = [0];
+    for (let k = 0; k <= M; k++) { const t = a0 + (a1 - a0) * k / M, c = Math.cos(t), s = Math.sin(t);
+      row.push([x + w * Math.sign(c) * Math.abs(c) ** e, y + (s >= 0 ? ht : hb) * Math.sign(s) * Math.abs(s) ** e, z]); }
+    for (let k = 1; k <= M; k++) acc.push(acc[k - 1] + Math.hypot(row[k][0] - row[k - 1][0], row[k][1] - row[k - 1][1]));
+    row.forEach(([px, py, pz], k) => { if (o.fn) [px, py, pz] = o.fn(px, py, pz); if (o.shear) pz += o.shear * (py - (o.sy ?? 0.5)); pos.push(px, py, pz); uv.push(acc[k] / (acc[M] || 1), (z - zmin) / ((zmax - zmin) || 1)); cen.push(x, y, z); }); });
+  const tri = (i, j, k, ox, oy, oz) => { const A = i * 3, B = j * 3, C = k * 3, ux = pos[B] - pos[A], uy = pos[B + 1] - pos[A + 1], uz = pos[B + 2] - pos[A + 2], vx = pos[C] - pos[A], vy = pos[C + 1] - pos[A + 1], vz = pos[C + 2] - pos[A + 2];
+    const nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx; if (nx * ox + ny * oy + nz * oz < 0) idx.push(i, k, j); else idx.push(i, j, k); };
+  for (let j = 0; j < S - 1; j++) for (let k = 0; k < M; k++) { const a = j * (M + 1) + k, b = a + M + 1, ox = pos[a * 3] - cen[a * 3] + pos[b * 3] - cen[b * 3], oy = pos[a * 3 + 1] - cen[a * 3 + 1] + pos[b * 3 + 1] - cen[b * 3 + 1];
+    tri(a, b, a + 1, ox, oy, 0); tri(a + 1, b, b + 1, ox, oy, 0); }
+  if (!open) for (const [j, dz] of [[0, Math.sign(secs[0][0] - secs[1][0])], [S - 1, Math.sign(secs[S - 1][0] - secs[S - 2][0])]]) {
+    const ci = pos.length / 3, [z, , , , y, , x = 0] = secs[j]; let sz = 0; for (let k = 0; k < M; k++) sz += pos[(j * (M + 1) + k) * 3 + 2]; pos.push(x, y, sz / M); uv.push(0.5, j ? 0 : 1);
+    for (let k = 0; k < M; k++) { const a = j * (M + 1) + k; tri(ci, a, a + 1, 0, 0, dz); } }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
+  if (!open) { const nr = g.attributes.normal; for (let j = 0; j < S; j++) { const a = j * (M + 1), b = a + M, v = new THREE.Vector3(nr.getX(a) + nr.getX(b), nr.getY(a) + nr.getY(b), nr.getZ(a) + nr.getZ(b)).normalize(); nr.setXYZ(a, v.x, v.y, v.z); nr.setXYZ(b, v.x, v.y, v.z); } }
+  return g;
+}
+function bkDecal(mesh, mat, cu, cv, w, h, axis, side = 1, nu = 14, nv = 6) {   /* наклейка, «натянутая» на поверхность: лучи на mesh, точки чуть над поверхностью (без мерцания) */
+  mesh.updateMatrixWorld(true); const rc = new THREE.Raycaster(), pos = [], uv = [], idx = [], o = new THREE.Vector3(), d = new THREE.Vector3();
+  for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) { const u = i / nu, v = j / nv;
+    if (axis === 'x') { o.set(side * 2, cv + (v - 0.5) * h, cu + (side > 0 ? 0.5 - u : u - 0.5) * w); d.set(-side, 0, 0); }
+    else { o.set(cu + (u - 0.5) * w, cv + (v - 0.5) * h, 3); d.set(0, 0, -1); }
+    rc.set(o, d); const hit = rc.intersectObject(mesh, false)[0]; if (!hit) return null;
+    const p = hit.point.addScaledVector(hit.face.normal, 0.0025); pos.push(p.x, p.y, p.z); uv.push(u, v); }
+  for (let j = 0; j < nv; j++) for (let i = 0; i < nu; i++) { const a = j * (nu + 1) + i; idx.push(a, a + 1, a + nu + 2, a, a + nu + 2, a + nu + 1); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
+  const m = new THREE.Mesh(g, mat); m.renderOrder = 2; return m;
+}
+const bkDecalMat = (map, lit = true) => lit ? new THREE.MeshPhysicalMaterial({ map, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, side: THREE.DoubleSide, roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.06 })
+  : Object.assign(new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, side: THREE.DoubleSide }), { toneMapped: true });
+function bkLivery(P, vents = false) {   /* холст: x — по обводу от низа (0,25 — левый бок, 0,5 — верх, 0,75 — правый), y — от носа (верх) к хвосту; рисунок зеркален */
+  const k = 'bk' + vents + JSON.stringify(P); if (_hqT[k]) return _hqT[k];
+  return (_hqT[k] = hqTex(1024, 512, (g, w, h) => {
+    g.fillStyle = P.c; g.fillRect(0, 0, w, h);
+    const quad = (u0, u1, u2, u3, col, y0 = 0, y1 = h) => { for (const m of [0, 1]) { const X = u => (m ? 1 - u : u) * w; g.fillStyle = col; g.beginPath(); g.moveTo(X(u0), y0); g.lineTo(X(u1), y0); g.lineTo(X(u3), y1); g.lineTo(X(u2), y1); g.fill(); } };
+    if (P.p === 'band') { quad(0.1, 0.19, 0.2, 0.33, P.w); quad(0.115, 0.175, 0.215, 0.315, P.a); }   /* диагональная полоса: к хвосту поднимается */
+    else if (P.p === 'split') { quad(0.05, 0.24, 0.05, 0.24, P.a); quad(0.235, 0.25, 0.235, 0.25, P.w); }   /* низ боков — второй цвет, тонкая линия акцента */
+    else { quad(0.2, 0.235, 0.2, 0.235, P.a); quad(0.245, 0.26, 0.245, 0.26, P.w); quad(0.33, 0.38, 0.3, 0.35, P.a, 0, h * 0.5); }   /* stripe: продольные полосы и стрелка на носу */
+    g.fillStyle = P.a; g.fillRect(w * 0.485, 0, w * 0.03, h);   /* полоса по хребту */
+    g.fillStyle = '#121317'; g.fillRect(0, 0, w * 0.04, h); g.fillRect(w * 0.96, 0, w * 0.04, h);   /* низ (брюхо) тёмный */
+    if (vents) for (const m of [0, 1]) { const X = u => (m ? 1 - u : u) * w;   /* боковина: вырез под радиатор спереди и жабры за ним */
+      g.fillStyle = '#0a0b0e'; g.beginPath(); g.moveTo(X(0.06), 0); g.lineTo(X(0.2), 0); g.lineTo(X(0.2), h * 0.1); g.lineTo(X(0.12), h * 0.3); g.lineTo(X(0.06), h * 0.34); g.fill();
+      for (let i = 0; i < 4; i++) { const y = h * (0.12 + i * 0.05); g.beginPath(); g.moveTo(X(0.215), y); g.lineTo(X(0.3 - i * 0.012), y + h * 0.015); g.lineTo(X(0.3 - i * 0.012), y + h * 0.03); g.lineTo(X(0.215), y + h * 0.02); g.fill(); } }
+  }, { rep: false }));
+}
+function bkLeather(P) { const k = 'bkl' + JSON.stringify(P); if (_hqT[k]) return _hqT[k];   /* комбинезон: основной цвет, боковые вставки, белые канты */
+  return (_hqT[k] = hqTex(512, 256, (g, w, h) => { g.fillStyle = P.c; g.fillRect(0, 0, w, h);
+    for (const u of [0.25, 0.75]) { g.fillStyle = P.a; g.fillRect(w * (u - 0.06), 0, w * 0.12, h); g.fillStyle = P.w; g.fillRect(w * (u - 0.072), 0, w * 0.012, h); g.fillRect(w * (u + 0.06), 0, w * 0.012, h); }
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,0.25)'); g.fillStyle = gr; g.fillRect(0, 0, w, h);   /* низ спины чуть темнее */ }, { rep: false })); }
+function bkCarbon() { return _hqT.bkc || (_hqT.bkc = hqTex(64, 64, (g, w, h) => { for (let y = 0; y < h; y += 8) for (let x = 0; x < w; x += 8) { const on = ((x + y) / 8) % 2;
+  const gr = on ? g.createLinearGradient(x, y, x + 8, y) : g.createLinearGradient(x, y, x, y + 8); gr.addColorStop(0, '#0e0f12'); gr.addColorStop(0.5, '#2a2c31'); gr.addColorStop(1, '#0e0f12'); g.fillStyle = gr; g.fillRect(x, y, 8, 8); } })); }
+function bkNumTex(n, fg, bg) { const k = 'bkn' + [n, fg, bg]; return _hqT[k] || (_hqT[k] = hqTex(256, 192, (g, w, h) => { g.clearRect(0, 0, w, h); g.fillStyle = bg; g.beginPath(); g.roundRect(8, 8, w - 16, h - 16, 36); g.fill();
+  g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; let fs = 150; do { g.font = `italic 900 ${fs}px Inter, sans-serif`; fs -= 4; } while (g.measureText(String(n)).width > w - 60);
+  g.fillText(String(n), w / 2, h / 2 + 8); }, { rep: false })); }
+function bkDiscTex() { return _hqT.bkd || (_hqT.bkd = hqTex(256, 256, (g, w, h) => { g.clearRect(0, 0, w, h); g.translate(w / 2, h / 2);
+  g.fillStyle = '#9da2aa'; g.beginPath(); g.arc(0, 0, 127, 0, 7); g.arc(0, 0, 86, 0, 7, true); g.fill(); g.fillStyle = 'rgba(40,42,48,0.9)';
+  for (let i = 0; i < 36; i++) { const a = i / 36 * Math.PI * 2, r = 100 + (i % 2) * 14; g.beginPath(); g.arc(Math.cos(a) * r, Math.sin(a) * r, 4.5, 0, 7); g.fill(); }
+  g.strokeStyle = 'rgba(255,255,255,0.12)'; for (let r = 90; r < 126; r += 5) { g.beginPath(); g.arc(0, 0, r, 0, 7); g.stroke(); } }, { rep: false })); }
+function bkHeatTex() { return _hqT.bkh || (_hqT.bkh = hqTex(256, 16, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, 0);
+  [[0, '#c49a52'], [0.12, '#7a4f8f'], [0.24, '#3e5f9c'], [0.4, '#9aa0a8'], [1, '#8e9298']].forEach(([o, c]) => gr.addColorStop(o, c)); g.fillStyle = gr; g.fillRect(0, 0, w, h); }, { rep: false })); }
+function bkLimb(prof, L, seg = 16) {   /* конечность: профиль [[t, r]] вдоль +y (0..L), закрытые полусферами концы; u — по кругу (0,25 — +x, наружу), v — вдоль */
+  const p = [], r0 = prof[0][1], r1 = prof[prof.length - 1][1];
+  for (let i = 0; i < 5; i++) { const f = -Math.PI / 2 + i / 5 * Math.PI / 2; p.push(new THREE.Vector2(Math.max(1e-4, r0 * Math.cos(f)), r0 * Math.sin(f))); }
+  prof.forEach(([t, r]) => p.push(new THREE.Vector2(r, t * L)));
+  for (let i = 1; i <= 5; i++) { const f = i / 5 * Math.PI / 2; p.push(new THREE.Vector2(Math.max(1e-4, r1 * Math.cos(f)), L + r1 * Math.sin(f))); }
+  return new THREE.LatheGeometry(p, seg);
+}
+const _bM = new THREE.Matrix4();
+function bkAimR(m, a, b, L, ref) {   /* как bkAim, но с поворотом вокруг оси: локальный +x смотрит в сторону ref (полоса комбинезона снаружи) */
+  const d = b.clone().sub(a), l = d.length(); d.multiplyScalar(1 / (l || 1)); let x = ref.clone().addScaledVector(d, -ref.dot(d)); if (x.lengthSq() < 1e-6) x.set(0, 0, 1).addScaledVector(d, -d.z); x.normalize();
+  const z = x.clone().cross(d); m.position.copy(a); m.quaternion.setFromRotationMatrix(_bM.makeBasis(x, d, z)); m.scale.set(1, l / L, 1); }
+function bkLimbTex(P, kind) { const k = 'bkt' + kind + JSON.stringify(P); if (_hqT[k]) return _hqT[k];   /* панели комбинезона на руках/ногах: основной цвет, вставка второго цвета снаружи, канты акцента */
+  return (_hqT[k] = hqTex(256, 128, (g, w, h) => { const base = kind === 'boot' ? '#141519' : P.c, ins = kind === 'boot' ? (P.c === '#141418' ? P.a : P.c) : P.a, pin = kind === 'boot' ? '#e8e8e8' : P.w;
+    g.fillStyle = base; g.fillRect(0, 0, w, h);
+    const band = kind === 'boot' ? [0.2, 0.3] : kind === 'leg' ? [0.19, 0.31] : [0.205, 0.295];
+    g.fillStyle = ins; g.fillRect(w * band[0], 0, w * (band[1] - band[0]), h); g.fillStyle = pin; g.fillRect(w * (band[0] - 0.015), 0, w * 0.012, h); g.fillRect(w * (band[1] + 0.003), 0, w * 0.012, h);
+    if (kind === 'arm') { const dk = '#' + new THREE.Color(base).multiplyScalar(0.6).getHexString(); g.fillStyle = dk; g.beginPath(); g.roundRect(w * 0.08, h * 0.66, w * 0.34, h * 0.28, 10); g.fill();   /* щитки плеча/локтя: тёмная накладка у начала сегмента */
+      g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 2; g.stroke(); }
+    if (kind === 'leg') { g.fillStyle = ins; g.fillRect(w * 0.6, 0, w * 0.3, h * 0.12); }   /* вставка на икре/бедре сзади */
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(0,0,0,0.12)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); }, { rep: false })); }
+const _bY = new THREE.Vector3(0, 1, 0);
+function bkAim(m, a, b, L) { const d = b.clone().sub(a), l = d.length(); m.position.copy(a); m.quaternion.setFromUnitVectors(_bY, d.multiplyScalar(1 / (l || 1))); m.scale.set(1, l / L, 1); }
+function bkIK(a, c, l1, l2, pole) {   /* два звена: где колено/локоть */
+  const d = c.clone().sub(a), L = clamp(d.length(), 1e-3, l1 + l2 - 1e-4); d.normalize();
+  const x = (l1 * l1 - l2 * l2 + L * L) / (2 * L), hh = Math.sqrt(Math.max(0, l1 * l1 - x * x)), pn = pole.clone().addScaledVector(d, -pole.dot(d)).normalize();
+  return a.clone().addScaledVector(d, x).addScaledVector(pn, hh);
+}
+function makeBikeHQ(color, opts = {}) {
+  const P = bkPal(color, opts), num = opts.n ?? BK_NUM[(opts.k ?? 0) % BK_NUM.length];
+  const g = new THREE.Group(), V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const pm = { roughness: 0.3, metalness: 0.15, clearcoat: 1, clearcoatRoughness: 0.05, envMapIntensity: 1.15 };
+  const live = new THREE.MeshPhysicalMaterial({ map: bkLivery(P), ...pm }), bodyM = new THREE.MeshPhysicalMaterial({ map: bkLivery(P, true), ...pm }), paint = new THREE.MeshPhysicalMaterial({ color: P.c, ...pm }), accent = new THREE.MeshPhysicalMaterial({ color: P.a, ...pm });
+  const ct = bkCarbon().clone(); ct.needsUpdate = true; ct.repeat.set(8, 8);
+  const carbon = new THREE.MeshPhysicalMaterial({ map: ct, color: '#ffffff', roughness: 0.32, metalness: 0.2, clearcoat: 1, clearcoatRoughness: 0.1, envMapIntensity: 0.9 });
+  const black = new THREE.MeshStandardMaterial({ color: '#0b0c0f', roughness: 0.55, metalness: 0.1 }), alu = new THREE.MeshStandardMaterial({ color: '#b4b9c1', roughness: 0.3, metalness: 0.85, envMapIntensity: 1.1 });
+  const gold = new THREE.MeshStandardMaterial({ color: '#c99a3c', roughness: 0.25, metalness: 0.9, envMapIntensity: 1.2 }), dkmet = new THREE.MeshStandardMaterial({ color: '#2b2e34', roughness: 0.35, metalness: 0.8, envMapIntensity: 1 });
+  const ti = new THREE.MeshStandardMaterial({ map: bkHeatTex(), color: '#ffffff', roughness: 0.3, metalness: 0.9, envMapIntensity: 1.2 });   /* титан с цветами побежалости у двигателя */
+  const add = (geo, m, x = 0, y = 0, z = 0, par = g, cast = true) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = cast; par.add(o); return o; };
+  /* ---- обтекатель: нос, боковины с брюхом, бак, хвост с сиденьем ---- */
+  const nose = add(bkLoft([[0.9, 0.035, 0.03, 0.045, 0.76, 2.2], [0.875, 0.1, 0.075, 0.085, 0.765, 2.4], [0.82, 0.165, 0.115, 0.115, 0.775, 2.6], [0.72, 0.215, 0.15, 0.135, 0.78, 2.8], [0.6, 0.235, 0.165, 0.145, 0.78, 3], [0.48, 0.24, 0.16, 0.15, 0.77, 3], [0.38, 0.22, 0.14, 0.14, 0.76, 3]]), live);
+  const side = add(bkLoft([[0.5, 0.1, 0.18, 0.22, 0.52, 2.6], [0.44, 0.2, 0.28, 0.33, 0.5, 3.4], [0.3, 0.235, 0.31, 0.37, 0.5, 3.8], [0.1, 0.24, 0.31, 0.38, 0.49, 4], [-0.08, 0.23, 0.29, 0.37, 0.48, 3.8], [-0.2, 0.2, 0.25, 0.33, 0.47, 3.4], [-0.27, 0.12, 0.18, 0.26, 0.46, 2.8]], { shear: 0.32, sy: 0.5, fn: (x, y, z) => [x * lerp(1, 0.62, clamp((0.42 - y) / 0.3)), y, z] }), bodyM);   /* брюхо уже боков */
+  add(bkLoft([[0.42, 0.11, 0.04, 0.05, 0.84, 2.4], [0.32, 0.16, 0.075, 0.08, 0.845, 2.8], [0.14, 0.18, 0.085, 0.1, 0.84, 3], [-0.06, 0.17, 0.05, 0.1, 0.82, 3], [-0.2, 0.13, 0.03, 0.08, 0.8, 2.6]]), live);   /* бак */
+  const tail = add(bkLoft([[-0.14, 0.13, 0.03, 0.09, 0.8, 3], [-0.25, 0.15, 0.055, 0.12, 0.8, 3.4], [-0.42, 0.155, 0.06, 0.14, 0.8, 3.6], [-0.53, 0.15, 0.13, 0.14, 0.81, 3.6], [-0.68, 0.13, 0.14, 0.13, 0.82, 3.4], [-0.84, 0.09, 0.11, 0.09, 0.84, 3], [-0.95, 0.045, 0.06, 0.05, 0.86, 2.6], [-1.0, 0.015, 0.02, 0.02, 0.87, 2.2]]), live);
+  add(bkLoft([[-0.19, 0.1, 0.012, 0.01, 0.852, 3], [-0.3, 0.125, 0.02, 0.01, 0.856, 3.4], [-0.46, 0.13, 0.022, 0.01, 0.86, 3.4], [-0.5, 0.12, 0.05, 0.01, 0.86, 3]]), black);   /* сиденье */
+  /* ветровое стекло: тонированный пузырь */
+  const glass = new THREE.MeshPhysicalMaterial({ color: '#1a2230', roughness: 0.04, metalness: 0.1, transparent: true, opacity: 0.55, depthWrite: false, side: THREE.DoubleSide, clearcoat: 1, envMapIntensity: 1.6 });
+  add(bkLoft([[0.85, 0.08, 0.025, 0, 0.845, 2.4], [0.76, 0.15, 0.075, 0, 0.865, 2.4], [0.64, 0.195, 0.14, 0, 0.875, 2.4], [0.52, 0.215, 0.19, 0, 0.88, 2.4], [0.43, 0.215, 0.215, 0, 0.885, 2.4]], { a0: 0, a1: Math.PI, M: 28 }), glass, 0, 0, 0, g, false).renderOrder = 1;
+  /* крылышки по бокам носа: две плоскости в рамке */
+  for (const sx of [-1, 1]) {
+    for (const [y, a] of [[0.705, 0.22], [0.655, 0.12]]) add(hqFoil(0.15, 0.16, a, 0.09), carbon, sx * 0.31, y, 0.75);
+    add(hqPlate([[0.77, 0.625], [0.765, 0.725], [0.63, 0.745], [0.6, 0.655]], 0.01), carbon, sx * 0.39, 0, 0);
+  }
+  /* рама (видна между боковиной и баком), двигатель, амортизатор */
+  for (const sx of [-1, 1]) add(hqPlate([[0.4, 0.77], [0.4, 0.71], [-0.26, 0.56], [-0.33, 0.62], [-0.28, 0.72]], 0.03), alu, sx * 0.17, 0, 0);
+  { const s = new THREE.Shape(); [[-0.05, 0.2], [-0.42, 0.22], [-0.46, 0.5], [-0.1, 0.6]].forEach((p, i) => i ? s.lineTo(...p) : s.moveTo(...p)); s.closePath();
+    const eg = new THREE.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2 }); eg.rotateY(-Math.PI / 2); eg.translate(0.11, 0, 0); add(eg, dkmet); }
+  { const pts = []; for (let i = 0; i <= 90; i++) { const t = i / 90, a = t * Math.PI * 2 * 7; pts.push(V(Math.cos(a) * 0.035, 0.4 + t * 0.2, -0.4 + Math.sin(a) * 0.035 + t * 0.06)); }
+    add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 180, 0.007, 5, false), new THREE.MeshStandardMaterial({ color: P.a === '#121316' ? '#d9dde3' : P.a, roughness: 0.35, metalness: 0.5 })); }
+  /* маятник, задний «ловец грязи», цепь */
+  for (const sx of [-1, 1]) add(hqPlate([[-0.28, 0.47], [-0.28, 0.35], [-0.72, 0.29], [-0.75, 0.315], [-0.72, 0.345], [-0.4, 0.47]], 0.035), sx > 0 ? alu : alu, sx * 0.14, 0, 0);
+  add(new THREE.BoxGeometry(0.25, 0.05, 0.07), alu, 0, 0.45, -0.36);
+  { const fs = V(0.14, 0.38, -0.22), rs = V(0.14, 0.315, -0.71), ch = new THREE.MeshStandardMaterial({ color: '#3a3c40', roughness: 0.45, metalness: 0.8 });
+    add(hqRod([fs.x, fs.y + 0.04, fs.z], [rs.x, rs.y + 0.1, rs.z], 0.008), ch); add(hqRod([fs.x, fs.y - 0.04, fs.z], [rs.x, rs.y - 0.1, rs.z], 0.008), ch);
+    const sp = add(new THREE.CylinderGeometry(0.045, 0.045, 0.02, 16), dkmet, fs.x, fs.y, fs.z); sp.rotation.z = Math.PI / 2; }
+  /* выхлоп: под хвостом справа, титан, срез назад */
+  { const path = new THREE.CatmullRomCurve3([V(-0.03, 0.2, 0.05), V(-0.06, 0.2, -0.22), V(-0.09, 0.36, -0.5), V(-0.08, 0.6, -0.84), V(-0.06, 0.69, -0.97)]);
+    add(new THREE.TubeGeometry(path, 48, 0.034, 12, false), ti);
+    const end = path.getPoint(1), dir = path.getTangent(1), can = add(new THREE.CylinderGeometry(0.05, 0.044, 0.18, 18, 1, true), ti, 0, 0, 0); can.position.copy(end).addScaledVector(dir, -0.08); can.quaternion.setFromUnitVectors(_bY, dir);
+    can.material = ti.clone(); can.material.side = THREE.DoubleSide; const lip = add(new THREE.CircleGeometry(0.044, 18), black, 0, 0, 0, g, false); lip.position.copy(end).addScaledVector(dir, 0.0); lip.lookAt(end.clone().add(dir)); }
+  /* подножки, рычаги */
+  for (const sx of [-1, 1]) { const pg = add(new THREE.CylinderGeometry(0.012, 0.012, 0.07, 8), alu, sx * 0.21, 0.37, -0.24); pg.rotation.z = Math.PI / 2;
+    add(hqPlate([[-0.17, 0.48], [-0.17, 0.33], [-0.31, 0.33], [-0.35, 0.45]], 0.012), carbon, sx * 0.175, 0, 0); }
+  /* ---- вилка, клипоны, тормоза ---- */
+  const fa = V(0, 0.3, 0.74), fd = V(0, Math.cos(0.42), -Math.sin(0.42)), fp = (l, x) => fa.clone().addScaledVector(fd, l).setX(x);
+  for (const sx of [-1, 1]) { const x = sx * 0.1;
+    add(hqRod(fp(-0.03, x).toArray(), fp(0.07, x).toArray(), 0.03), black); add(hqRod(fp(0.07, x).toArray(), fp(0.27, x).toArray(), 0.022), gold); add(hqRod(fp(0.27, x).toArray(), fp(0.62, x).toArray(), 0.031), dkmet);
+    const cal = add(new THREE.BoxGeometry(0.04, 0.11, 0.045), gold, sx * 0.07, 0.3 + 0.05, 0.74 - 0.135); cal.rotation.x = -0.35;
+    add(new THREE.BoxGeometry(0.03, 0.05, 0.03), gold, sx * 0.085, 0.3 + 0.02, 0.74 - 0.07);
+    /* клипон: от вилки наружу и назад, ручка, рычаг */
+    const c0 = V(sx * 0.11, 0.83, 0.48), c1 = V(sx * 0.29, 0.82, 0.43); add(hqRod(c0.toArray(), c1.toArray(), 0.014), dkmet);
+    add(hqRod(V(sx * 0.19, 0.825, 0.455).toArray(), c1.clone().add(V(sx * 0.02, 0, -0.006)).toArray(), 0.02), black);
+    add(hqRod(V(sx * 0.19, 0.835, 0.5).toArray(), V(sx * 0.31, 0.825, 0.49).toArray(), 0.006), alu);
+    add(hqRod(V(sx * 0.3, 0.83, 0.5).toArray(), V(sx * 0.34, 0.825, 0.47).toArray(), 0.012), carbon);   /* защита рычага */ }
+  add(new THREE.BoxGeometry(0.26, 0.03, 0.09), dkmet, 0, fp(0.6, 0).y, fp(0.6, 0).z);
+  { const mg = add(new THREE.CylinderGeometry(0.325, 0.325, 0.13, 24, 1, true, Math.PI * 0.1, Math.PI * 0.55), carbon, 0, 0.3, 0.74); mg.rotation.z = Math.PI / 2; mg.material = carbon.clone(); mg.material.side = THREE.DoubleSide; }
+  /* ---- колёса: слик с круглым профилем, полоса на боковине, кованый диск со спицами, диски тормозов ---- */
+  const rubber = new THREE.MeshStandardMaterial({ map: hqTyreTex(), color: '#ffffff', roughness: 0.78, envMapIntensity: 0.5 }), band = new THREE.MeshStandardMaterial({ color: opts.band || '#f4f4f4', roughness: 0.45 });
+  const rimM = new THREE.MeshStandardMaterial({ color: '#17181c', roughness: 0.32, metalness: 0.7, envMapIntensity: 1.1, side: THREE.DoubleSide }), rimLip = new THREE.MeshStandardMaterial({ color: P.a === '#121316' ? '#c9ced6' : P.a, roughness: 0.3, metalness: 0.5 });
+  const discM = new THREE.MeshStandardMaterial({ map: bkDiscTex(), transparent: true, alphaTest: 0.5, roughness: 0.35, metalness: 0.85, side: THREE.DoubleSide, envMapIntensity: 1.1 });
+  const wheel = (R, W, z, front) => { const wg = new THREE.Group(), rc = W * 0.55, rr = 0.216, ph = Math.asin(0.475 * W / rc), prof = [];
+    prof.push([rr, -0.42 * W]); for (let i = 0; i <= 16; i++) { const f = -ph + 2 * ph * i / 16; prof.push([R - rc + rc * Math.cos(f), rc * Math.sin(f)]); } prof.push([rr, 0.42 * W]);
+    const t = new THREE.Mesh(new THREE.LatheGeometry(prof.map(([r, y]) => new THREE.Vector2(r, y)), 56), rubber); t.rotation.z = Math.PI / 2; t.castShadow = true; wg.add(t);
+    for (const sd of [-1, 1]) { const b = new THREE.Mesh(new THREE.TorusGeometry(0.255, 0.005, 5, 48), band); b.rotation.y = Math.PI / 2; b.position.x = sd * (0.455 * W + 0.004); wg.add(b);
+      const lip = new THREE.Mesh(new THREE.TorusGeometry(rr - 0.004, 0.006, 5, 48), rimLip); lip.rotation.y = Math.PI / 2; lip.position.x = sd * 0.4 * W; wg.add(lip); }
+    const rp = [[rr, -0.4 * W], [0.205, -0.36 * W], [0.198, 0], [0.205, 0.36 * W], [rr, 0.4 * W]].map(([r, y]) => new THREE.Vector2(r, y)), rim = new THREE.Mesh(new THREE.LatheGeometry(rp, 48), rimM); rim.rotation.z = Math.PI / 2; wg.add(rim);
+    const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, W * 0.85, 14), rimM); hub.rotation.z = Math.PI / 2; wg.add(hub);
+    for (let i = 0; i < 5; i++) for (const dl of [-0.1, 0.1]) { const a = i / 5 * Math.PI * 2, a2 = a + dl;
+      const sp = new THREE.Mesh(hqRod([0, Math.cos(a) * 0.04, Math.sin(a) * 0.04], [0, Math.cos(a2) * 0.2, Math.sin(a2) * 0.2], 0.009), rimM); sp.scale.set(0.8, 1, 1); wg.add(sp); }
+    const discs = front ? [[0.068, 0.165, 0.11]] : [[-0.115, 0.11, 0.075]];
+    for (const [dx, ro] of discs) for (const sd of front ? [-1, 1] : [1]) { const dm = new THREE.Mesh(new THREE.CircleGeometry(ro, 48), discM); dm.rotation.y = Math.PI / 2; dm.position.x = sd * dx; wg.add(dm);
+      for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; wg.add(new THREE.Mesh(hqRod([sd * dx, Math.cos(a) * 0.04, Math.sin(a) * 0.04], [sd * dx, Math.cos(a) * ro * 0.7, Math.sin(a) * ro * 0.7], 0.008), dkmet)); } }
+    if (!front) { const s = new THREE.Shape(); for (let i = 0; i < 80; i++) { const a = i / 80 * Math.PI * 2, r = i % 2 ? 0.108 : 0.098; i ? s.lineTo(Math.cos(a) * r, Math.sin(a) * r) : s.moveTo(Math.cos(a) * r, Math.sin(a) * r); }
+      s.holes.push(new THREE.Path().absarc(0, 0, 0.05, 0, Math.PI * 2, true)); const sg = new THREE.ExtrudeGeometry(s, { depth: 0.006, bevelEnabled: false, curveSegments: 4 }); sg.rotateY(Math.PI / 2);
+      const spk = new THREE.Mesh(sg, alu); spk.position.x = 0.135; wg.add(spk); }
+    wg.position.set(0, R, z); g.add(wg); return wg; };
+  const wheels = [wheel(0.3, 0.125, 0.74, true), wheel(0.315, 0.2, -0.71, false)];
+  add(new THREE.BoxGeometry(0.035, 0.09, 0.045), gold, -0.115, 0.315 + 0.06, -0.71 - 0.07);   /* задний суппорт */
+  /* ---- наклейки: номер на носу и хвосте, воздухозаборник, LapRadar на боковине ---- */
+  const lightBody = new THREE.Color(P.c).getHSL({}).l > 0.6, numM = bkDecalMat(bkNumTex(num, lightBody ? '#f4f4f4' : '#111318', lightBody ? '#111318' : '#f4f4f4'));
+  const deco = (m) => { if (m) { m.castShadow = false; g.add(m); } };
+  deco(bkDecal(nose, numM, 0, 0.815, 0.13, 0.095, 'z'));
+  deco(bkDecal(nose, bkDecalMat(hqTex(128, 64, (c, w, h) => { c.clearRect(0, 0, w, h); c.fillStyle = '#050608'; c.beginPath(); c.ellipse(w / 2, h / 2, w / 2 - 3, h / 2 - 3, 0, 0, 7); c.fill(); }, { rep: false }), false), 0, 0.735, 0.09, 0.045, 'z'));
+  for (const sx of [-1, 1]) { deco(bkDecal(tail, numM, -0.7, 0.85, 0.2, 0.15, 'x', sx));
+    const bm = brandMat(lightBody ? 'dark' : 'light'); Object.assign(bm, { side: THREE.DoubleSide, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }); deco(bkDecal(side, bm, 0.06, 0.6, 0.3, 0.075, 'x', sx)); }
+  /* ---- гонщик: комбинезон в цветах мотоцикла (панели по палитре), горб, щитки на плечах и локтях, перчатки на ручках, ботинки со слайдерами, шлем с подбородком ---- */
+  const rider = new THREE.Group(); g.add(rider);
+  const lm = { roughness: 0.5, metalness: 0.05, clearcoat: 0.35, clearcoatRoughness: 0.3, envMapIntensity: 0.9 };
+  const lmat = (kind) => new THREE.MeshPhysicalMaterial({ map: bkLimbTex(P, kind), ...lm });
+  const leatherT = new THREE.MeshPhysicalMaterial({ map: bkLeather(P), ...lm }), leather = new THREE.MeshPhysicalMaterial({ color: P.c, ...lm }), leatherA = new THREE.MeshPhysicalMaterial({ color: P.a, ...lm });
+  const armT = lmat('arm'), legT = lmat('leg'), bootT = lmat('boot'), boot = new THREE.MeshPhysicalMaterial({ color: '#141519', roughness: 0.42, clearcoat: 0.5 });
+  const glove = new THREE.MeshPhysicalMaterial({ color: '#16171b', roughness: 0.55, clearcoat: 0.2 }), armour = new THREE.MeshPhysicalMaterial({ color: new THREE.Color(P.c).multiplyScalar(0.82), roughness: 0.32, clearcoat: 0.9 });   /* щитки: тёмный оттенок основного цвета, без белых «шаров» */
+  const puck = new THREE.MeshStandardMaterial({ color: '#3a3d44', roughness: 0.55 });
+  const torso = new THREE.Group(); rider.add(torso);
+  add(bkLoft([[-0.09, 0.1, 0.07, 0.07, 0, 2.4], [-0.03, 0.155, 0.105, 0.1, 0, 2.5], [0.06, 0.155, 0.11, 0.1, 0, 2.4], [0.16, 0.14, 0.105, 0.1, 0, 2.3], [0.27, 0.16, 0.115, 0.115, 0, 2.4],
+    [0.36, 0.18, 0.125, 0.13, 0, 2.5], [0.44, 0.19, 0.12, 0.115, 0, 2.7], [0.5, 0.15, 0.095, 0.085, 0, 2.5], [0.555, 0.08, 0.06, 0.06, 0, 2.2], [0.585, 0.05, 0.045, 0.045, 0, 2]]), leatherT, 0, 0, 0, torso);
+  add(bkLoft([[0.1, 0.03, 0.01, 0.01, 0.095, 2.2], [0.24, 0.075, 0.045, 0.02, 0.105, 2.4], [0.37, 0.09, 0.075, 0.02, 0.11, 2.4], [0.47, 0.075, 0.07, 0.02, 0.105, 2.4], [0.535, 0.03, 0.03, 0.01, 0.09, 2.2]]), leatherT, 0, 0, 0, torso);   /* аэро-горб, вросший в спину */
+  const helmet = new THREE.Group(); rider.add(helmet);
+  { const hc = P.c === '#f4f4f4' ? P.a : '#f4f4f4', hm = new THREE.MeshPhysicalMaterial({ color: hc, roughness: 0.2, clearcoat: 1, clearcoatRoughness: 0.03, envMapIntensity: 1.2 });
+    const sg = new THREE.SphereGeometry(0.136, 40, 24), sp0 = sg.attributes.position;   /* оболочка с подбородком: низ спереди вытянут вперёд-вниз */
+    for (let i = 0; i < sp0.count; i++) { const y = sp0.getY(i) / 0.136, z = sp0.getZ(i) / 0.136, k = Math.max(0, -y) * Math.max(0, z); sp0.setZ(i, sp0.getZ(i) + 0.045 * k); sp0.setY(i, sp0.getY(i) - 0.02 * k); }
+    sg.computeVertexNormals(); const sh = add(sg, hm, 0, 0, -0.005, helmet); sh.scale.set(1, 0.97, 1.17);
+    for (const [t0, tl, m] of [[0.55, 0.3, paint], [0.62, 0.12, accent]]) { const st = add(new THREE.SphereGeometry(0.1375, 32, 12, 0, Math.PI * 2, t0, tl), m, 0, 0, -0.005, helmet); st.scale.set(1, 0.97, 1.17); st.rotation.x = -0.9; }
+        const vis = add(new THREE.SphereGeometry(0.141, 32, 12, Math.PI / 2 - 1.2, 2.4, 0.92, 0.78), new THREE.MeshPhysicalMaterial({ color: '#0c1220', roughness: 0.05, metalness: 0.85, clearcoat: 1, iridescence: 0.35, iridescenceIOR: 1.5, envMapIntensity: 1.6 }), 0, 0, -0.005, helmet); vis.scale.set(1, 0.97, 1.17);
+    for (const sx of [-1, 1]) { const pv = add(new THREE.CylinderGeometry(0.016, 0.016, 0.01, 12), black, sx * 0.137, 0.005, 0.07, helmet); pv.rotation.z = Math.PI / 2; }   /* крепления визора */
+    const sp = add(new THREE.BoxGeometry(0.12, 0.024, 0.08), accent, 0, 0.11, -0.11, helmet); sp.rotation.x = 0.55; }
+  const seg = (prof, L, m) => { const o = add(bkLimb(prof, L), m, 0, 0, 0, rider); o.userData.L = L; return o; };
+  const neck = seg([[0, 0.05], [1, 0.05]], 0.12, leather);
+  const limbs = [-1, 1].map(sx => { const l = { sx,
+      ua: seg([[0, 0.063], [0.12, 0.069], [0.3, 0.066], [0.45, 0.058], [0.75, 0.053], [1, 0.044]], 0.3, armT), fa: seg([[0, 0.05], [0.12, 0.053], [0.25, 0.049], [0.5, 0.05], [0.8, 0.053], [1, 0.051]], 0.28, armT),
+      cf: seg([[0, 0.054], [1, 0.058]], 0.08, glove), gl: new THREE.Group(),
+      th: seg([[0, 0.095], [0.3, 0.093], [0.75, 0.072], [1, 0.062]], 0.43, legT), sh: seg([[0, 0.05], [0.12, 0.058], [0.32, 0.064], [0.65, 0.052], [1, 0.046]], 0.42, legT),
+      bt: seg([[0, 0.055], [0.6, 0.052], [1, 0.05]], 0.2, bootT), ft: seg([[0, 0.05], [0.5, 0.044], [1, 0.034]], 0.17, boot),
+      gt: add(new THREE.SphereGeometry(0.084, 16, 12), leather, 0, 0, 0, rider),
+      ka: add(new THREE.SphereGeometry(1, 16, 10), armour, 0, 0, 0, rider), sl: add(new THREE.CylinderGeometry(0.038, 0.042, 0.024, 16), puck, 0, 0, 0, rider),
+      ts: add(new THREE.BoxGeometry(0.018, 0.02, 0.045), new THREE.MeshStandardMaterial({ color: '#8c9098', roughness: 0.35, metalness: 0.8 }), 0, 0, 0, rider) };
+        l.ea = add(new THREE.SphereGeometry(1, 14, 10), armour, 0, 0, 0, rider);   /* щиток локтя: плоская накладка */
+    rider.add(l.gl); const gp = add(new THREE.CapsuleGeometry(0.034, 0.07, 4, 12), glove, 0, 0.004, 0.006, l.gl); gp.rotation.z = Math.PI / 2;   /* кулак на ручке */
+    const kb = add(new THREE.BoxGeometry(0.075, 0.022, 0.04), armour, 0, 0.035, 0.022, l.gl); kb.rotation.x = -0.5;   /* щиток на костяшках */
+    add(new THREE.BoxGeometry(0.03, 0.04, 0.05), glove, sx * -0.045, 0.02, -0.03, l.gl);   /* большой палец/запястье */
+    return l; });
+  const lean = new THREE.Group(); lean.add(g); g.scale.setScalar(1.2); const root = new THREE.Group(); root.add(lean); root.visible = false;
+  const blob = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 2.6), new THREE.MeshBasicMaterial({ map: hqBlob(), transparent: true, depthWrite: false, color: '#000000', opacity: 0.75 })); blob.rotation.x = -Math.PI / 2; blob.position.y = 0.02; root.add(blob);
+  const X0 = V(1, 0, 0), mt = new THREE.Matrix4();
+  const pose = (rz = 0) => {
+    const f = clamp(Math.abs(rz) / 0.5), s = rz > 0 ? -1 : 1, rc = 0.09 * 1.2;
+    g.position.set(rc * Math.sin(rz), rc * (Math.cos(rz) - 1), 0);   /* круглый профиль шины: в наклоне катимся по боковине */
+    blob.position.x = -Math.sin(rz) * 0.5; blob.scale.x = 1 + Math.abs(Math.sin(rz)) * 0.8;
+    const Pv = V(s * 0.12 * f, 0.95 + 0.06 * f, -0.36 + 0.02 * f), Cv = V(s * 0.17 * f, 1.0 + 0.13 * f, 0.06 - 0.02 * f), Z = Cv.clone().sub(Pv).normalize();
+    const X = V(Math.cos(0.3 * f), -s * Math.sin(0.3 * f), 0), Y = Z.clone().cross(X).normalize(); X.copy(Y.clone().cross(Z)).normalize();
+    torso.position.copy(Pv); torso.quaternion.setFromRotationMatrix(mt.makeBasis(X, Y, Z));
+    const at = (x, y, z) => Pv.clone().addScaledVector(X, x).addScaledVector(Y, y).addScaledVector(Z, z);
+    const nk = at(0, 0.01, 0.53), hd = nk.clone().add(V(s * 0.05 * f, 0.06, 0.12));
+    bkAim(neck, nk, hd, 0.12); helmet.position.copy(hd); helmet.rotation.set(-0.12, s * 0.3 * f, -rz * 0.55 - s * 0.2 * f, 'YXZ');
+    for (const l of limbs) { const sx = l.sx, inn = f * (sx === s ? 1 : 0), O = V(sx, 0, 0);
+      const S = at(sx * 0.175, -0.01, 0.43), G = V(sx * 0.26, 0.825, 0.44), E = bkIK(S, G, 0.3, 0.28, V(sx * (1 - 0.2 * inn), -0.7 + 0.2 * inn, -0.3 - 0.1 * inn));
+      bkAimR(l.ua, S, E, 0.3, O); bkAimR(l.fa, E, G, 0.28, O); const eo = E.clone().sub(S).normalize().add(E.clone().sub(G).normalize()).normalize();
+      l.ea.position.copy(E).addScaledVector(eo, 0.035); l.ea.quaternion.setFromUnitVectors(_bY, eo); l.ea.scale.set(0.042, 0.012, 0.05); bkAimR(l.cf, G.clone().lerp(E, 0.3), G, 0.08, O);
+      l.gl.position.copy(G); l.gl.rotation.set(0, sx * 0.27, 0);
+      const H = at(sx * 0.1, -0.02, 0), peg = V(sx * 0.21, 0.375, -0.235), A = V(sx * (0.19 + 0.05 * inn), 0.45, -0.33);
+      const K = bkIK(H, A, 0.43, 0.42, V(sx * (0.3 + 1.1 * inn), -0.1 - 0.5 * inn, 1 - 0.3 * inn)), Ks = K.clone().lerp(A, 0.5), toe = peg.clone().add(V(0, 0.01, 0.08));
+      const out = K.clone().sub(H.clone().lerp(A, 0.5)).normalize().multiplyScalar(0.5).add(V(sx, -0.25 * inn, 0)).normalize();
+      bkAimR(l.th, H, K, 0.43, out); l.gt.position.copy(H); bkAimR(l.sh, K, A, 0.42, out); bkAimR(l.bt, Ks, A, 0.2, O); bkAimR(l.ft, A, toe, 0.17, O);
+      const fr = K.clone().sub(H).normalize().add(A.clone().sub(K).normalize().negate()).normalize();   /* «перёд» колена */
+      l.ka.position.copy(K).addScaledVector(fr, 0.05); l.ka.quaternion.setFromUnitVectors(_bY, fr); l.ka.scale.set(0.05, 0.014, 0.058);
+      l.sl.position.copy(K).addScaledVector(out, 0.066); l.sl.quaternion.setFromUnitVectors(_bY, out);
+      l.ts.position.copy(toe).add(V(sx * 0.036, -0.004, -0.02)); }
+  };
+  pose(0);
+  return { group: root, lean, wheels, pose, hq: true };
+}
+
 /* ---------- Sphere в HQ: ярче (bloom), свои картинки на экране, лицом к камере ---------- */
 function hqSphereShow(g, o, lt, W2, H2) {
   const cx = W2 / 2, cy = H2 * (o.y ?? 0.52), c = o.c || ['#1d4ed8', '#5b9bff', '#ffffff'], k = back(lt / 0.8) * (o.s ?? 1);   /* s — размер картинки, y — высота центра (0,5 — экватор) */
@@ -1792,7 +2056,7 @@ function hqFrame(shot, lt, cam) {
 
 /* ---------- новые камеры: низкий проезд сбоку, вид из кокпита через halo, пролёт мимо камеры, облёт машины ---------- */
 function hqCamera(cam, shot, u, T, sc, lt) {
-  const w = world, e = ease(u), c = w.cars[shot.car ?? 0], st = (shot.follow === 'sc' && w.lastEx?.sc?.vis && w.lastEx.sc) || c.st || trackPose(c.s0 + c.v * T, 0), L2 = (a, b, d) => lerp(shot[a] ?? d, shot[b] ?? shot[a] ?? d, e);
+  const w = world, e = ease(u), c = w.cars[shot.car ?? 0], st = (shot.follow === 'sc' && w.lastEx?.sc?.vis && w.lastEx.sc) || (shot.follow === 'bike' && w.lastEx?.bikes?.[shot.fi ?? 1]) || c.st || trackPose(c.s0 + c.v * T, 0), L2 = (a, b, d) => lerp(shot[a] ?? d, shot[b] ?? shot[a] ?? d, e);
   let dir = st.dir; if (Number.isFinite(st.s)) { const p0 = w.at(st.s - 10).p, p1 = w.at(st.s + 6).p; dir = p1.clone().sub(p0).setY(0); dir = dir.lengthSq() > 1 ? dir.normalize() : st.dir; }
   const nn = new THREE.Vector3(-dir.z, 0, dir.x);
   if (shot.type === 'side') {   /* низкая камера едет рядом с машиной: side — сбоку (м), fw — вперёд/назад, h — высота */
