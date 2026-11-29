@@ -1,0 +1,22 @@
+name: Publish finished part
+# Срочная публикация: забрать уже готовые артефакты одного ролика из идущего прогона render.yml
+# и положить в ветку renders, не дожидаясь остальных роликов (сайт заберёт их через минуту).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: 'ID прогона render.yml', required: true }
+      pattern: { description: 'Шаблон артефактов, напр. r-qatarrace-*', required: true }
+permissions: { contents: write, actions: read }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { run-id: '${{ inputs.run_id }}', github-token: '${{ github.token }}', pattern: '${{ inputs.pattern }}', path: parts, merge-multiple: true }
+      - name: Add to renders
+        run: |
+          ls -la parts
+          git clone -q --depth 1 -b renders "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out
+          cp parts/* out/
+          cd out && git config user.name DavidOlegovich && git config user.email DavidOlegovich@users.noreply.github.com
+          git add -A && git commit -qm "partial: ${{ inputs.pattern }} from run ${{ inputs.run_id }}" && git push -q origin renders
