@@ -1,0 +1,117 @@
+{
+ "slug": "qatar-gp-2026-race",
+ "date": "2026-11-29",
+ "tags": [
+  "f1",
+  "qatar",
+  "race"
+ ],
+ "cover": {
+  "kind": "bg",
+  "src": "public/img/articles/3d/qatar-gp-2026-race-cover.jpg"
+ },
+ "i18n": {
+  "ru": {
+   "title": "Итоги гонки в Катаре: Антонелли выиграл, Расселла подвёл пенопласт",
+   "lead": "Кими Антонелли выиграл Гран-при Катара, Джордж Расселл финишировал вторым, Оскар Пиастри третьим. Расселл вёл гонку с поула, но застрявший под днищем кусок пенопласта стоил ему победы. Ниже итоги, ключевые моменты и сходы",
+   "body": [
+    "## Антонелли победил, Расселл второй",
+    "Антонелли уже выиграл чемпионский титул, а в Катаре добавил к нему победу. Расселл вёл гонку с поула, но Антонелли вышел вперёд после пит-стопов и удержал лидерство до финиша. Третьим стал Пиастри.",
+    "![Болид Mercedes на ночном Лусаиле](/img/articles/3d/qatar-gp-2026-race-win.jpg)",
+    "## Что случилось с Расселлом",
+    "Под днищем машины Расселла застрял обломок пенопласта. Механики пытались убрать его на пит-стопе, остановка вышла долгой, и Антонелли оказался впереди. Расселл финишировал вторым.",
+    "## Топ-10 и борьба позади",
+    "Четвёртым финишировал Макс Ферстаппен, пятым Ландо Норрис, который стартовал третьим. Затем Льюис Хэмилтон шестой, Шарль Леклер седьмой, Исак Хаджар восьмой, Лиам Лоусон девятый и Габриэл Бортолето десятый.",
+    "![Оранжевый болид на трассе в Катаре](/img/articles/3d/qatar-gp-2026-race-mclaren.jpg)",
+    "## Сходы",
+    "Не финишировали Фернандо Алонсо из-за проблемы с батареей, Лэнс Стролл из-за боли в спине и Арвид Линдблад из-за гидравлики.",
+    "Порядок финиша основан на официальном тайминге F1, классификация FIA ещё может измениться из-за штрафов. Впереди финальный этап в Абу-Даби. Во сколько он начнётся по вашему времени, смотрите на ЛапРадар"
+   ]
+  },
+  "en": {
+   "title": "Qatar GP race result: Antonelli wins, polystyrene costs Russell",
+   "lead": "Kimi Antonelli won the Qatar Grand Prix, with George Russell second and Oscar Piastri third. Russell led from pole, but a chunk of polystyrene stuck under his car cost him the win. Here are the result, the key moments and the retirements",
+   "body": [
+    "## Antonelli wins, Russell second",
+    "Antonelli had already won the title and added a victory in Qatar. Russell led from pole, but Antonelli got ahead after the pit stops and held the lead to the finish. Piastri took third.",
+    "![A Mercedes-style car at night in Lusail](/img/articles/3d/qatar-gp-2026-race-win.jpg)",
+    "## What happened to Russell",
+    "A piece of polystyrene lodged under Russell's car. The crew tried to remove it at his pit stop, the stop took a long time and Antonelli came out ahead. Russell finished second.",
+    "## The top ten and the fight behind",
+    "Max Verstappen finished fourth and Lando Norris fifth, having started third. Lewis Hamilton was sixth, Charles Leclerc seventh, Isack Hadjar eighth, Liam Lawson ninth and Gabriel Bortoleto tenth.",
+    "![An orange car on the Qatar circuit](/img/articles/3d/qatar-gp-2026-race-mclaren.jpg)",
+    "## Retirements",
+    "Fernando Alonso retired with a battery problem, Lance Stroll with back pain and Arvid Lindblad with a hydraulic issue.",
+    "The finishing order is based on official F1 timing, and the FIA classification may still change because of penalties. The Abu Dhabi finale is next. Check the start time in your own time zone on LapRadar"
+   ]
+  },
+  "es": {
+   "title": "Resultado del GP de Catar: gana Antonelli, el poliestireno le cuesta la victoria a Russell",
+   "lead": "Kimi Antonelli ganó el Gran Premio de Catar, con George Russell segundo y Oscar Piastri tercero. Russell lideró desde la pole, pero un trozo de poliestireno atascado bajo su coche le costó la victoria. Aquí tienes el resultado, los momentos clave y los abandonos",
+   "body": [
+    "## Antonelli gana y Russell es segundo",
+    "Antonelli ya había ganado el título y sumó una victoria en Catar. Russell lideró desde la pole, pero Antonelli pasó delante tras las paradas y mantuvo el liderato hasta el final. Piastri fue tercero.",
+    "![Un coche al estilo Mercedes de noche en Lusail](/img/articles/3d/qatar-gp-2026-race-win.jpg)",
+    "## Qué le pasó a Russell",
+    "Un trozo de poliestireno se quedó atascado bajo el coche de Russell. El equipo intentó quitarlo en la parada, la parada se alargó y Antonelli salió por delante. Russell terminó segundo.",
+    "## El top 10 y la lucha de atrás",
+    "Max Verstappen fue cuarto y Lando Norris quinto, tras salir tercero. Lewis Hamilton fue sexto, Charles Leclerc séptimo, Isack Hadjar octavo, Liam Lawson noveno y Gabriel Bortoleto décimo.",
+    "![Un coche naranja en el circuito de Catar](/img/articles/3d/qatar-gp-2026-race-mclaren.jpg)",
+    "## Abandonos",
+    "Fernando Alonso abandonó por un problema de batería, Lance Stroll por dolor de espalda y Arvid Lindblad por un fallo hidráulico.",
+    "El orden de llegada se basa en el cronometraje oficial de F1 y la clasificación de la FIA aún puede cambiar por sanciones. La final en Abu Dabi es lo siguiente. Consulta la hora en tu zona horaria en LapRadar"
+   ]
+  },
+  "pt": {
+   "title": "Resultado do GP do Catar: Antonelli vence e o isopor custa a vitória a Russell",
+   "lead": "Kimi Antonelli venceu o GP do Catar, com George Russell em segundo e Oscar Piastri em terceiro. Russell liderou desde a pole, mas um pedaço de isopor preso sob o carro lhe custou a vitória. Veja o resultado, os momentos-chave e os abandonos",
+   "body": [
+    "## Antonelli vence e Russell é segundo",
+    "Antonelli já era campeão e somou uma vitória no Catar. Russell liderou desde a pole, mas Antonelli passou à frente depois dos pit stops e manteve a liderança até o fim. Piastri foi terceiro.",
+    "![Um carro ao estilo Mercedes à noite em Lusail](/img/articles/3d/qatar-gp-2026-race-win.jpg)",
+    "## O que aconteceu com Russell",
+    "Um pedaço de isopor ficou preso sob o carro de Russell. A equipe tentou tirá-lo no pit stop, a parada demorou e Antonelli saiu na frente. Russell terminou em segundo.",
+    "## O top 10 e a briga lá atrás",
+    "Max Verstappen foi quarto e Lando Norris quinto, depois de largar em terceiro. Lewis Hamilton foi sexto, Charles Leclerc sétimo, Isack Hadjar oitavo, Liam Lawson nono e Gabriel Bortoleto décimo.",
+    "![Um carro laranja na pista do Catar](/img/articles/3d/qatar-gp-2026-race-mclaren.jpg)",
+    "## Abandonos",
+    "Fernando Alonso abandonou por problema na bateria, Lance Stroll por dor nas costas e Arvid Lindblad por falha hidráulica.",
+    "A ordem de chegada se baseia na cronometragem oficial da F1 e a classificação da FIA ainda pode mudar por punições. A decisão em Abu Dhabi é a próxima. Veja o horário no seu fuso horário no LapRadar"
+   ]
+  },
+  "de": {
+   "title": "Rennergebnis Katar: Antonelli gewinnt, Styropor kostet Russell den Sieg",
+   "lead": "Kimi Antonelli hat den Großen Preis von Katar gewonnen, George Russell wurde Zweiter, Oscar Piastri Dritter. Russell führte von der Pole aus, doch ein unter dem Auto festsitzendes Stück Styropor kostete ihn den Sieg. Hier Ergebnis, Schlüsselmomente und Ausfälle",
+   "body": [
+    "## Antonelli gewinnt, Russell Zweiter",
+    "Antonelli hatte den Titel schon sicher und legte in Katar einen Sieg nach. Russell führte von der Pole aus, doch Antonelli kam nach den Boxenstopps vorbei und behielt die Führung bis ins Ziel. Piastri wurde Dritter.",
+    "![Ein Wagen im Mercedes-Stil bei Nacht in Lusail](/img/articles/3d/qatar-gp-2026-race-win.jpg)",
+    "## Was mit Russell passierte",
+    "Ein Stück Styropor blieb unter Russells Auto hängen. Das Team versuchte es beim Boxenstopp zu entfernen, der Stopp dauerte lange und Antonelli kam vor ihm heraus. Russell wurde Zweiter.",
+    "## Die Top 10 und der Kampf dahinter",
+    "Max Verstappen wurde Vierter und Lando Norris Fünfter, der von Platz drei gestartet war. Lewis Hamilton wurde Sechster, Charles Leclerc Siebter, Isack Hadjar Achter, Liam Lawson Neunter und Gabriel Bortoleto Zehnter.",
+    "![Ein oranger Wagen auf der Strecke in Katar](/img/articles/3d/qatar-gp-2026-race-mclaren.jpg)",
+    "## Ausfälle",
+    "Fernando Alonso fiel mit einem Batterieproblem aus, Lance Stroll wegen Rückenschmerzen und Arvid Lindblad wegen eines Hydraulikproblems.",
+    "Die Zielreihenfolge beruht auf der offiziellen F1-Zeitnahme, die FIA-Wertung kann sich durch Strafen noch ändern. Als Nächstes folgt das Finale in Abu Dhabi. Die Startzeit in deiner Zeitzone findest du auf LapRadar"
+   ]
+  },
+  "zh": {
+   "title": "卡塔尔大奖赛正赛结果：安东内利夺冠，聚苯乙烯让拉塞尔错失胜利",
+   "lead": "基米·安东内利赢得卡塔尔大奖赛，乔治·拉塞尔第二，奥斯卡·皮亚斯特里第三。拉塞尔从杆位出发并领跑，但卡在车底的一块聚苯乙烯让他失去胜利。以下是比赛结果、关键时刻和退赛情况",
+   "body": [
+    "## 安东内利夺冠，拉塞尔第二",
+    "安东内利早已拿下年度总冠军，在卡塔尔又添一场胜利。拉塞尔从杆位出发领跑，但安东内利在进站后超到前面，并保持领先到终点。皮亚斯特里获得第三。",
+    "![夜晚卢赛尔赛道上的梅赛德斯风格赛车](/img/articles/3d/qatar-gp-2026-race-win.jpg)",
+    "## 拉塞尔遇到了什么",
+    "一块聚苯乙烯碎片卡在了拉塞尔赛车的车底。车队想在进站时清除，但进站耗时过长，安东内利因此跑到前面。拉塞尔最终第二。",
+    "## 前十名和后面的争夺",
+    "马克斯·维斯塔潘第四，兰多·诺里斯第五，他从第三位发车。刘易斯·汉密尔顿第六，夏尔·勒克莱尔第七，伊萨克·哈贾尔第八，利亚姆·劳森第九，加布里埃尔·博尔托莱托第十。",
+    "![卡塔尔赛道上的橙色赛车](/img/articles/3d/qatar-gp-2026-race-mclaren.jpg)",
+    "## 退赛",
+    "费尔南多·阿隆索因电池问题退赛，兰斯·斯特罗尔因背部不适退赛，阿尔维德·林德布拉德因液压问题退赛。",
+    "完赛顺序基于F1官方计时，FIA的最终成绩仍可能因处罚而变化。接下来是阿布扎比总决赛。开赛时间请在LapRadar上按你所在的时区查看"
+   ]
+  }
+ }
+}
