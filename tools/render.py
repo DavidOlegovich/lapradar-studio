@@ -69,7 +69,7 @@ def plan(art, lang):
         scenes.append({**sc, 'cap': cap, 'dur': dur, 'url': f"lapradar.com/a/{art['slug']}" if art.get('i18n') else 'lapradar.com'})
     # кадры сцен общие для всех языков: камера из shots
     for sc, shot in zip(scenes, v['shots']): sc['shot'] = shot
-    out = {'track': v['track'], 'theme': v.get('theme', 'night'), 'city': v.get('city', False), 'style': v.get('style', 'tt'), 'brand3d': v.get('brand3d', True), 'fps': 30, 'scenes': scenes}
+    out = {'track': v['track'], 'theme': v.get('theme', 'night'), 'city': v.get('city', False), 'style': v.get('style', 'tt'), 'brand3d': v.get('brand3d', True), 'stockNums': v.get('stockNums'), 'fps': 30, 'scenes': scenes}
     if v.get('hq'): out['hq'] = v['hq']  # HQ-режим студии (свет, тени, bloom, детальные машины): только у роликов, где он задан
     if v.get('look'): out['look'] = v['look']  # look cinema (реалистичный свет, motion blur, DoF, грейдинг): только у роликов, где он задан
     return out

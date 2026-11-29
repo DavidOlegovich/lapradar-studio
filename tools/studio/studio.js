@@ -698,8 +698,9 @@ function extendWorld(w, tr, toV) {
     : ['#ef4444', '#3b82f6', '#facc15', '#f3f4f6', '#22c55e', '#f97316', '#a855f7'].map(c => { const b = makeBike(c); scene.add(b.group); return b; });
   w.stock = ['#22c55e', '#f97316', '#a855f7'].map(c => { const b = makeStock(c); scene.add(b.group); return b; });
   /* пелетон NASCAR для act stockpack: свои машины с номерами */
+  /* spec.stockNums (с 29.11): свои номера вместо старых, совпадавших с реальными; без него как раньше (старые ролики не меняются) */
   w.pack = [['#facc15', 5], ['#3b82f6', 20], ['#ef4444', 12], ['#f3f4f6', 24], ['#22c55e', 11], ['#f97316', 9], ['#a855f7', 45], ['#06b6d4', 8], ['#ec4899', 1], ['#111827', 3]]
-    .map(([c, n]) => { const b = makeStock(c, n); scene.add(b.group); return b; });
+    .map(([c, n], i) => { const b = makeStock(c, spec?.stockNums?.[i] ?? n); scene.add(b.group); return b; });
   if (tr.oval) ovalScenery(w);
   w.crew = makeCrew(); scene.add(w.crew.group);
   w.cars.forEach(c => { c.band0 = '#' + c.band.color.getHexString(); });
