@@ -1,0 +1,123 @@
+{
+ "slug": "valencia-motogp-2026-result",
+ "date": "2026-11-29",
+ "tags": [
+  "motogp",
+  "valencia",
+  "race"
+ ],
+ "cover": {
+  "kind": "bg",
+  "src": "public/img/articles/3d/valencia-motogp-2026-result-cover.jpg"
+ },
+ "i18n": {
+  "ru": {
+   "title": "Итоги Валенсии: победа Фернандеса, прощание Маркеса и первый титул Aprilia",
+   "lead": "Рауль Фернандес выиграл Гран-при Валенсии, последнюю гонку эпохи 1000 кубов. Марк Маркес в своей последней гонке в MotoGP финишировал вторым, Aprilia впервые выиграла зачёт производителей, а в Moto2 чемпионом стал Мануэль Гонсалес",
+   "body": [
+    "## Фернандес выиграл финал",
+    "Рауль Фернандес на Trackhouse Aprilia выиграл гонку в Валенсии. Маркес проиграл ему 2,200 секунды, третьим стал Педро Акоста на KTM, ещё 0,218 секунды позади. Следом финишировали Марко Беццекки, Хорхе Мартин и Ай Огура.",
+    "![Подиум Валенсии: Маркес, Фернандес, Акоста](/img/articles/3d/valencia-motogp-2026-result-podium.jpg)",
+    "## Последняя гонка Маркеса",
+    "Это была последняя гонка Маркеса в MotoGP: об уходе он объявил в Валенсии. Её он закончил вторым местом. Для Фернандеса это победа в финальной гонке эпохи 1000 кубов: с 2027 года в MotoGP будут моторы 850 кубов.",
+    "![Мотоциклы на трассе](/img/articles/3d/valencia-motogp-2026-result-farewell.jpg)",
+    "## Aprilia впервые взяла зачёт производителей",
+    "Перед финалом Aprilia и Ducati разделяли девять очков. Ducati выигрывала зачёт производителей шесть лет подряд, с 2020 года, и искала седьмой титул. В Валенсии Aprilia получила его впервые за свою историю в MotoGP.",
+    "## Серебро у Беццекки",
+    "Борьба за второе место в личном зачёте шла между двумя пилотами Aprilia. Беццекки приехал четвёртым, Мартин пятым, и серебро досталось Беццекки. Мартин стал третьим.",
+    "## Moto2: Гонсалес чемпион",
+    "В Moto2 Мануэль Гонсалес обошёл Изана Гевару и стал чемпионом. Результаты и положение в чемпионатах можно смотреть на LapRadar."
+   ]
+  },
+  "en": {
+   "title": "Valencia result: Fernández wins, Márquez says goodbye and Aprilia takes its first title",
+   "lead": "Raúl Fernández won the Valencia Grand Prix, the last race of the 1000cc era. Marc Márquez finished second in his final MotoGP race, Aprilia won the constructors' title for the first time and Manuel González became Moto2 champion",
+   "body": [
+    "## Fernández wins the finale",
+    "Raúl Fernández won the race at Valencia for Trackhouse Aprilia. Márquez finished 2.200 seconds behind, with Pedro Acosta third on the KTM, a further 0.218 back. Marco Bezzecchi, Jorge Martín and Ai Ogura followed.",
+    "![The Valencia podium: Márquez, Fernández, Acosta](/img/articles/3d/valencia-motogp-2026-result-podium.jpg)",
+    "## Márquez's last race",
+    "It was Márquez's last MotoGP race: he announced his retirement at Valencia. He finished it in second place. For Fernández it is a win in the final race of the 1000cc era: from 2027 MotoGP moves to 850cc engines.",
+    "![Bikes on track](/img/articles/3d/valencia-motogp-2026-result-farewell.jpg)",
+    "## Aprilia's first constructors' title",
+    "Going into the finale, Aprilia and Ducati were separated by nine points. Ducati had won the constructors' title six years in a row, since 2020, and were chasing a seventh. In Valencia Aprilia took it for the first time in its MotoGP history.",
+    "## Silver for Bezzecchi",
+    "The fight for second in the riders' championship was between two Aprilia riders. Bezzecchi finished fourth and Martín fifth, so Bezzecchi took silver and Martín third.",
+    "## Moto2: González is champion",
+    "In Moto2, Manuel González beat Izan Guevara to become champion. Follow results and the championship tables on LapRadar."
+   ]
+  },
+  "es": {
+   "title": "Resultado de Valencia: gana Fernández, despedida de Márquez y primer título de Aprilia",
+   "lead": "Raúl Fernández ganó el Gran Premio de Valencia, la última carrera de la era de los 1000 cc. Marc Márquez fue segundo en su última carrera en MotoGP, Aprilia ganó por primera vez el título de constructores y Manuel González es campeón de Moto2",
+   "body": [
+    "## Fernández gana la final",
+    "Raúl Fernández ganó con Trackhouse Aprilia la carrera en Valencia. Márquez cruzó la meta a 2,200 segundos, y Pedro Acosta, con KTM, fue tercero a otros 0,218. Después llegaron Marco Bezzecchi, Jorge Martín y Ai Ogura.",
+    "![El podio de Valencia: Márquez, Fernández, Acosta](/img/articles/3d/valencia-motogp-2026-result-podium.jpg)",
+    "## La última carrera de Márquez",
+    "Fue la última carrera de Márquez en MotoGP: anunció su retirada en Valencia. La terminó en segunda posición. Para Fernández es la victoria en la última carrera de la era de los 1000 cc: desde 2027 MotoGP pasa a motores de 850 cc.",
+    "![Motos en pista](/img/articles/3d/valencia-motogp-2026-result-farewell.jpg)",
+    "## Primer título de constructores para Aprilia",
+    "Antes de la final, Aprilia y Ducati estaban separadas por nueve puntos. Ducati había ganado el título de constructores seis años seguidos, desde 2020, y buscaba el séptimo. En Valencia Aprilia lo consiguió por primera vez en su historia en MotoGP.",
+    "## Plata para Bezzecchi",
+    "La lucha por el segundo puesto del campeonato fue entre dos pilotos de Aprilia. Bezzecchi acabó cuarto y Martín quinto, así que la plata fue para Bezzecchi y Martín quedó tercero.",
+    "## Moto2: González, campeón",
+    "En Moto2, Manuel González superó a Izan Guevara y se proclamó campeón. Los resultados y las clasificaciones, en LapRadar."
+   ]
+  },
+  "pt": {
+   "title": "Resultado de Valência: vitória de Fernández, despedida de Márquez e primeiro título da Aprilia",
+   "lead": "Raúl Fernández venceu o Grande Prêmio de Valência, a última corrida da era dos 1000 cc. Marc Márquez foi segundo na sua última corrida na MotoGP, a Aprilia ganhou pela primeira vez o título de construtores e Manuel González é campeão da Moto2",
+   "body": [
+    "## Fernández vence a decisão",
+    "Raúl Fernández venceu pela Trackhouse Aprilia a corrida em Valência. Márquez ficou a 2,200 segundos, e Pedro Acosta, de KTM, foi terceiro, mais 0,218 atrás. Depois vieram Marco Bezzecchi, Jorge Martín e Ai Ogura.",
+    "![O pódio de Valência: Márquez, Fernández, Acosta](/img/articles/3d/valencia-motogp-2026-result-podium.jpg)",
+    "## A última corrida de Márquez",
+    "Foi a última corrida de Márquez na MotoGP: ele anunciou a aposentadoria em Valência. Terminou em segundo lugar. Para Fernández é a vitória na última corrida da era dos 1000 cc: a partir de 2027 a MotoGP passa a motores de 850 cc.",
+    "![Motos na pista](/img/articles/3d/valencia-motogp-2026-result-farewell.jpg)",
+    "## Primeiro título de construtores da Aprilia",
+    "Antes da decisão, Aprilia e Ducati estavam separadas por nove pontos. A Ducati vencia o título de construtores havia seis anos seguidos, desde 2020, e buscava o sétimo. Em Valência a Aprilia o conquistou pela primeira vez na história da MotoGP.",
+    "## Prata para Bezzecchi",
+    "A briga pelo segundo lugar no campeonato foi entre dois pilotos da Aprilia. Bezzecchi terminou em quarto e Martín em quinto, então a prata ficou com Bezzecchi e Martín foi terceiro.",
+    "## Moto2: González é campeão",
+    "Na Moto2, Manuel González superou Izan Guevara e se sagrou campeão. Resultados e tabelas dos campeonatos, no LapRadar."
+   ]
+  },
+  "de": {
+   "title": "Valencia-Ergebnis: Fernández gewinnt, Márquez verabschiedet sich, erster Titel für Aprilia",
+   "lead": "Raúl Fernández hat den Großen Preis von Valencia gewonnen, das letzte Rennen der 1000-ccm-Ära. Marc Márquez wurde in seinem letzten MotoGP-Rennen Zweiter, Aprilia gewann erstmals die Konstrukteurswertung und Manuel González ist Moto2-Weltmeister",
+   "body": [
+    "## Fernández gewinnt das Finale",
+    "Raúl Fernández gewann für Trackhouse Aprilia das Rennen in Valencia. Márquez lag im Ziel 2,200 Sekunden zurück, Pedro Acosta auf KTM wurde Dritter, weitere 0,218 Sekunden dahinter. Danach folgten Marco Bezzecchi, Jorge Martín und Ai Ogura.",
+    "![Das Podium von Valencia: Márquez, Fernández, Acosta](/img/articles/3d/valencia-motogp-2026-result-podium.jpg)",
+    "## Márquez' letztes Rennen",
+    "Es war Márquez' letztes MotoGP-Rennen: Sein Karriereende hatte er in Valencia angekündigt. Er beendete es als Zweiter. Für Fernández ist es der Sieg im letzten Rennen der 1000-ccm-Ära: Ab 2027 fährt die MotoGP mit 850-ccm-Motoren.",
+    "![Motorräder auf der Strecke](/img/articles/3d/valencia-motogp-2026-result-farewell.jpg)",
+    "## Erster Konstrukteurstitel für Aprilia",
+    "Vor dem Finale trennten Aprilia und Ducati neun Punkte. Ducati hatte die Konstrukteurswertung sechs Jahre in Folge seit 2020 gewonnen und wollte den siebten Titel. In Valencia holte ihn Aprilia zum ersten Mal in der MotoGP-Geschichte.",
+    "## Silber für Bezzecchi",
+    "Um Platz zwei in der Fahrerwertung kämpften zwei Aprilia-Piloten. Bezzecchi wurde Vierter, Martín Fünfter, also ging Silber an Bezzecchi und Martín wurde Dritter.",
+    "## Moto2: González ist Weltmeister",
+    "In der Moto2 setzte sich Manuel González gegen Izan Guevara durch und wurde Champion. Ergebnisse und Tabellen gibt es auf LapRadar."
+   ]
+  },
+  "zh": {
+   "title": "瓦伦西亚站结果：费尔南德斯夺冠，马奎斯告别，阿普里利亚首夺制造商冠军",
+   "lead": "劳尔·费尔南德斯赢得瓦伦西亚大奖赛，这是1000cc时代的最后一场比赛。马克·马奎斯在MotoGP的最后一场比赛中获得第二，阿普里利亚首次拿下制造商总冠军，曼努埃尔·冈萨雷斯成为Moto2年度总冠军",
+   "body": [
+    "## 费尔南德斯赢下收官战",
+    "劳尔·费尔南德斯驾驶Trackhouse Aprilia赢得瓦伦西亚站的正赛。马奎斯落后2.200秒，KTM的佩德罗·阿科斯塔再落后0.218秒获得第三。随后依次是马尔科·贝泽奇、豪尔赫·马丁和小椋蓝。",
+    "![瓦伦西亚领奖台：马奎斯、费尔南德斯、阿科斯塔](/img/articles/3d/valencia-motogp-2026-result-podium.jpg)",
+    "## 马奎斯的最后一场",
+    "这是马奎斯的最后一场MotoGP比赛：他在瓦伦西亚宣布退役，并以第二名完赛。对费尔南德斯来说，这是1000cc时代最后一场比赛的胜利：从2027年起，MotoGP改用850cc发动机。",
+    "![赛道上的摩托车](/img/articles/3d/valencia-motogp-2026-result-farewell.jpg)",
+    "## 阿普里利亚首夺制造商冠军",
+    "决赛前，阿普里利亚和杜卡迪只差9分。杜卡迪自2020年起连续六年拿下制造商总冠军，想冲击第七个。在瓦伦西亚，阿普里利亚首次在MotoGP历史上夺得该冠军。",
+    "## 贝泽奇获得亚军",
+    "年度总积分第二名的争夺发生在两名阿普里利亚车手之间。贝泽奇获得第四，马丁第五，所以亚军属于贝泽奇，马丁排第三。",
+    "## Moto2：冈萨雷斯夺冠",
+    "在Moto2中，曼努埃尔·冈萨雷斯力压伊赞·格瓦拉，成为总冠军。比赛结果和积分榜可在LapRadar查看。"
+   ]
+  }
+ }
+}
