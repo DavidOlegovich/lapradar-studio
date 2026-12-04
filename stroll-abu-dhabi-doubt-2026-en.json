@@ -1,0 +1,43 @@
+{
+ "id": "stroll-abu-dhabi-doubt-2026",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.12,
+   "say": "Lance Stroll could miss the season finale in Abu Dhabi. The problem is his back."
+  },
+  {
+   "start": 5.12,
+   "dur": 5.86,
+   "say": "He hurt his back in second practice in Qatar and struggled all weekend. Abu Dhabi is unclear."
+  },
+  {
+   "start": 10.98,
+   "dur": 6.95,
+   "say": "Stroll retired from the race. That is his fourteenth retirement of the season, equalling the Formula one record."
+  },
+  {
+   "start": 17.93,
+   "dur": 6.38,
+   "say": "And Aston Martin was fined thirty thousand euros for an unsafe pit stop. Twenty thousand is suspended."
+  },
+  {
+   "start": 24.31,
+   "dur": 5.81,
+   "say": "If Stroll can't race, a reserve gets the chance: American Jak Crawford or Stoffel Vandoorne."
+  },
+  {
+   "start": 30.119999999999997,
+   "dur": 4.84,
+   "say": "Find out who drives on LapRadar. Check the race time in your own time zone."
+  }
+ ],
+ "title": "Stroll could miss the Abu Dhabi finale",
+ "caption": "",
+ "slug": "stroll-abu-dhabi-doubt-2026",
+ "digest": "e9d76fd6ce7d108f",
+ "studio": 2
+}

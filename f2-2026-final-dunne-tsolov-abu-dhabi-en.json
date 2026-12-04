@@ -1,0 +1,41 @@
+{
+ "id": "f2-2026-final-dunne-tsolov-abu-dhabi",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.32,
+   "say": "The Formula 2 title is decided in Abu Dhabi. Dunne against Tsolov."
+  },
+  {
+   "start": 4.32,
+   "dur": 7.41,
+   "say": "After winning the Qatar feature race Dunne leads the table, two hundred and nineteen points to two hundred and thirteen."
+  },
+  {
+   "start": 11.73,
+   "dur": 4.04,
+   "say": "Tsolov finished sixth in Qatar and stays second in the table."
+  },
+  {
+   "start": 15.77,
+   "dur": 6.21,
+   "say": "Camara, who led for a long time, skips the finale because he already races for Haas in Formula One."
+  },
+  {
+   "start": 21.98,
+   "dur": 6.32,
+   "say": "Qualifying on Friday, the sprint on Saturday and the feature race on Sunday, which decides the title."
+  },
+  {
+   "start": 28.3,
+   "dur": 2.95,
+   "say": "Find out who becomes champion on LapRadar."
+  }
+ ],
+ "title": "F2 finale: Dunne or Tsolov",
+ "caption": "219 to 213. The Formula 2 title is decided in Abu Dhabi #LapRadar #F2 #Formula2 #AbuDhabiGP #Motorsport",
+ "slug": "f2-2026-final-dunne-tsolov-abu-dhabi"
+}

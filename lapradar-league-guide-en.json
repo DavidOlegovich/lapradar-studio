@@ -1,0 +1,61 @@
+{
+ "id": "lapradar-league-guide",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0.4,
+   "dur": 5.57,
+   "say": "Here is how to play LapRadar League. Open LapRadar on your phone or computer."
+  },
+  {
+   "start": 5.97,
+   "dur": 6.79,
+   "say": "On a phone tap More at the bottom and pick LapRadar League. On a computer it is in the top menu."
+  },
+  {
+   "start": 12.77,
+   "dur": 6.21,
+   "say": "One track every week. Right now it is Yas Marina, results every Monday at midnight UTC."
+  },
+  {
+   "start": 18.98,
+   "dur": 10.1,
+   "say": "To get on the board, sign in with Google, Telegram or a username and password."
+  },
+  {
+   "start": 29.08,
+   "dur": 12.58,
+   "say": "In your account build your driver: helmet colour and design, visor, race suit and your number."
+  },
+  {
+   "start": 41.67,
+   "dur": 7.25,
+   "say": "Below that pick your car colour and pattern. It stays with you for every race."
+  },
+  {
+   "start": 48.92,
+   "dur": 9.54,
+   "say": "Tap Play for this week. Pick a camera, cockpit or chase, and a flying or standing start."
+  },
+  {
+   "start": 58.46,
+   "dur": 17.82,
+   "say": "Throttle is automatic. Steer on the left, brake and drift on the right. Your best lap counts."
+  },
+  {
+   "start": 76.28,
+   "dur": 6.09,
+   "say": "Your lap goes on the board. Four categories: phone or computer, cockpit or chase cam."
+  },
+  {
+   "start": 82.37,
+   "dur": 5.55,
+   "say": "Come to LapRadar and show us what you have got."
+  }
+ ],
+ "title": "How to play LapRadar League: step by step",
+ "caption": "How to play LapRadar League: sign in, build your driver and car, race the track of the week and hit the board. Free in your browser at lapradar.com",
+ "slug": "lapradar-league-guide"
+}

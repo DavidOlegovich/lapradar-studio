@@ -1,0 +1,53 @@
+{
+ "id": "lapradar-live3d-promo",
+ "slug": "lapradar-live3d-promo",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "studio": 2,
+ "title": "The race in 3D, live like a broadcast",
+ "caption": "We built this for you: watch the race live in 3D. Any camera, driver sectors, flags and race control messages. Qatar this weekend #LapRadar #F1 #Live3D #racing #formula1 lapradar.com → Live 3D",
+ "scenes": [
+  {
+   "start": 0.0,
+   "dur": 1.88,
+   "say": "The race in 3D. Live."
+  },
+  {
+   "start": 1.88,
+   "dur": 1.88,
+   "say": "We built this for you."
+  },
+  {
+   "start": 3.75,
+   "dur": 3.75,
+   "say": "Watch the race live, just like a real broadcast."
+  },
+  {
+   "start": 7.5,
+   "dur": 1.88,
+   "say": "Any camera."
+  },
+  {
+   "start": 9.38,
+   "dur": 1.88,
+   "say": "Tap a driver, see the sectors."
+  },
+  {
+   "start": 11.25,
+   "dur": 1.88,
+   "say": "Flags and race control."
+  },
+  {
+   "start": 13.12,
+   "dur": 1.88,
+   "say": "Qatar, this weekend."
+  },
+  {
+   "start": 18.84,
+   "dur": 3.19,
+   "say": "LapRadar dot com. Live 3D."
+  }
+ ],
+ "bed": 0.28
+}

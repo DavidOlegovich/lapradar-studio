@@ -1,0 +1,53 @@
+{
+ "id": "qatar-gp-2026-race",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.06,
+   "say": "What cost Russell the win in Qatar? A chunk of polystyrene stuck under his car."
+  },
+  {
+   "start": 5.06,
+   "dur": 6.2,
+   "say": "Antonelli won, Russell was second and Piastri third. Verstappen finished fourth."
+  },
+  {
+   "start": 11.26,
+   "dur": 4.66,
+   "say": "Russell led from pole, and Antonelli only got ahead after the pit stops."
+  },
+  {
+   "start": 15.92,
+   "dur": 5.58,
+   "say": "A piece of polystyrene lodged under Russell's floor, and his pit stop took far too long."
+  },
+  {
+   "start": 21.5,
+   "dur": 6.04,
+   "say": "Verstappen held off Norris for fourth, and that was enough to clinch second in the championship."
+  },
+  {
+   "start": 27.54,
+   "dur": 4.15,
+   "say": "Hamilton was sixth, Leclerc seventh and Hadjar finished eighth."
+  },
+  {
+   "start": 31.689999999999998,
+   "dur": 6.32,
+   "say": "Alonso, with a battery problem, Stroll, with his back, and Lindblad, with hydraulics, did not finish."
+  },
+  {
+   "start": 38.01,
+   "dur": 5.29,
+   "say": "The Abu Dhabi finale is next. Check the schedule in your own time zone on LapRadar."
+  }
+ ],
+ "title": "Qatar GP race result: Antonelli wins, polystyrene costs Russell",
+ "caption": "",
+ "slug": "qatar-gp-2026-race",
+ "digest": "d73c53884b3ffe8c",
+ "studio": 2
+}

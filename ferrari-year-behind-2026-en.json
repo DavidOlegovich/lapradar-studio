@@ -1,0 +1,48 @@
+{
+ "id": "ferrari-year-behind-2026",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.69,
+   "say": "\"We are a year behind everybody.\" That is Lewis Hamilton's verdict on Ferrari after Qatar."
+  },
+  {
+   "start": 5.69,
+   "dur": 6.78,
+   "say": "Leclerc qualified seventh, over a second off pole, with Hamilton ninth. Vasseur called it the season's worst."
+  },
+  {
+   "start": 12.47,
+   "dur": 6.44,
+   "say": "The power unit is the problem: the red cars lack speed on the straights. The team knows where it erred."
+  },
+  {
+   "start": 18.91,
+   "dur": 5.46,
+   "say": "In the race Hamilton was sixth and Leclerc seventh, almost a minute behind the winner."
+  },
+  {
+   "start": 24.37,
+   "dur": 5.75,
+   "say": "Leclerc closed to half a second, but the team said hold position. No risk of another clash."
+  },
+  {
+   "start": 30.12,
+   "dur": 6.61,
+   "say": "Extra development allowances for struggling engines should help. But Hamilton admits it will be very hard."
+  },
+  {
+   "start": 36.730000000000004,
+   "dur": 5.29,
+   "say": "Follow the Abu Dhabi finale on LapRadar. Check the race time in your own time zone."
+  }
+ ],
+ "title": "Ferrari: \"we are a year behind\"",
+ "caption": "",
+ "slug": "ferrari-year-behind-2026",
+ "digest": "5218123d3a57fa5d",
+ "studio": 2
+}
