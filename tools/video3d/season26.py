@@ -1,13 +1,13 @@
 # Итоги сезона Формулы 1 2026 (длинный ролик, выкладка 7.12). Все цифры по итоговым таблицам после Абу-Даби (PlanetF1, GPblog,
 # GPFans, RaceFans, Crash.net 6.12.2026). Антонелли: 442 очка, 10 побед, самый молодой чемпион (20 лет 68 дней, ABC, Wikipedia),
 # титул в Мехико (ESPN, BBC), 5 побед подряд Китай…Монако (GrandePremio, Inquirer). Ферстаппен: 2-й, 341, 5 побед, победа в Абу-Даби,
-# последняя гонка с Ламбиазе (TSN, RaceFans). Расселл: 3-й, 292, лучший результат в карьере (SI, RN365).
+# последняя гонка с Ламбиазе (TSN, RaceFans). Расселл: 3-й, 294, лучший результат в карьере (SI, RN365).
 # Хэмилтон: первая победа за Ferrari в Барселоне 14.06, первый победитель за McLaren, Mercedes и Ferrari (FIA, theScore, ESPN),
-# 5-й 283 впереди Леклера 262. Норрис (чемпион 2025) 4-й 286. Хаджар первый поул в Абу-Даби, 8-й 130. Кубок: Mercedes 734,
-# Ferrari 545, McLaren 486, Red Bull 485. Cadillac дебют, 0 очков; Aston Martin 7 очков, Стролл 0. Без времени по городам.
+# 5-й 283 впереди Леклера 262. Норрис (чемпион 2025) 4-й 284. Хаджар первый поул в Абу-Даби, 8-й 130. Кубок: Mercedes 734,
+# Ferrari 545, Red Bull 485, McLaren 484 (Норрис +5 с после гонки, 4→5). Cadillac дебют, 0 очков; Aston Martin 7 очков, Стролл 0. Без времени по городам.
 _CV = {"type": "convoy", "at": "straight", "v": 60, "n": 4}
 _C = {"MER": "#2dd4bf", "RBR": "#3b5bdb", "MCL": "#ff8a1f", "FER": "#ef4444", "RB": "#e5e7eb", "ALP": "#f472b6"}
-_D = [("ANT", "MER", "442"), ("VER", "RBR", "341"), ("RUS", "MER", "292"), ("NOR", "MCL", "286"), ("HAM", "FER", "283"),
+_D = [("ANT", "MER", "442"), ("VER", "RBR", "341"), ("RUS", "MER", "294"), ("NOR", "MCL", "284"), ("HAM", "FER", "283"),
       ("LEC", "FER", "262"), ("PIA", "MCL", "200"), ("HAD", "RBR", "130"), ("LAW", "RB", "91"), ("GAS", "ALP", "54")]
 _GRID = {"type": "grid", "start": 1, "rows": [{"t": t, "c": _C[tm], "v": v} for t, tm, v in _D], "hi": ["ANT"]}
 _TRO = [{"o": "vtrophy"}]
@@ -67,7 +67,7 @@ VIDEO = {
    {"kind": "big", "big": "10 лет", "chip": "Ферстаппен и Ламбиазе",
     "say": "Эта гонка стала для Макса последней с инженером Джанпьеро Ламбиазе. Они работали вместе с две тысячи шестнадцатого года.",
     "hl": ["последней"]},
-   {"kind": "big", "big": "P3", "chip": "Расселл · 292 очка",
+   {"kind": "big", "big": "P3", "chip": "Расселл · 294 очка",
     "say": "Расселл третий. Это лучший результат в его карьере.",
     "hl": ["лучший", "результат"]},
    {"kind": "big", "big": "Барселона", "chip": "Хэмилтон · первая победа за Ferrari",
@@ -77,14 +77,14 @@ VIDEO = {
     "say": "И впервые обошёл Леклера по итогам сезона: пятое место против шестого.",
     "hl": ["обошёл", "Леклера"]},
    {"kind": "big", "big": "P4", "chip": "Норрис · чемпион 2025",
-    "say": "Прошлогодний чемпион Норрис отдал корону и закончил четвёртым. Пиастри только седьмой.",
+    "say": "Прошлогодний чемпион Норрис отдал корону и закончил четвёртым, на очко впереди Хэмилтона. Пиастри только седьмой.",
     "hl": ["четвёртым"]},
    {"kind": "big", "big": "1 поул", "chip": "Хаджар · Абу-Даби",
     "say": "Хаджар в первый сезон за Ред Булл набрал сто тридцать очков, а в последней квалификации взял свой первый поул.",
     "hl": ["первый", "поул"]},
-   {"kind": "big", "big": "486 : 485", "chip": "McLaren · Red Bull",
-    "say": "Третье место у команд решило одно очко: Макларен впереди Ред Булл.",
-    "hl": ["одно", "очко"]},
+   {"kind": "big", "big": "485 : 484", "chip": "Red Bull · McLaren",
+    "say": "Третье место у команд решило одно очко. Макларен потерял его уже после финиша: Норрис получил пять секунд штрафа, и третьим стал Ред Булл.",
+    "hl": ["пять", "секунд"]},
    {"kind": "big", "big": "0 очков", "chip": "Cadillac · первый сезон",
     "say": "Новичок Кадиллак с Пересом и Боттасом очков пока не набрал. А Астон Мартин с Хондой закончил с семью очками.",
     "hl": ["семью", "очками"]},
@@ -114,7 +114,7 @@ VIDEO = {
    {"kind": "big", "big": "10 years", "chip": "Verstappen and Lambiase",
     "say": "That was Max's last race with engineer Gianpiero Lambiase. They had worked together since twenty sixteen.",
     "hl": ["last", "race"]},
-   {"kind": "big", "big": "P3", "chip": "Russell · 292 points",
+   {"kind": "big", "big": "P3", "chip": "Russell · 294 points",
     "say": "Russell finished third, the best result of his career.",
     "hl": ["best", "result"]},
    {"kind": "big", "big": "Barcelona", "chip": "Hamilton · first Ferrari win",
@@ -124,14 +124,14 @@ VIDEO = {
     "say": "And he beat Leclerc over a season for the first time, fifth to sixth.",
     "hl": ["beat", "Leclerc"]},
    {"kind": "big", "big": "P4", "chip": "Norris · 2025 champion",
-    "say": "Last year's champion Norris gave up the crown and finished fourth. Piastri was only seventh.",
+    "say": "Last year's champion Norris gave up the crown and finished fourth, one point ahead of Hamilton. Piastri was only seventh.",
     "hl": ["fourth"]},
    {"kind": "big", "big": "1 pole", "chip": "Hadjar · Abu Dhabi",
     "say": "In his first Red Bull season Hadjar scored one hundred thirty points and took his first pole in the last qualifying of the year.",
     "hl": ["first", "pole"]},
-   {"kind": "big", "big": "486 : 485", "chip": "McLaren · Red Bull",
-    "say": "Third in the constructors' came down to one point, McLaren ahead of Red Bull.",
-    "hl": ["one", "point"]},
+   {"kind": "big", "big": "485 : 484", "chip": "Red Bull · McLaren",
+    "say": "Third in the constructors' came down to one point. McLaren lost it after the flag: Norris got a five-second penalty and Red Bull took third.",
+    "hl": ["five-second"]},
    {"kind": "big", "big": "0 points", "chip": "Cadillac · first season",
     "say": "Newcomers Cadillac, with Perez and Bottas, are still waiting for a point. Aston Martin and Honda ended the year with seven.",
     "hl": ["seven"]},
