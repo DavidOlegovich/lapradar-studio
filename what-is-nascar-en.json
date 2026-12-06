@@ -1,0 +1,48 @@
+{
+ "id": "what-is-nascar",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.24,
+   "say": "Around forty cars in one pack, and on ovals everyone turns only left. Meet NASCAR."
+  },
+  {
+   "start": 5.24,
+   "dur": 6.49,
+   "say": "It started with moonshine runners. In nineteen forty eight, Bill France founded NASCAR in Daytona Beach."
+  },
+  {
+   "start": 11.73,
+   "dur": 5.92,
+   "say": "A race is split into stages, usually three. At the end of each stage the top ten score points."
+  },
+  {
+   "start": 17.65,
+   "dur": 7.46,
+   "say": "After a crash the pace car leads the field, the pack bunches up and restarts. In the draft, the car behind has it easier."
+  },
+  {
+   "start": 25.11,
+   "dur": 6.15,
+   "say": "In twenty twenty six the title was settled over ten Chase races: sixteen drivers, no eliminations."
+  },
+  {
+   "start": 31.259999999999998,
+   "dur": 7.52,
+   "say": "The biggest race of the year, the Daytona five hundred. Two hundred laps every February, first run in nineteen fifty nine."
+  },
+  {
+   "start": 38.78,
+   "dur": 5.01,
+   "say": "NASCAR is already on LapRadar, with live timing. Next up, other championships."
+  }
+ ],
+ "title": "What is NASCAR: a quick start for F1 fans",
+ "caption": "",
+ "slug": "what-is-nascar",
+ "digest": "e87b1ba68c48953c",
+ "studio": 2
+}

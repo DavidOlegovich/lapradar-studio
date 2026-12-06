@@ -1,0 +1,48 @@
+{
+ "id": "alonso-dakar-2027",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.38,
+   "say": "The Formula one season ends in December, and on the ninth of January Fernando Alonso starts the Dakar."
+  },
+  {
+   "start": 6.38,
+   "dur": 5.92,
+   "say": "The rally runs ninth to twenty third of January. It starts in Portugal, finishes in Marrakech."
+  },
+  {
+   "start": 12.3,
+   "dur": 5.52,
+   "say": "Twelve stages and more than four thousand kilometres of timed stages across the Sahara."
+  },
+  {
+   "start": 17.82,
+   "dur": 7.24,
+   "say": "Alonso will drive the Aston Martin Dreadnought built by Prodrive. His team-mates are Sebastien Loeb and Lucas Moraes."
+  },
+  {
+   "start": 25.060000000000002,
+   "dur": 5.75,
+   "say": "It is his second Dakar. First time was twenty twenty, and Marc Coma is his co-driver again."
+  },
+  {
+   "start": 30.810000000000002,
+   "dur": 5.58,
+   "say": "Alonso says Formula one remains his priority. Then in February comes pre-season testing."
+  },
+  {
+   "start": 36.39,
+   "dur": 5.12,
+   "say": "More explainers on LapRadar. Follow us so you don't miss the start of the Dakar."
+  }
+ ],
+ "title": "Alonso is going to the Dakar",
+ "caption": "",
+ "slug": "alonso-dakar-2027",
+ "digest": "0d135ba24485c6c8",
+ "studio": 2
+}

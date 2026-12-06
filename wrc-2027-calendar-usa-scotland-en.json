@@ -1,0 +1,48 @@
+{
+ "id": "wrc-2027-calendar-usa-scotland",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 8.44,
+   "say": "The World Rally Championship goes back to America for the first time since nineteen eighty eight. The twenty twenty seven calendar is out."
+  },
+  {
+   "start": 8.44,
+   "dur": 7.06,
+   "say": "Fifteen rounds. Monte Carlo opens the season on January twenty first, and Saudi Arabia closes it in late November."
+  },
+  {
+   "start": 15.5,
+   "dur": 7.64,
+   "say": "The new ones: the USA based in Knoxville, Scotland around Aberdeen, and Italy moving from Sardinia to Rome and onto asphalt."
+  },
+  {
+   "start": 23.14,
+   "dur": 7.58,
+   "say": "The calendar grows from fourteen rounds to fifteen. Portugal drops out and is negotiating a return for twenty twenty eight."
+  },
+  {
+   "start": 30.72,
+   "dur": 6.78,
+   "say": "The new cars are capped at three hundred and forty five thousand euros. Today's cars cost close to a million."
+  },
+  {
+   "start": 37.5,
+   "dur": 6.78,
+   "say": "Around three hundred horsepower and one common safety cell for everyone. The WRC wants new teams on the grid."
+  },
+  {
+   "start": 44.28,
+   "dur": 3.24,
+   "say": "Follow rally and all of motorsport on LapRadar."
+  }
+ ],
+ "title": "WRC 2027: rallies in the USA and Scotland",
+ "caption": "15 rounds, America for the first time since 1988 and far cheaper cars #LapRadar #WRC #Rally #WRC2027 #Motorsport",
+ "slug": "wrc-2027-calendar-usa-scotland",
+ "digest": "a8e848c2c3160b5a",
+ "studio": 2
+}
