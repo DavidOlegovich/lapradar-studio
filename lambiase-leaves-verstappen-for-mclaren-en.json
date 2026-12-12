@@ -1,0 +1,43 @@
+{
+ "id": "lambiase-leaves-verstappen-for-mclaren",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.69,
+   "say": "Abu Dhabi was Max Verstappen's last race with engineer Gianpiero Lambiase. And Max won it."
+  },
+  {
+   "start": 5.69,
+   "dur": 6.95,
+   "say": "They had worked together since twenty sixteen. All four of Max's titles came with Lambiase's voice on the radio."
+  },
+  {
+   "start": 12.64,
+   "dur": 5.92,
+   "say": "Max was in tears after the flag. A win with a lap to go was their farewell gift to each other."
+  },
+  {
+   "start": 18.560000000000002,
+   "dur": 7.41,
+   "say": "Lambiase is off to McLaren as chief racing officer, running the race team and reporting to team principal Andrea Stella."
+  },
+  {
+   "start": 25.970000000000002,
+   "dur": 7.12,
+   "say": "His Red Bull contract runs to the end of twenty twenty-seven, but McLaren hope to have him as early as next season."
+  },
+  {
+   "start": 33.09,
+   "dur": 4.55,
+   "say": "Max's new engineer hasn't been named yet. Follow the news on LapRadar."
+  }
+ ],
+ "title": "Lambiase leaves Verstappen for McLaren",
+ "caption": "Ten years together and a win in their last race. Gianpiero Lambiase leaves Verstappen to run McLaren's race team #LapRadar #F1 #Verstappen #Lambiase #McLaren",
+ "slug": "lambiase-leaves-verstappen-for-mclaren",
+ "digest": "30971953ad9e6a58",
+ "studio": 2
+}

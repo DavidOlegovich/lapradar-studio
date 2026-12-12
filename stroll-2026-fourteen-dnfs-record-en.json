@@ -1,0 +1,43 @@
+{
+ "id": "stroll-2026-fourteen-dnfs-record",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.18,
+   "say": "Lance Stroll matched the record nobody wants. Fourteen retirements in one season."
+  },
+  {
+   "start": 5.18,
+   "dur": 3.98,
+   "say": "Out of twenty-three races, Stroll failed to finish fourteen."
+  },
+  {
+   "start": 9.16,
+   "dur": 7.06,
+   "say": "Only Andrea de Cesaris and Rubens Barrichello had retired that often before. The record is almost forty years old."
+  },
+  {
+   "start": 16.22,
+   "dur": 4.61,
+   "say": "Not a single point all season. His best result was twelfth in Malaysia."
+  },
+  {
+   "start": 20.83,
+   "dur": 6.38,
+   "say": "Aston Martin admitted reliability was to blame. The first year with Honda engines was a very hard one."
+  },
+  {
+   "start": 27.209999999999997,
+   "dur": 6.78,
+   "say": "Can Aston Martin bounce back in twenty twenty-seven? Tell us in the comments and follow the news on LapRadar."
+  }
+ ],
+ "title": "Stroll: 14 DNFs and zero points",
+ "caption": "14 retirements, zero points and a best finish of 12th. Stroll matched an unwanted record that's almost 40 years old #LapRadar #F1 #Stroll #AstonMartin #F12026",
+ "slug": "stroll-2026-fourteen-dnfs-record",
+ "digest": "0a42e212b219116d",
+ "studio": 2
+}

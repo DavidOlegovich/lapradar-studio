@@ -1,0 +1,43 @@
+{
+ "id": "abu-dhabi-2026-norris-penalty-red-bull-third",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.46,
+   "say": "Breaking. Norris has been handed a five-second penalty after the Abu Dhabi Grand Prix."
+  },
+  {
+   "start": 5.46,
+   "dur": 6.26,
+   "say": "He passed Russell on the last lap, but the stewards ruled he left the track and gained an advantage."
+  },
+  {
+   "start": 11.719999999999999,
+   "dur": 4.32,
+   "say": "Norris drops from fourth to fifth, and Russell moves up to fourth."
+  },
+  {
+   "start": 16.04,
+   "dur": 5.75,
+   "say": "McLaren lose two points and third in the constructors' goes to Red Bull, by a single point."
+  },
+  {
+   "start": 21.79,
+   "dur": 7.64,
+   "say": "In the drivers' standings Russell is third on two hundred ninety-four, with Norris fourth, just one point ahead of Hamilton."
+  },
+  {
+   "start": 29.43,
+   "dur": 3.06,
+   "say": "The updated final standings are on LapRadar."
+  }
+ ],
+ "title": "Norris penalty: Red Bull third in the constructors'",
+ "caption": "A five-second penalty for Norris after the flag and third in the constructors' goes from McLaren to Red Bull. 485 to 484 #LapRadar #F1 #Norris #RedBull #McLaren",
+ "slug": "abu-dhabi-2026-norris-penalty-red-bull-third",
+ "digest": "6de706f18e425938",
+ "studio": 2
+}

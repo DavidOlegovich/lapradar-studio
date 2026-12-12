@@ -1,0 +1,73 @@
+{
+ "id": "f1-2026-season-quiz-10-questions",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.21,
+   "say": "How big a Formula One fan are you? Ten questions on the twenty twenty-six season. Pause and answer."
+  },
+  {
+   "start": 6.21,
+   "dur": 8.32,
+   "say": "Question one. How many points did Lance Stroll score this season? The answer: zero. All seven of Aston Martin's points came from Alonso."
+  },
+  {
+   "start": 14.530000000000001,
+   "dur": 6.78,
+   "say": "Question two. What was the qualifying score between Alonso and Stroll? The answer: nineteen to two to Alonso."
+  },
+  {
+   "start": 21.310000000000002,
+   "dur": 7.52,
+   "say": "Question three. Where did Antonelli start when he won at Monza? The answer: nineteenth, the lowest-grid win of the season."
+  },
+  {
+   "start": 28.830000000000002,
+   "dur": 6.66,
+   "say": "Question four. Which race had the most overtakes? The answer: Las Vegas, with two hundred and twenty-three."
+  },
+  {
+   "start": 35.49,
+   "dur": 6.89,
+   "say": "Question five. Who topped the unofficial Destructors' Championship for crash damage? The answer: Ollie Bearman."
+  },
+  {
+   "start": 42.38,
+   "dur": 5.12,
+   "say": "Question six. Who took his first career pole at Monza? The answer: Pierre Gasly."
+  },
+  {
+   "start": 47.5,
+   "dur": 8.21,
+   "say": "Question seven. How many races did Hadjar miss with a wrist injury, and who replaced him? The answer: three, and Liam Lawson stood in."
+  },
+  {
+   "start": 55.71,
+   "dur": 7.41,
+   "say": "Question eight, a hard one. Who had the most special helmets this season? The answer: Piastri and Gasly, with nine each."
+  },
+  {
+   "start": 63.120000000000005,
+   "dur": 6.89,
+   "say": "Question nine. How many points did Ryo Hirakawa score in his one-off start for Haas in Mexico? The answer: one."
+  },
+  {
+   "start": 70.01,
+   "dur": 6.38,
+   "say": "Last question. How many points separated Red Bull and McLaren in the fight for third? The answer: one."
+  },
+  {
+   "start": 76.39,
+   "dur": 4.38,
+   "say": "How many did you get? Tell us in the comments. More F1 on LapRadar."
+  }
+ ],
+ "title": "How big an F1 fan are you? 10 questions on 2026",
+ "caption": "10 questions on the 2026 season, from Stroll to special helmets. Pause, answer and tell us your score in the comments #LapRadar #F1 #F1Quiz #Stroll #F12026",
+ "slug": "f1-2026-season-quiz-10-questions",
+ "digest": "8850e112b53f8c7d",
+ "studio": 2
+}

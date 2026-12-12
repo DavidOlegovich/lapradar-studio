@@ -1,0 +1,43 @@
+{
+ "id": "f2-2026-champion-dunne",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.95,
+   "say": "Alex Dunne is the Formula 2 champion. The Irish Rodin Motorsport driver sealed it in the final race of the year."
+  },
+  {
+   "start": 6.95,
+   "dur": 5.06,
+   "say": "He started the Abu Dhabi feature race just three points ahead of Nikola Tsolov."
+  },
+  {
+   "start": 12.01,
+   "dur": 5.58,
+   "say": "It was over at the first corner. Tsolov made a slow start and was then hit by Mari Boya."
+  },
+  {
+   "start": 17.59,
+   "dur": 6.09,
+   "say": "The damage ended Tsolov's race on the opening lap, and Dunne was champion whatever happened next."
+  },
+  {
+   "start": 23.68,
+   "dur": 5.29,
+   "say": "A brutal end for Tsolov, who won six races in the first seven rounds of the season."
+  },
+  {
+   "start": 28.97,
+   "dur": 3.81,
+   "say": "Find all the Formula 2 and Formula 3 results on LapRadar."
+  }
+ ],
+ "title": "Dunne is the Formula 2 champion",
+ "caption": "Settled at Turn 1: Tsolov is out and Alex Dunne is the Formula 2 champion #LapRadar #F2 #Formula2 #Dunne #AbuDhabiGP",
+ "slug": "f2-2026-champion-dunne",
+ "digest": "83a02e6ca46d3a12",
+ "studio": 2
+}

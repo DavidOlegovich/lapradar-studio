@@ -1,0 +1,43 @@
+{
+ "id": "lapradar-league-las-vegas-midweek",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.52,
+   "say": "We're halfway through Las Vegas week. Here's who's on top of the LapRadar League table."
+  },
+  {
+   "start": 5.52,
+   "dur": 5.75,
+   "say": "Shevtsov, the Yas Marina winner, leads again with a one twenty-seven point one three three."
+  },
+  {
+   "start": 11.27,
+   "dur": 4.95,
+   "say": "Vladimir is second, once more driving on a phone, just over two seconds back."
+  },
+  {
+   "start": 16.22,
+   "dur": 5.12,
+   "say": "Malcolm is third, a new name on the board, three point six seconds off the lead."
+  },
+  {
+   "start": 21.34,
+   "dur": 5.69,
+   "say": "Vegas is open until Monday, so there's still time to find those seconds. Then it's Suzuka."
+  },
+  {
+   "start": 27.03,
+   "dur": 4.49,
+   "say": "Free, right in your browser. Go to LapRadar and try to beat Shevtsov."
+  }
+ ],
+ "title": "LapRadar League: who leads in Vegas",
+ "caption": "Halfway through Las Vegas week. Shevtsov leads again, Vladimir is second on a phone and there are four days left #LapRadar #F1 #LasVegasGP #SimRacing #F1Game",
+ "slug": "lapradar-league-las-vegas-midweek",
+ "digest": "e137c30ec2559359",
+ "studio": 2
+}

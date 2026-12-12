@@ -1,0 +1,48 @@
+{
+ "id": "fia-awards-2026-shanghai-results",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.84,
+   "say": "The FIA's awards night took place in Shanghai, the first time China has crowned the champions of every series."
+  },
+  {
+   "start": 6.84,
+   "dur": 8.21,
+   "say": "Kimi Antonelli finally lifted the world championship trophy. The youngest champion ever, a hundred and one points clear of Verstappen."
+  },
+  {
+   "start": 15.05,
+   "dur": 4.09,
+   "say": "Mercedes collected the constructors' trophy, the team's ninth."
+  },
+  {
+   "start": 19.14,
+   "dur": 7.75,
+   "say": "Rookie of the Year is sixteen-year-old Belgian Dries Van Langendonck. Verstappen's protege won two titles in his first season."
+  },
+  {
+   "start": 26.89,
+   "dur": 6.32,
+   "say": "The other champions were honoured too: Evans in rallying, Toyota in endurance, Wehrlein in Formula E."
+  },
+  {
+   "start": 33.21,
+   "dur": 6.89,
+   "say": "And earlier this week, also in Shanghai, the FIA formally approved the return of V8 engines from twenty thirty."
+  },
+  {
+   "start": 40.1,
+   "dur": 3.64,
+   "say": "The season is officially over. Off-season on LapRadar."
+  }
+ ],
+ "title": "FIA Awards: Antonelli finally lifts the trophy",
+ "caption": "Antonelli finally lifted the world championship trophy. And the FIA's Rookie of the Year is a 16-year-old Verstappen protege #LapRadar #F1 #Antonelli #FIAAwards #Mercedes",
+ "slug": "fia-awards-2026-shanghai-results",
+ "digest": "5b77625aea57916d",
+ "studio": 2
+}

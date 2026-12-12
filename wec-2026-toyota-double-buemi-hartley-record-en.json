@@ -1,0 +1,48 @@
+{
+ "id": "wec-2026-toyota-double-buemi-hartley-record",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.41,
+   "say": "The year in endurance racing. After a tough season last time, Toyota are back on top."
+  },
+  {
+   "start": 5.41,
+   "dur": 7.29,
+   "say": "The biggest race of the year, the Le Mans 24 Hours, went to the number seven Toyota of Kobayashi, Conway and de Vries."
+  },
+  {
+   "start": 12.7,
+   "dur": 6.72,
+   "say": "Toyota sealed the manufacturers' title with a one-two in Barcelona with a round to spare. It's their eighth."
+  },
+  {
+   "start": 19.419999999999998,
+   "dur": 6.66,
+   "say": "The drivers' title was settled at Monza. Buemi, Hartley and Hirakawa finished eleventh and that was enough."
+  },
+  {
+   "start": 26.08,
+   "dur": 5.06,
+   "say": "For Buemi and Hartley it's a fifth world title. No one in WEC history has more."
+  },
+  {
+   "start": 31.139999999999997,
+   "dur": 5.46,
+   "say": "In all, sixty-six hours of racing, eight rounds in seven countries on four continents."
+  },
+  {
+   "start": 36.599999999999994,
+   "dur": 3.24,
+   "say": "More motorsport beyond Formula One on LapRadar."
+  }
+ ],
+ "title": "WEC 2026: Toyota is back, Buemi and Hartley set a record",
+ "caption": "A Le Mans win, both titles and a record. Buemi and Hartley are now five-time champions, more than anyone in WEC history #LapRadar #WEC #LeMans #Toyota #Endurance",
+ "slug": "wec-2026-toyota-double-buemi-hartley-record",
+ "digest": "084aafd48cec9dfc",
+ "studio": 2
+}

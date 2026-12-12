@@ -1,0 +1,43 @@
+{
+ "id": "abu-dhabi-2026-post-season-test-results",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.81,
+   "say": "Formula One's last day of the year is done. Isack Hadjar was quickest at the Abu Dhabi test."
+  },
+  {
+   "start": 5.81,
+   "dur": 4.95,
+   "say": "Hadjar did a hundred and thirteen laps and set his best time late in the day."
+  },
+  {
+   "start": 10.76,
+   "dur": 5.81,
+   "say": "Norris was second. Piastri drove the McLaren in the morning and Lando took over after lunch."
+  },
+  {
+   "start": 16.57,
+   "dur": 6.95,
+   "say": "Mercedes reserve Frederik Vesti was third and Ayumu Iwasa fourth in the second Red Bull. Piastri ended up fifth."
+  },
+  {
+   "start": 23.52,
+   "dur": 6.72,
+   "say": "A tough day for Ferrari, with technical problems for both Leclerc and Hamilton. Verstappen skipped the test."
+  },
+  {
+   "start": 30.24,
+   "dur": 4.84,
+   "say": "The cars won't run again until winter testing. Off-season news on LapRadar."
+  }
+ ],
+ "title": "Abu Dhabi test: Hadjar ends the year on top",
+ "caption": "The last day of F1 in 2026. Hadjar beat Norris late in the test, Verstappen sat it out and Ferrari had trouble again #LapRadar #F1 #Hadjar #RedBull #F1Testing",
+ "slug": "abu-dhabi-2026-post-season-test-results",
+ "digest": "2300c72e37fbd02d",
+ "studio": 2
+}

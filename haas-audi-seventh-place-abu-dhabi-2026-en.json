@@ -1,0 +1,41 @@
+{
+ "id": "haas-audi-seventh-place-abu-dhabi-2026",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.55,
+   "say": "Thirty one to twenty nine. Haas and Audi settle seventh in the constructors' standings in the final race."
+  },
+  {
+   "start": 6.55,
+   "dur": 5.81,
+   "say": "Bortoleto finished tenth in Qatar and scored Audi one point. The gap fell from three to two."
+  },
+  {
+   "start": 12.36,
+   "dur": 6.49,
+   "say": "Bearman was eleventh and admitted Haas threw that point away when the rival jumped him in the pit stops."
+  },
+  {
+   "start": 18.85,
+   "dur": 6.89,
+   "say": "Audi must outscore Haas by three. On a tie Haas stays ahead, with a best result of fifth against Audi's eighth."
+  },
+  {
+   "start": 25.740000000000002,
+   "dur": 4.95,
+   "say": "Seventh is estimated to be worth around ten million dollars more than eighth."
+  },
+  {
+   "start": 30.69,
+   "dur": 2.61,
+   "say": "See how this fight ends on LapRadar."
+  }
+ ],
+ "title": "Haas v Audi: two points for seventh",
+ "caption": "31 to 29. Seventh in the constructors' is worth millions and Abu Dhabi decides it #LapRadar #F1 #Haas #Audi #AbuDhabiGP",
+ "slug": "haas-audi-seventh-place-abu-dhabi-2026"
+}

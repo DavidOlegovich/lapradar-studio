@@ -1,0 +1,43 @@
+{
+ "id": "abu-dhabi-gp-2026-qualifying",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.04,
+   "say": "Isack Hadjar took the first pole of his career. He was fastest in all three parts of qualifying."
+  },
+  {
+   "start": 6.04,
+   "dur": 5.98,
+   "say": "His lap was a one twenty-three point nine five six. Nobody else went under eighty-four seconds."
+  },
+  {
+   "start": 12.02,
+   "dur": 6.04,
+   "say": "Antonelli and Russell are second and third. Verstappen is only fourth, he complained about grip."
+  },
+  {
+   "start": 18.06,
+   "dur": 5.29,
+   "say": "McLaren is further back: Piastri fifth, Norris seventh, with Hamilton between them."
+  },
+  {
+   "start": 23.349999999999998,
+   "dur": 5.35,
+   "say": "In the second part Bortoleto's car stopped on track and the session was red flagged."
+  },
+  {
+   "start": 28.699999999999996,
+   "dur": 5.75,
+   "say": "The last race of the season is tomorrow. Check the start in your own time zone on LapRadar."
+  }
+ ],
+ "title": "Hadjar on pole in Abu Dhabi",
+ "caption": "Hadjar's first career pole, Mercedes second and third, Verstappen fourth #LapRadar #F1 #AbuDhabiGP #Hadjar #RedBull",
+ "slug": "abu-dhabi-gp-2026-qualifying",
+ "digest": "87a0a39581268265",
+ "studio": 2
+}

@@ -1,0 +1,43 @@
+{
+ "id": "f1-2027-ten-sprints",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.06,
+   "say": "Formula One will have a record ten Sprints in twenty twenty-seven, up from six."
+  },
+  {
+   "start": 5.06,
+   "dur": 6.44,
+   "say": "The big surprise is Monaco. The track where overtaking is almost impossible gets its first ever Sprint."
+  },
+  {
+   "start": 11.5,
+   "dur": 4.78,
+   "say": "The season starts with a Sprint in Bahrain and ends with one in Abu Dhabi."
+  },
+  {
+   "start": 16.28,
+   "dur": 5.29,
+   "say": "Seven more are in Australia, Japan, Montreal, Silverstone, Monza, Brazil and Qatar."
+  },
+  {
+   "start": 21.57,
+   "dur": 6.44,
+   "say": "The top eight score in a Sprint. Win all ten and that's eighty points, more than three Grand Prix wins."
+  },
+  {
+   "start": 28.01,
+   "dur": 6.32,
+   "say": "Which Sprint are you most excited for? Tell us in the comments and follow the off-season on LapRadar."
+  }
+ ],
+ "title": "10 Sprints in 2027, Monaco included",
+ "caption": "There will be 10 Sprints in 2027 instead of 6, and Monaco gets its first ever. Where the rest are and how many points are on offer #LapRadar #F1 #F1Sprint #MonacoGP #F12027",
+ "slug": "f1-2027-ten-sprints",
+ "digest": "e43a2291f2474d4e",
+ "studio": 2
+}

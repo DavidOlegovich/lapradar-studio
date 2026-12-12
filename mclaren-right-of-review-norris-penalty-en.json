@@ -1,0 +1,43 @@
+{
+ "id": "mclaren-right-of-review-norris-penalty",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.12,
+   "say": "McLaren disagree with Norris's penalty and are deciding whether to challenge it."
+  },
+  {
+   "start": 5.12,
+   "dur": 7.92,
+   "say": "The stakes are high. Five seconds handed third in the constructors' to Red Bull, worth around ten million dollars in prize money."
+  },
+  {
+   "start": 13.04,
+   "dur": 6.32,
+   "say": "A right of review must be requested within ninety-six hours of the race. McLaren have until Thursday."
+  },
+  {
+   "start": 19.36,
+   "dur": 7.06,
+   "say": "Disagreeing isn't enough. They need new evidence the stewards didn't have, like telemetry or another camera angle."
+  },
+  {
+   "start": 26.419999999999998,
+   "dur": 6.66,
+   "say": "It can work. This season Alpine got Gasly's Monaco podium back that way. But most requests are turned down."
+  },
+  {
+   "start": 33.08,
+   "dur": 5.06,
+   "say": "Will McLaren fight it? Tell us in the comments and follow the news on LapRadar."
+  }
+ ],
+ "title": "McLaren may challenge Norris penalty",
+ "caption": "One point and around 10 million dollars. McLaren are deciding whether to challenge Norris's penalty and only have until Thursday #LapRadar #F1 #McLaren #Norris #RedBull",
+ "slug": "mclaren-right-of-review-norris-penalty",
+ "digest": "0d3c008d72ba1a01",
+ "studio": 2
+}

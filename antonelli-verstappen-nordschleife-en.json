@@ -1,0 +1,41 @@
+{
+ "id": "antonelli-verstappen-nordschleife",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.95,
+   "say": "World champion Antonelli could share a car with Verstappen at the Nordschleife. Toto Wolff has already said yes."
+  },
+  {
+   "start": 6.95,
+   "dur": 5.52,
+   "say": "So far Antonelli has done just one lap of the Nordschleife, and that was in a road car."
+  },
+  {
+   "start": 12.469999999999999,
+   "dur": 6.38,
+   "say": "First he needs a special licence for the track. Verstappen had to get one too before racing GT3 there."
+  },
+  {
+   "start": 18.849999999999998,
+   "dur": 7.86,
+   "say": "Verstappen runs his own GT3 team on Mercedes-AMG cars. A Red Bull driver and the Mercedes champion could end up in the same car."
+  },
+  {
+   "start": 26.709999999999997,
+   "dur": 3.98,
+   "say": "If it all comes together, it happens in twenty twenty seven."
+  },
+  {
+   "start": 30.689999999999998,
+   "dur": 2.6,
+   "say": "Follow motorsport news on LapRadar."
+  }
+ ],
+ "title": "Antonelli and Verstappen together at the Nordschleife",
+ "caption": "The Mercedes champion and Verstappen in one car at the Nordschleife. Wolff has said yes #LapRadar #Antonelli #Verstappen #Nordschleife #GT3",
+ "slug": "antonelli-verstappen-nordschleife"
+}
