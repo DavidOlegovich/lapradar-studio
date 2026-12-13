@@ -33,6 +33,7 @@ def lint(v):
         ctl = ACT_CARS.get(t)
         if t == 'slide': ctl = {0, *a.get('followers', [1, 2])}
         if t == 'pit': ctl = {a.get('car', 0)} | ({a['rival']} if 'rival' in a else set())
+        if t == 'convoy' and a.get('ids'): ctl = set(a['ids'])
         if t == 'pitexit': ctl = {a.get('pitcar', 0), a.get('car', 1)}
         if t == 'duel' and sh.get('car', 0) == 1: out.append(f'сцена {i + 1}: duel с камерой на машине 1 — отстающая машина 0 пролетает сквозь камеру, ставь car 0')
         if ctl is not None and sh.get('car', 0) not in ctl: out.append(f'сцена {i + 1}: камера на машине {sh.get("car", 0)}, а act {t} двигает только {sorted(ctl)}')

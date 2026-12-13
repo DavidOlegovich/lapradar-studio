@@ -1,0 +1,147 @@
+# Серия «Команды», выпуск 1: история McLaren (выпуск 14.12.2026). Факты, по два источника:
+# Брюс: болезнь бедра, почти 3 года в больнице (Te Ara, History.com); победа в США-1959 в 22 года, рекорд держался 40+ лет (Goodwood, Wikipedia);
+# 1963 основал Bruce McLaren Motor Racing, мастерская в Нью-Молдене (Goodwood, Bleacher Report), в F1 с 1966 (mclaren.com, F1.com);
+# 1968 Спа, первая победа, не понял что первый (mclaren.com, Te Ara); Кан-Ам 5 титулов 1967–71 (mclaren.com honours, Te Ara), 1969 все 11 гонок (History.com, AMuS);
+# 2.6.1970 гибель в Гудвуде, 32 года (NZHistory, F1.com); 1974 Фиттипальди первый титул пилотов и конструкторов (F1.com, mclaren.com); 1976 Хант (Bleacher, mclaren.com);
+# Рон Деннис в 80-х (NZHistory, RaceFans); MP4/1 1981 первый карбоновый монокок (Motorsport.com, Autosport); MP4/4 15 из 16 (mclaren.com, Honda, Motorsport Magazine);
+# титулы 1984–91: Лауда, Прост ×3, Сенна ×3, Хаккинен 98/99, Хэмилтон 08, Норрис 25 (mclaren.com honours, F1.com); Ле-Ман 1995 с первой попытки, 3 Инди-500 (mclaren.com honours, Wikipedia);
+# 10 Кубков, больше только у Феррари 16 (F1.com, Crash). Без логотипов: только цвета эпох.
+_ERAS = [{"o": "f1r", "era": "60", "c": "papaya", "x": -4.6, "z": -1.6, "ry": 0.3}, {"o": "f1r", "era": "70", "c": "#f3f4f6", "a": "#e11d48", "x": -2.3, "z": -0.4, "ry": 0.15},
+         {"o": "f1r", "era": "80", "c": "#f3f4f6", "a": "#e11d48", "x": 0, "z": 0, "ry": 0}, {"o": "f1r", "era": "90", "c": "silver", "a": "#111827", "x": 2.3, "z": -0.4, "ry": -0.15},
+         {"o": "f1", "c": "papaya", "x": 4.6, "z": -1.6, "ry": -0.3}]
+_BRUCE = [{"o": "f1r", "era": "60", "c": "papaya", "s": 1.3, "x": 0, "ry": 0.3}]
+_TURBO = [{"o": "f1r", "era": "80", "c": "#f3f4f6", "a": "#e11d48", "s": 1.15, "x": -2.4, "ry": 0.3}, {"o": "f1r", "era": "80", "c": "#f3f4f6", "a": "#e11d48", "s": 1.15, "x": 2.4, "ry": -0.3}]
+_CV = {"type": "convoy", "at": "straight", "v": 58}
+
+VIDEO = {
+ "slug": "mclaren-team-history",
+ "track": "spa-francorchamps",
+ "theme": "day",
+ "hq": {"cars": ["papaya", ["#f3f4f6", "#e11d48"], ["#f3f4f6", "#e11d48"], ["silver", "#111827"], "silver", "papaya", "papaya", ["papaya", "#111827"], ["#f3f4f6", "#e11d48"], "papaya"],
+        "models": ["f1-60", "f1-70", "f1-80", "f1-90", None, None, "proto", "gt", "f1-80", None], "lampFade": True},
+ "look": "cinema",
+ "titles": {"ru": "История McLaren: от мастерской до чемпионов", "en": "The McLaren story: from a small workshop to champions"},
+ "captions": {
+  "ru": "Межсезонье, и мы запускаем серию про команды. Первый выпуск про McLaren: от мастерской Брюса Макларена в 1963 году до титула Норриса. Про какую команду рассказать дальше? #LapRadar #McLaren #F1 #Formula1 #история",
+  "en": "Off-season means team stories. Episode one is McLaren: from Bruce McLaren's small workshop in 1963 to Norris's title. Which team should be next? #LapRadar #McLaren #F1 #Formula1 #history"
+ },
+ "shots": [
+  {"type": "stage", "items": _ERAS, "bg": "gold", "r": 15, "r2": 13, "h": 3.4, "h2": 3.0, "a0": 0.35, "a1": -0.25, "spin": 0.03, "ly": 0.6},
+  {"type": "chase", "car": 0, "dist": 8, "dist2": 7, "h": 2.6, "h2": 2.2, "side": 1.2, "side2": 0, "look": 30, "drop": 2.2, "noCut": True, "act": {**_CV, "ids": [0], "v": 50}},
+  {"type": "stage", "items": _BRUCE, "bg": "gold", "r": 9.5, "r2": 8, "h": 2.2, "h2": 1.8, "a0": 0.9, "a1": 0.2, "spin": 0.05, "ly": 0.5},
+  {"type": "low", "car": 0, "side": 2.6, "fw": 4.0, "h": 0.4, "fov": 52, "act": {**_CV, "ids": [0], "v": 52}},
+  {"type": "chase", "car": 6, "dist": 10, "dist2": 9, "h": 3.2, "h2": 2.8, "side": -1.5, "side2": 0.5, "look": 30, "drop": 2.5, "noCut": True, "act": {**_CV, "ids": [6, 7], "v": 62}},
+  {"type": "stage", "items": _BRUCE, "bg": "blue", "r": 11, "r2": 10, "h": 3.0, "h2": 3.4, "a0": -0.3, "a1": -0.6, "spin": 0.02, "ly": 0.5, "beams": False},
+  {"type": "chase", "car": 1, "dist": 9, "dist2": 8, "h": 3.0, "h2": 2.6, "side": 0, "side2": 1.0, "look": 30, "drop": 2.4, "noCut": True, "act": {**_CV, "ids": [1], "v": 56}},
+  {"type": "stage", "items": [{"o": "f1r", "era": "80", "c": "#f3f4f6", "a": "#e11d48", "s": 1.3, "x": 0, "ry": -0.3}], "bg": "blue", "r": 10, "r2": 8.5, "h": 1.8, "h2": 2.6, "a0": 1.2, "a1": 0.1, "spin": 0.05, "ly": 0.5},
+  {"type": "halo", "car": 2, "act": {**_CV, "ids": [2, 8], "v": 30}},
+  {"type": "stage", "items": _TURBO, "bg": "gold", "r": 13, "r2": 11, "h": 2.8, "h2": 3.2, "a0": 0.3, "a1": -0.3, "spin": 0.04, "ly": 0.6},
+  {"type": "carorbit", "car": 3, "r": 10, "r2": 9, "h": 1.8, "h2": 2.2, "a0": 2.4, "a1": 3.1, "fov": 46, "ly": 0.8, "act": {**_CV, "ids": [3, 4], "v": 22}},
+  {"type": "low", "car": 7, "side": -2.8, "fw": 4.5, "h": 0.45, "fov": 52, "act": {**_CV, "ids": [7], "v": 60}},
+  {"type": "chase", "car": 5, "dist": 10, "dist2": 9, "h": 3.6, "h2": 3.2, "side": 0, "side2": 0, "look": 30, "drop": 2.5, "noCut": True, "act": {**_CV, "ids": [5, 9], "v": 62}},
+  {"type": "stage", "items": _ERAS, "bg": "gold", "r": 14.5, "r2": 12.5, "h": 3.0, "h2": 3.6, "a0": -0.3, "a1": 0.3, "spin": 0.03, "ly": 0.6},
+  {"type": "chase", "car": 5, "dist": 26, "dist2": 28, "h": 10, "h2": 11, "side": -2, "side2": 0, "look": 30, "drop": 3, "noCut": True, "act": {**_CV, "ids": [5, 3, 1, 0], "v": 40}}
+ ],
+ "coverText": {"ru": {"head": "McLaren", "sub": "История команды · 1963–2025"}, "en": {"head": "McLaren", "sub": "Team story · 1963–2025"}},
+ "coverShot": {"type": "stage", "items": _ERAS, "bg": "gold", "r": 14, "h": 3.0, "a0": 0.2, "a1": 0.2, "spin": 0, "ly": 0.6},
+ "images": [
+  {"name": "cover", "w": 1200, "h": 630, "t": 2.0, "u": 0.5,
+   "shot": {"type": "stage", "items": _ERAS, "bg": "gold", "r": 16, "h": 2.8, "a0": 0.15, "a1": 0.15, "spin": 0, "ly": 0.6}}
+ ],
+ "scenes": {
+  "ru": [
+   {"kind": "title", "head": "McLaren", "chip": "История команды · выпуск 1",
+    "say": "Межсезонье, и на ЛапРадар стартует серия про команды. Первая история про Макларен, которую придумал один парень из Новой Зеландии.",
+    "hl": ["серия", "про", "команды"]},
+   {"kind": "big", "big": "22 года", "chip": "Брюс Макларен · Новая Зеландия",
+    "say": "В детстве Брюс почти три года провёл в больнице из-за болезни бедра. А в двадцать два выиграл Гран-при США и стал самым молодым победителем в истории. Рекорд продержался больше сорока лет.",
+    "hl": ["самым", "молодым"]},
+   {"kind": "big", "big": "1963", "chip": "своя команда",
+    "say": "В шестьдесят третьем он основал свою команду. Начинали в маленькой мастерской под Лондоном, а в Формулу-1 пришли в шестьдесят шестом.",
+    "hl": ["свою", "команду"]},
+   {"kind": "big", "big": "1968", "chip": "Спа · первая победа",
+    "say": "В шестьдесят восьмом Брюс сам выиграл Гран-при Бельгии в Спа на машине своего имени. И даже не сразу понял, что финишировал первым.",
+    "hl": ["не", "сразу", "понял"]},
+   {"kind": "big", "big": "11 из 11", "chip": "Кан-Ам · 5 титулов подряд",
+    "say": "А в Америке оранжевые Макларены разносили серию Кан-Ам. Пять титулов подряд, а в шестьдесят девятом они выиграли все одиннадцать гонок сезона.",
+    "hl": ["все", "одиннадцать"]},
+   {"kind": "big", "big": "1970", "chip": "2 июня · Гудвуд",
+    "say": "Но второго июня семидесятого Брюс погиб на тестах в Гудвуде. Ему было всего тридцать два. Команда осталась и продолжила его дело.",
+    "hl": ["тридцать", "два"]},
+   {"kind": "big", "big": "1974 · 1976", "chip": "Фиттипальди и Хант",
+    "say": "В семьдесят четвёртом Эмерсон Фиттипальди принёс первый титул пилотов и первый Кубок конструкторов. А через два года чемпионом стал Джеймс Хант после легендарной битвы с Лаудой.",
+    "hl": ["первый", "титул"]},
+   {"kind": "big", "big": "1981", "chip": "первое шасси из карбона",
+    "say": "В восьмидесятых команду возглавил Рон Деннис. В восемьдесят первом Макларен первым в Формуле-1 сделал шасси целиком из углепластика. Сейчас так строят все болиды.",
+    "hl": ["целиком", "из", "углепластика"]},
+   {"kind": "big", "big": "15 из 16", "chip": "1988 · Сенна и Прост",
+    "say": "Потом пришли Сенна и Прост. В восемьдесят восьмом их Макларен выиграл пятнадцать гонок из шестнадцати. Одна из самых доминирующих машин в истории.",
+    "hl": ["пятнадцать", "из", "шестнадцати"]},
+   {"kind": "big", "big": "7 титулов", "chip": "Лауда · Прост · Сенна",
+    "say": "С восемьдесят четвёртого по девяносто первый пилоты Макларен взяли семь титулов за восемь сезонов. Лауда, трижды Прост и трижды Сенна.",
+    "hl": ["семь", "титулов"]},
+   {"kind": "big", "big": "1998 · 2008", "chip": "Хаккинен и Хэмилтон",
+    "say": "Дальше серебряная эпоха. Мика Хаккинен стал чемпионом в девяносто восьмом и девяносто девятом, а в две тысячи восьмом титул взял молодой Льюис Хэмилтон.",
+    "hl": ["серебряная", "эпоха"]},
+   {"kind": "big", "big": "Ле-Ман 1995", "chip": "Тройная корона",
+    "say": "Ещё Макларен выиграл Ле-Ман с первой попытки и три раза Инди-500. Это единственная команда, у которой есть Тройная корона автоспорта.",
+    "hl": ["Тройная", "корона"]},
+   {"kind": "big", "big": "2024 · 2025", "chip": "снова на вершине",
+    "say": "После долгой паузы папайя вернулась на вершину. Кубок конструкторов в двадцать четвёртом и двадцать пятом, а Ландо Норрис стал чемпионом мира.",
+    "hl": ["вернулась", "на", "вершину"]},
+   {"kind": "big", "big": "13 + 10", "chip": "титулов пилотов + Кубков",
+    "say": "Итого тринадцать титулов пилотов и десять Кубков конструкторов. Больше Кубков только у Феррари.",
+    "hl": ["тринадцать", "десять"]},
+   {"kind": "end", "tag": "LapRadar · lapradar.com",
+    "say": "Про какую команду рассказать в следующем выпуске? Пишите в комментариях. Больше автоспорта на ЛапРадар.",
+    "hl": ["следующем", "выпуске"]}
+  ],
+  "en": [
+   {"kind": "title", "head": "McLaren", "chip": "Team story · episode 1",
+    "say": "It's the off-season, so LapRadar is starting a series about the teams. First up is McLaren, the team dreamed up by one young man from New Zealand.",
+    "hl": ["series", "about", "the", "teams"]},
+   {"kind": "big", "big": "Age 22", "chip": "Bruce McLaren · New Zealand",
+    "say": "As a boy Bruce spent nearly three years in hospital with a hip disease. At twenty two he won the United States Grand Prix and became the youngest winner ever. That record stood for more than forty years.",
+    "hl": ["youngest", "winner"]},
+   {"kind": "big", "big": "1963", "chip": "his own team",
+    "say": "In nineteen sixty three he founded his own team. It started in a small workshop near London and reached Formula One in sixty six.",
+    "hl": ["his", "own", "team"]},
+   {"kind": "big", "big": "1968", "chip": "Spa · first win",
+    "say": "In sixty eight Bruce himself won the Belgian Grand Prix at Spa in a car bearing his name. He didn't even realise straight away that he had finished first.",
+    "hl": ["didn't", "even", "realise"]},
+   {"kind": "big", "big": "11 of 11", "chip": "Can-Am · 5 titles in a row",
+    "say": "In America the orange McLarens crushed the Can-Am series. Five titles in a row, and in sixty nine they won all eleven races.",
+    "hl": ["all", "eleven"]},
+   {"kind": "big", "big": "1970", "chip": "June 2 · Goodwood",
+    "say": "But on the second of June nineteen seventy Bruce was killed testing at Goodwood. He was only thirty two. The team carried on his work.",
+    "hl": ["thirty", "two"]},
+   {"kind": "big", "big": "1974 · 1976", "chip": "Fittipaldi and Hunt",
+    "say": "In seventy four Emerson Fittipaldi brought the first drivers' title and the first constructors' crown. Two years later James Hunt was champion after his legendary fight with Lauda.",
+    "hl": ["first", "drivers'", "title"]},
+   {"kind": "big", "big": "1981", "chip": "first carbon chassis",
+    "say": "In the eighties Ron Dennis took charge. In eighty one McLaren built the first Formula One chassis made entirely of carbon fibre. Today every car is built that way.",
+    "hl": ["entirely", "of", "carbon"]},
+   {"kind": "big", "big": "15 of 16", "chip": "1988 · Senna and Prost",
+    "say": "Then came Senna and Prost. In eighty eight their McLaren won fifteen of sixteen races. One of the most dominant cars in history.",
+    "hl": ["fifteen", "of", "sixteen"]},
+   {"kind": "big", "big": "7 titles", "chip": "Lauda · Prost · Senna",
+    "say": "From eighty four to ninety one McLaren drivers won seven titles in eight seasons. Lauda, Prost three times and Senna three times.",
+    "hl": ["seven", "titles"]},
+   {"kind": "big", "big": "1998 · 2008", "chip": "Hakkinen and Hamilton",
+    "say": "Then the silver era. Mika Hakkinen was champion in ninety eight and ninety nine, and in two thousand eight a young Lewis Hamilton took the title.",
+    "hl": ["silver", "era"]},
+   {"kind": "big", "big": "Le Mans 1995", "chip": "Triple Crown",
+    "say": "McLaren also won Le Mans at the first attempt and the Indy five hundred three times. It is the only team with motorsport's Triple Crown.",
+    "hl": ["Triple", "Crown"]},
+   {"kind": "big", "big": "2024 · 2025", "chip": "back on top",
+    "say": "After a long wait papaya was back on top. Constructors' titles in twenty twenty four and twenty twenty five, and Lando Norris became world champion.",
+    "hl": ["back", "on", "top"]},
+   {"kind": "big", "big": "13 + 10", "chip": "drivers' titles + constructors'",
+    "say": "That makes thirteen drivers' titles and ten constructors' crowns. Only Ferrari has more constructors' titles.",
+    "hl": ["thirteen", "ten"]},
+   {"kind": "end", "tag": "LapRadar · lapradar.com",
+    "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar.",
+    "hl": ["cover", "next"]}
+  ]
+ }
+}

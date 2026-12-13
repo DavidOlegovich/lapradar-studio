@@ -181,9 +181,10 @@ async function buildWorld(trackName, themeName) {
 
   // машины
   const cars = [];
-  const nCars = tr.cars ?? 8;
+  const nCars = Math.max(tr.cars ?? 8, (HQ && HQO.cars?.length) || 0);   /* hq.cars длиннее 8 → больше машин */
   for (let k = 0; k < nCars; k++) { const tc = k === 0 ? TYRE.soft : k % 3 === 1 ? TYRE.medium : TYRE.hard, oc = HQ && HQO.cars?.[k];   /* VIDEO.hq.cars: свои цвета машин [цвет, акцент, узор stripe|fade|split|band] по номерам (только HQ, по умолчанию как раньше) */
-    const m = oc ? makeCarHQ([].concat(oc)[0], tc, k, { a: [].concat(oc)[1], p: [].concat(oc)[2] }) : (HQ ? makeCarHQ : makeCar)(CAR_COLORS[k % CAR_COLORS.length], tc); scene.add(m.group); cars.push({ ...m, s0: L - k * 22 - (k > 3 ? 40 : 0), v: 72 - k * 0.7, lane: ((k % 3) - 1) * 2.2 }); }
+    const xm = HQ && (HQO.models?.[k] || HQO.model), xo = xm && xcMake(xm, oc ? [].concat(oc)[0] : CAR_COLORS[k % CAR_COLORS.length], k, { a: oc ? [].concat(oc)[1] : undefined });   /* VIDEO.hq.model(s): другие машины на трассе (gt, proto, rally, f1-60…f1-90) */
+    const m = xo || (oc ? makeCarHQ([].concat(oc)[0], tc, k, { a: [].concat(oc)[1], p: [].concat(oc)[2] }) : (HQ ? makeCarHQ : makeCar)(CAR_COLORS[k % CAR_COLORS.length], tc)); if (xo) m.group.visible = true; scene.add(m.group); cars.push({ ...m, s0: L - k * 22 - (k > 3 ? 40 : 0), v: 72 - k * 0.7, lane: ((k % 3) - 1) * 2.2 }); }
 
   const at = s => { s = ((s % L) + L) % L; const f = s / L * N, i = Math.floor(f) % N, j = (i + 1) % N, u = f - Math.floor(f); return { p: P[i].clone().lerp(P[j], u), t: TG[i].clone().lerp(TG[j], u).normalize(), n: NR[i].clone().lerp(NR[j], u).normalize(), i }; };
   const box = new THREE.Box3().setFromPoints(P); const size = box.getSize(new THREE.Vector3());
@@ -561,6 +562,8 @@ function stageItem(it) {
   if (it.o === 'stock') { const c = CIN ? (it.retro ? makeStockRetroHQ : makeStockHQ)(it.c || '#facc15', it.n, { a: it.a, w: it.w, p: it.p }) : makeStock(it.c || '#facc15', it.n); c.group.visible = true; return c.group; }   /* cinema: настоящий NextGen (retro — машина 1950-х) */
   if (it.o === 'bike') { const c = HQ ? makeBikeHQ(it.c || '#ef4444', { a: it.a, w: it.w, p: it.p, n: it.n }) : makeBike(it.c || '#ef4444'); c.group.visible = true; c.lean.rotation.z = it.lean ?? 0; c.pose?.(c.lean.rotation.z); return c.group; }   /* HQ: детальный мотоцикл, c — цвет или палитра (BK_PAL) */
   if (it.o === 'brick') return makeBrickCar(it.kind || 'f1', it.c || '#3b82f6').group;
+  if (it.o === 'f1r') { const c = makeF1Retro(it.c || '#f97316', String(it.era || '70'), { a: it.a }); c.group.visible = true; return c.group; }   /* ретро-болид F1 по эпохам */
+  if (it.o === 'gt' || it.o === 'proto' || it.o === 'rally') { const c = xcMake(it.o, it.c || '#3b82f6', 0, { a: it.a }); c.group.visible = true; return c.group; }   /* GT3, гиперкар, ралли */
   if (it.o === 'trophy') return makeTrophy(it.c);
   if (it.o === 'vtrophy') return makeNeonTrophy(it);
   if (it.o === 'podium') return makePodium();
@@ -845,7 +848,7 @@ function actStates(shot, lt, T, dur) {
       const sH = s0 + 58 * lt - 14 * dying * Math.max(0, lt - t1 + 0.6);
       put(0, sH, -c.inSign * 2.5 * dying * Math.exp(-(((lt - t1 - 0.4) / 0.9) ** 2)), { yaw: c.inSign * 0.35 * dying * Math.exp(-(((lt - t1 - 0.4) / 0.9) ** 2)) * (1 + 0.3 * Math.sin(lt * 8)), smoke: dying > 0.3 ? dying * Math.exp(-(((lt - t1 - 0.4) / 1) ** 2)) : 0, heat: 0.4 + 0.6 * tp });
       put(1, s0 + 58 * lt - 26 + 9 * dying * Math.max(0, lt - t1 + 0.6), 2.6 * dying); put(2, s0 + 58 * lt - 46 + 11 * dying * Math.max(0, lt - t1), -2.4 * dying); break; }
-    case 'convoy': { /* at: доля круга или 'straight' — начало главной прямой; t0: продолжение предыдущей сцены (секунды) */ const s = (a.at === 'straight' ? w.straight.s0 - 60 : (a.at ?? 0.1) * L) + (a.v ?? 62) * (lt + (a.t0 ?? 0)); [0, 1, 2, 3].slice(0, a.n ?? 4).forEach(k => put(k, s - k * 11, (k % 2 ? 1.8 : -1.8), { boost: k === 3 ? 0.35 : 0 }));
+    case 'convoy': { /* at: доля круга или 'straight' — начало главной прямой; t0: продолжение предыдущей сцены (секунды) */ const s = (a.at === 'straight' ? w.straight.s0 - 60 : (a.at ?? 0.1) * L) + (a.v ?? 62) * (lt + (a.t0 ?? 0)); if (a.ids) { hide(a.ids); a.ids.forEach((k, j) => put(k, s - j * 11, (j % 2 ? 1.8 : -1.8))); } else [0, 1, 2, 3].slice(0, a.n ?? 4).forEach(k => put(k, s - k * 11, (k % 2 ? 1.8 : -1.8), { boost: k === 3 ? 0.35 : 0 }));   /* ids: какие машины едут (номера в hq.cars) */
       for (let k = 4; k < Math.min(a.n ?? 4, world.cars.length); k++) put(k, s - k * 11, (k % 2 ? 1.8 : -1.8));   /* n > 4: пелетон до 8 машин (раньше n ограничивалось 4) */ break; }
     case 'bikes': { hide([]); const s = (a.at ?? 0.3) * L + 52 * lt; ex.bikes = w.bikes.slice(0, 3).map((_, k) => ({ ...trackPose(s - k * 8, (k - 1) * 2.4), lean: 1 }));
       ex.stock = w.stock.map((_, k) => ({ ...trackPose(s + 24 + k * 10, (k % 2 ? 1.8 : -1.8)) })); break; }
@@ -3300,3 +3303,126 @@ window.__w = () => world;
 window.__cam = () => camera;
 window.__cinf = () => CINF;
 window.__place = i => { const k = sceneAt(i), sc = spec.scenes[k], lt = i / fps - sceneStarts[k], T = i / fps + (sc.shot?.t0 ?? 0); applyActs(sc.shot, lt, T, sc.dur); placeCamera(camera, sc.shot, clamp(lt / sc.dur), T, sc, lt); };   /* отладка: только камера, без отрисовки */
+
+/* ================= ДРУГИЕ МАШИНЫ (14.12.2026): ретро-болиды F1 по эпохам, GT3, прототип/гиперкар, раллийная машина =================
+   Все без логотипов и спонсоров: только цвет команды (c) и акцент (a). Ось: +z вперёд, y вверх, как у makeCarHQ.
+   Стенд: {"o": "f1r", "era": "60"|"70"|"80"|"90", "c": ...}, {"o": "gt"}, {"o": "proto"}, {"o": "rally"}.
+   Трасса: VIDEO.hq.model = "gt" | "proto" | "rally" | "f1-60" | "f1-70" | "f1-80" | "f1-90" (все машины) или VIDEO.hq.models = [по номерам]. */
+function xcPaint(c) { return new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.3, metalness: 0.2, clearcoat: 1, clearcoatRoughness: 0.07, envMapIntensity: 1.15 }); }
+function xcMats(color, acc) {
+  const pp = cinPal(color, acc); if (pp) { color = pp.c; acc = pp.a; }
+  return { color, acc: acc || ACCENT[color] || '#f8fafc', paint: xcPaint(color), accent: xcPaint(acc || ACCENT[color] || '#f8fafc'),
+    black: new THREE.MeshStandardMaterial({ color: '#0a0b0d', roughness: 0.6, metalness: 0.1 }), carbon: new THREE.MeshStandardMaterial({ color: '#16171b', roughness: 0.45, metalness: 0.2 }),
+    glass: new THREE.MeshPhysicalMaterial({ color: '#0d1420', roughness: 0.05, metalness: 0.3, clearcoat: 1, envMapIntensity: 1.6 }),
+    chrome: new THREE.MeshStandardMaterial({ color: '#e8ebef', roughness: 0.15, metalness: 1, envMapIntensity: 1.3 }),
+    lamp: new THREE.MeshStandardMaterial({ color: '#ffffff', emissive: '#fff3d6', emissiveIntensity: 0.6, roughness: 0.2 }),
+    red: new THREE.MeshStandardMaterial({ color: '#ff2a2a', emissive: '#ff1a1a', emissiveIntensity: 0.5, roughness: 0.3 }) };
+}
+function xcWheels(g, list, o = {}) {   /* list: [x, z, r, w]; o.rim — цвет диска, o.wire — спицы (60-е) */
+  const rubber = new THREE.MeshStandardMaterial({ color: '#16171a', roughness: 0.85, envMapIntensity: 0.4 }), band = new THREE.MeshStandardMaterial({ color: o.band || '#16171a', roughness: 0.7 });
+  const rim = new THREE.MeshStandardMaterial({ color: o.rim || '#2a2d33', roughness: 0.3, metalness: 0.8, envMapIntensity: 1.2 }), wheels = [];
+  for (const [x, z, r, w] of list) { const wg = new THREE.Group(), sx = Math.sign(x) || 1;
+    const t = new THREE.Mesh(new THREE.CylinderGeometry(r, r, w, 36, 1), rubber); t.rotation.z = Math.PI / 2; t.castShadow = true; wg.add(t);
+    const tor = new THREE.Mesh(new THREE.TorusGeometry(r - w * 0.12, w * 0.12, 8, 36), rubber); tor.rotation.y = Math.PI / 2; tor.scale.set(1, 1, w / (w * 0.24) * 0.5); wg.add(tor);
+    for (const sd of [-1, 1]) { const face = new THREE.Mesh(new THREE.CircleGeometry(r * (o.wire ? 0.78 : 0.62), 28), rim); face.rotation.y = sd * Math.PI / 2; face.position.x = sd * (w / 2 + 0.003); wg.add(face);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(r * 0.8, 0.01, 5, 36), band); ring.rotation.y = Math.PI / 2; ring.position.x = sd * (w / 2 + 0.004); wg.add(ring);
+      if (o.wire) for (let i = 0; i < 12; i++) { const sp = new THREE.Mesh(new THREE.BoxGeometry(0.006, r * 1.5, 0.012), new THREE.MeshStandardMaterial({ color: '#cfd3d8', metalness: 1, roughness: 0.2 })); sp.rotation.x = i / 12 * Math.PI; sp.position.x = sd * (w / 2 + 0.008); wg.add(sp); }
+      else for (let i = 0; i < 5; i++) { const sp = new THREE.Mesh(new THREE.BoxGeometry(0.01, r * 0.9, 0.05), new THREE.MeshStandardMaterial({ color: '#0c0d10', roughness: 0.5 })); sp.rotation.x = i / 5 * Math.PI * 2; sp.position.set(sd * (w / 2 + 0.006), 0, 0); wg.add(sp); } }
+    wg.position.set(x, r, z); g.add(wg); wheels.push(wg); }
+  return { wheels, rubber, band };
+}
+function xcDriver(g, M, x, y, z, hc) {   /* шлем пилота в цвете акцента */
+  const h = new THREE.Group(), s = new THREE.Mesh(new THREE.SphereGeometry(0.15, 20, 14), xcPaint(hc || M.acc)); s.scale.set(1, 1.05, 1.15); h.add(s);
+  const v = new THREE.Mesh(new THREE.SphereGeometry(0.151, 20, 8, -0.9, 1.8, 1.25, 0.5), M.glass); v.rotation.y = 0; h.add(v); h.position.set(x, y, z); g.add(h); return h;
+}
+function xcFinish(g, wh, sz = [2.4, 6], sc = 1.15) {
+  const blob = new THREE.Mesh(new THREE.PlaneGeometry(sz[0], sz[1]), new THREE.MeshBasicMaterial({ map: hqBlob(), transparent: true, depthWrite: false, color: '#000000', opacity: 0.8 })); blob.rotation.x = -Math.PI / 2; blob.position.y = 0.02; g.add(blob);
+  g.scale.setScalar(sc); const flap = new THREE.Object3D(); g.add(flap);
+  return { group: g, ...wh, frontFlap: flap, rearFlap: flap.clone(), helmet: null, hq: true, R: (wh.R0 || 0.35) * sc };
+}
+function makeF1Retro(color, era = '70', opt = {}) {
+  const g = new THREE.Group(), M = xcMats(color, opt.a), add = (geo, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = true; g.add(o); return o; };
+  let wh;
+  if (era === '60') {   /* «сигара»: узкий круглый корпус, мотор открыт, крыльев нет, тонкие колёса со спицами */
+    add(hqLoft([[2.45, 0.05, 0.05, 0.05, 0.42, 2], [2.2, 0.2, 0.17, 0.15, 0.42, 2], [1.6, 0.3, 0.24, 0.2, 0.43, 2], [0.6, 0.36, 0.27, 0.23, 0.44, 2], [-0.4, 0.36, 0.25, 0.23, 0.44, 2], [-1.2, 0.3, 0.18, 0.2, 0.42, 2], [-1.9, 0.16, 0.1, 0.12, 0.42, 2]]), M.paint);
+    const nr = add(new THREE.CircleGeometry(0.15, 24), new THREE.MeshStandardMaterial({ color: '#f5f5f5', roughness: 0.5 }), 0, 0.68, 1.55); nr.rotation.x = -Math.PI / 2 + 0.25;
+    add(new THREE.TorusGeometry(0.2, 0.012, 6, 20, Math.PI), M.chrome, 0, 0.72, 0.62).rotation.x = -0.2;   /* ветровое стекло-козырёк */
+    for (let i = 0; i < 4; i++) for (const sd of [-1, 1]) add(hqRod([sd * 0.12, 0.55, -0.6 - i * 0.08], [sd * (0.18 + i * 0.03), 0.62, -2.1], 0.025), M.chrome);   /* выхлопные трубы */
+    add(new THREE.BoxGeometry(0.5, 0.22, 0.9), M.black, 0, 0.6, -1.0);
+    wh = xcWheels(g, [[0.78, 1.55, 0.3, 0.2], [-0.78, 1.55, 0.3, 0.2], [0.8, -1.35, 0.33, 0.28], [-0.8, -1.35, 0.33, 0.28]], { wire: true, rim: '#c9ced4' }); wh.R0 = 0.31;
+    for (const z of [1.55, -1.35]) for (const sd of [-1, 1]) { add(hqRod([sd * 0.25, 0.5, z], [sd * 0.7, 0.32, z], 0.015), M.chrome); add(hqRod([sd * 0.25, 0.3, z], [sd * 0.7, 0.28, z], 0.015), M.chrome); }
+    xcDriver(g, M, 0, 0.82, 0.25);
+  } else if (era === '70') {   /* клин: плоский широкий нос с крылом, высокий воздухозаборник над головой, большое заднее крыло, широкие слики */
+    add(hqLoft([[2.75, 0.12, 0.05, 0.05, 0.25, 4], [2.2, 0.28, 0.12, 0.1, 0.3, 4], [1.2, 0.36, 0.22, 0.14, 0.38, 4], [0.3, 0.38, 0.3, 0.16, 0.44, 4], [-0.6, 0.36, 0.25, 0.16, 0.44, 4], [-1.5, 0.28, 0.16, 0.14, 0.42, 4], [-2.0, 0.16, 0.08, 0.1, 0.4, 4]]), M.paint);
+    add(new THREE.BoxGeometry(1.7, 0.04, 0.45), M.paint, 0, 0.2, 2.55); for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.03, 0.18, 0.45), M.accent, sd * 0.86, 0.26, 2.55);
+    for (const sd of [-1, 1]) add(hqLoft([[0.7, 0.2, 0.14, 0.14, 0.36, 5, sd * 0.6], [-0.9, 0.22, 0.16, 0.14, 0.36, 5, sd * 0.62], [-1.3, 0.12, 0.1, 0.1, 0.34, 4, sd * 0.5]]), M.paint);
+    add(hqLoft([[0.1, 0.12, 0.05, 0.05, 1.05, 3], [-0.25, 0.16, 0.2, 0.05, 0.95, 3], [-0.9, 0.14, 0.14, 0.1, 0.82, 3], [-1.3, 0.08, 0.05, 0.08, 0.7, 3]]), M.accent);   /* воздухозаборник */
+    add(new THREE.CircleGeometry(0.1, 16), M.black, 0, 1.08, 0.12);
+    add(new THREE.BoxGeometry(1.5, 0.05, 0.5), M.paint, 0, 1.12, -2.15); for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.03, 0.32, 0.55), M.accent, sd * 0.76, 1.05, -2.15);
+    for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.04, 0.5, 0.08), M.black, sd * 0.2, 0.85, -2.0);
+    wh = xcWheels(g, [[0.82, 1.7, 0.32, 0.3], [-0.82, 1.7, 0.32, 0.3], [0.88, -1.45, 0.38, 0.55], [-0.88, -1.45, 0.38, 0.55]], { rim: '#c8a64a' }); wh.R0 = 0.35;
+    xcDriver(g, M, 0, 0.78, 0.35);
+  } else if (era === '80') {   /* турбо-эра: низкий клин, плоские понтоны, крыло сзади низко */
+    add(hqLoft([[2.85, 0.08, 0.05, 0.04, 0.22, 3], [2.0, 0.24, 0.13, 0.08, 0.27, 3], [0.8, 0.34, 0.22, 0.12, 0.34, 3], [0.0, 0.36, 0.25, 0.14, 0.38, 3], [-1.0, 0.32, 0.2, 0.14, 0.38, 3], [-2.0, 0.14, 0.1, 0.1, 0.36, 3]]), M.paint);
+    add(new THREE.BoxGeometry(1.75, 0.035, 0.42), M.accent, 0, 0.16, 2.65);
+    for (const sd of [-1, 1]) add(hqLoft([[0.9, 0.25, 0.1, 0.12, 0.3, 6, sd * 0.62], [-1.2, 0.27, 0.12, 0.12, 0.3, 6, sd * 0.64], [-1.6, 0.14, 0.06, 0.08, 0.28, 4, sd * 0.5]]), M.paint);
+    for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.12, 0.22, 1.6), M.accent, sd * 0.9, 0.3, -0.2);
+    add(new THREE.BoxGeometry(1.4, 0.06, 0.55), M.paint, 0, 0.92, -2.2); for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.03, 0.35, 0.6), M.accent, sd * 0.71, 0.86, -2.2);
+    wh = xcWheels(g, [[0.85, 1.75, 0.32, 0.32], [-0.85, 1.75, 0.32, 0.32], [0.88, -1.5, 0.36, 0.52], [-0.88, -1.5, 0.36, 0.52]], { rim: '#d8dbe0' }); wh.R0 = 0.34;
+    xcDriver(g, M, 0, 0.72, 0.35);
+  } else {   /* 90-е: поднятый нос, узкий корпус, высокое заднее крыло */
+    add(hqLoft([[3.1, 0.05, 0.04, 0.04, 0.42, 2.4], [2.6, 0.12, 0.1, 0.08, 0.46, 2.6], [1.6, 0.22, 0.17, 0.12, 0.52, 2.8], [0.6, 0.32, 0.25, 0.18, 0.5, 3], [-0.4, 0.33, 0.26, 0.2, 0.48, 3], [-1.4, 0.24, 0.16, 0.16, 0.44, 3], [-2.1, 0.1, 0.06, 0.08, 0.42, 2.6]]), M.paint);
+    add(new THREE.BoxGeometry(1.8, 0.03, 0.4), M.accent, 0, 0.14, 2.75); for (const sd of [-1, 1]) { add(new THREE.BoxGeometry(0.03, 0.22, 0.45), M.accent, sd * 0.9, 0.22, 2.75); add(hqRod([sd * 0.08, 0.36, 2.85], [sd * 0.08, 0.16, 2.8], 0.02), M.black); }
+    for (const sd of [-1, 1]) add(hqLoft([[0.75, 0.2, 0.16, 0.14, 0.4, 4, sd * 0.58], [-0.6, 0.22, 0.17, 0.14, 0.38, 4, sd * 0.6], [-1.3, 0.1, 0.07, 0.08, 0.34, 3, sd * 0.45]]), M.paint);
+    add(hqLoft([[0.05, 0.1, 0.06, 0.04, 0.95, 2.6], [-0.4, 0.14, 0.12, 0.06, 0.88, 2.6], [-1.4, 0.08, 0.05, 0.06, 0.66, 2.6]]), M.paint);
+    add(new THREE.BoxGeometry(1.0, 0.05, 0.42), M.paint, 0, 1.0, -2.25); add(new THREE.BoxGeometry(1.0, 0.04, 0.3), M.paint, 0, 0.82, -2.2); for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.03, 0.42, 0.55), M.accent, sd * 0.51, 0.88, -2.22);
+    wh = xcWheels(g, [[0.82, 1.8, 0.33, 0.3], [-0.82, 1.8, 0.33, 0.3], [0.84, -1.5, 0.35, 0.45], [-0.84, -1.5, 0.35, 0.45]], { rim: '#c8ccd2' }); wh.R0 = 0.34;
+    xcDriver(g, M, 0, 0.8, 0.25);
+  }
+  return xcFinish(g, wh, [2.4, 6.2], 1.15);
+}
+function xcBody(M, secs, mat) { return new THREE.Mesh(hqLoft(secs, 36), mat); }
+function makeGTCar(color, opt = {}) {   /* GT3: закрытый кузов, кабина, крылья над колёсами, большое заднее антикрыло */
+  const g = new THREE.Group(), M = xcMats(color, opt.a), add = (geo, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = true; g.add(o); return o; };
+  add(hqLoft([[2.35, 0.7, 0.12, 0.2, 0.42, 3], [2.0, 0.92, 0.22, 0.28, 0.48, 4], [1.2, 1.0, 0.3, 0.3, 0.55, 5], [0.0, 0.98, 0.32, 0.32, 0.55, 5], [-1.2, 1.0, 0.34, 0.3, 0.55, 5], [-2.0, 0.96, 0.3, 0.28, 0.58, 4], [-2.3, 0.85, 0.22, 0.24, 0.6, 3]], 36), M.paint);
+  add(hqLoft([[0.75, 0.55, 0.02, 0.02, 0.86, 2.4], [0.3, 0.68, 0.34, 0.02, 0.86, 3], [-0.6, 0.66, 0.36, 0.02, 0.86, 3], [-1.3, 0.6, 0.18, 0.02, 0.86, 3], [-1.7, 0.5, 0.02, 0.02, 0.86, 2.4]], 36), M.glass);   /* стёкла */
+  add(hqLoft([[0.2, 0.56, 0.4, 0.02, 0.86, 3], [-0.7, 0.55, 0.42, 0.02, 0.86, 3]], 28), M.paint).scale.set(0.98, 1.0, 1);   /* крыша */
+  for (const [z, sd] of [[1.55, 1], [1.55, -1], [-1.45, 1], [-1.45, -1]]) { const a = add(new THREE.CylinderGeometry(0.44, 0.44, 0.32, 24, 1, true, 0, Math.PI), M.paint, sd * 0.9, 0.36, z); a.rotation.z = Math.PI / 2; a.rotation.x = 0; }
+  for (const sd of [-1, 1]) { add(new THREE.BoxGeometry(0.28, 0.08, 0.04), M.lamp, sd * 0.6, 0.6, 2.33); add(new THREE.BoxGeometry(0.34, 0.06, 0.04), M.red, sd * 0.62, 0.78, -2.33); }
+  add(new THREE.BoxGeometry(1.2, 0.18, 0.04), M.black, 0, 0.36, 2.36);
+  add(hqFoil(0.42, 1.9, 0.12, 0.12), M.carbon, 0, 1.28, -1.9); for (const sd of [-1, 1]) { add(new THREE.BoxGeometry(0.03, 0.26, 0.5), M.carbon, sd * 0.95, 1.25, -2.1); add(new THREE.BoxGeometry(0.04, 0.4, 0.12), M.carbon, sd * 0.35, 1.05, -1.95); }
+  add(new THREE.BoxGeometry(1.9, 0.03, 0.3), M.carbon, 0, 0.18, 2.35); add(new THREE.BoxGeometry(0.3, 0.3, 0.02), new THREE.MeshStandardMaterial({ color: '#f5f5f5' }), 0.78, 0.55, 0).rotation.y = Math.PI / 2;
+  const wh = xcWheels(g, [[0.88, 1.55, 0.35, 0.32], [-0.88, 1.55, 0.35, 0.32], [0.88, -1.45, 0.36, 0.34], [-0.88, -1.45, 0.36, 0.34]], { rim: '#1f2227' }); wh.R0 = 0.36;
+  return xcFinish(g, wh, [2.5, 5.6], 1.1);
+}
+function makeProto(color, opt = {}) {   /* гиперкар/прототип: длинный низкий кузов, закрытая кабина-пузырь, плавник, широкое крыло */
+  const g = new THREE.Group(), M = xcMats(color, opt.a), add = (geo, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = true; g.add(o); return o; };
+  add(hqLoft([[2.75, 0.85, 0.06, 0.12, 0.24, 3], [2.2, 1.0, 0.16, 0.14, 0.3, 5], [1.3, 1.02, 0.22, 0.16, 0.36, 6], [0.0, 0.9, 0.2, 0.16, 0.38, 6], [-1.2, 1.02, 0.26, 0.16, 0.4, 6], [-2.2, 1.0, 0.24, 0.16, 0.42, 5], [-2.7, 0.9, 0.14, 0.12, 0.44, 4]], 36), M.paint);
+  for (const sd of [-1, 1]) { add(hqLoft([[2.2, 0.22, 0.2, 0.05, 0.5, 3, sd * 0.78], [1.5, 0.24, 0.3, 0.05, 0.5, 3, sd * 0.8], [0.9, 0.18, 0.12, 0.05, 0.5, 3, sd * 0.78]]), M.paint); add(hqLoft([[-0.9, 0.22, 0.12, 0.05, 0.55, 3, sd * 0.8], [-1.5, 0.25, 0.32, 0.05, 0.55, 3, sd * 0.82], [-2.3, 0.2, 0.18, 0.05, 0.55, 3, sd * 0.8]]), M.paint); }
+  add(hqLoft([[1.1, 0.3, 0.02, 0.02, 0.6, 2.4], [0.5, 0.42, 0.32, 0.02, 0.6, 2.6], [-0.3, 0.42, 0.34, 0.02, 0.6, 2.6], [-1.0, 0.32, 0.2, 0.02, 0.6, 2.6], [-1.5, 0.15, 0.04, 0.02, 0.6, 2.4]], 32), M.glass);
+  add(hqLoft([[0.2, 0.43, 0.36, 0.02, 0.6, 2.6], [-0.5, 0.43, 0.37, 0.02, 0.6, 2.6]], 28), M.paint);
+  add(hqPlate([[-0.5, 0.95], [-2.5, 0.75], [-2.6, 0.55], [-1.0, 0.65]], 0.02), M.accent);   /* плавник */
+  add(hqFoil(0.4, 2.0, 0.1, 0.1), M.carbon, 0, 0.92, -2.35); for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.03, 0.42, 0.6), M.paint, sd * 1.0, 0.8, -2.5);
+  for (const sd of [-1, 1]) { add(new THREE.BoxGeometry(0.4, 0.03, 0.06), M.lamp, sd * 0.6, 0.42, 2.62); add(new THREE.BoxGeometry(0.9, 0.025, 0.04), M.red, sd * 0.5, 0.6, -2.72); }
+  add(new THREE.BoxGeometry(2.0, 0.03, 0.4), M.carbon, 0, 0.12, 2.6);
+  const wh = xcWheels(g, [[0.84, 1.6, 0.36, 0.32], [-0.84, 1.6, 0.36, 0.32], [0.84, -1.6, 0.36, 0.36], [-0.84, -1.6, 0.36, 0.36]], { rim: '#22252b' }); wh.R0 = 0.36;
+  return xcFinish(g, wh, [2.6, 6.4], 1.1);
+}
+function makeRallyCar(color, opt = {}) {   /* раллийный хэтчбек: короткий высокий кузов, расширенные арки, крыло на крышке багажника, брызговики */
+  const g = new THREE.Group(), M = xcMats(color, opt.a), add = (geo, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = true; g.add(o); return o; };
+  add(hqLoft([[2.0, 0.78, 0.16, 0.22, 0.55, 3], [1.6, 0.95, 0.28, 0.3, 0.6, 5], [0.6, 0.98, 0.32, 0.32, 0.62, 5], [-0.8, 0.98, 0.34, 0.32, 0.62, 5], [-1.75, 0.92, 0.36, 0.3, 0.64, 4], [-1.95, 0.85, 0.3, 0.26, 0.66, 3]], 36), M.paint);
+  add(hqLoft([[0.85, 0.58, 0.02, 0.02, 0.94, 2.4], [0.35, 0.74, 0.42, 0.02, 0.94, 3], [-1.2, 0.74, 0.45, 0.02, 0.94, 3], [-1.75, 0.7, 0.36, 0.02, 0.94, 3], [-1.9, 0.66, 0.1, 0.02, 0.94, 2.4]], 36), M.glass);
+  add(hqLoft([[0.25, 0.75, 0.48, 0.02, 0.94, 3], [-1.15, 0.75, 0.5, 0.02, 0.94, 3]], 28), M.paint);
+  add(new THREE.BoxGeometry(1.5, 0.05, 0.35), M.accent, 0, 1.48, -1.75); for (const sd of [-1, 1]) add(new THREE.BoxGeometry(0.03, 0.22, 0.4), M.accent, sd * 0.75, 1.4, -1.75);
+  for (const [z, sd] of [[1.3, 1], [1.3, -1], [-1.25, 1], [-1.25, -1]]) { const a = add(new THREE.CylinderGeometry(0.46, 0.46, 0.3, 24, 1, true, 0, Math.PI), M.paint, sd * 0.92, 0.4, z); a.rotation.z = Math.PI / 2; }
+  for (const sd of [-1, 1]) { add(new THREE.BoxGeometry(0.22, 0.25, 0.02), M.black, sd * 0.85, 0.22, -1.55); add(new THREE.BoxGeometry(0.3, 0.1, 0.04), M.lamp, sd * 0.55, 0.68, 2.0); add(new THREE.BoxGeometry(0.25, 0.1, 0.04), M.red, sd * 0.62, 0.9, -1.98); }
+  add(new THREE.BoxGeometry(1.4, 0.22, 0.04), M.black, 0, 0.4, 2.02); add(new THREE.BoxGeometry(0.1, 0.06, 0.3), M.black, 0, 1.47, 0.0);
+  const wh = xcWheels(g, [[0.9, 1.3, 0.34, 0.26], [-0.9, 1.3, 0.34, 0.26], [0.9, -1.25, 0.34, 0.26], [-0.9, -1.25, 0.34, 0.26]], { rim: '#f2f2f2' }); wh.R0 = 0.34;
+  return xcFinish(g, wh, [2.4, 5.0], 1.1);
+}
+function xcMake(model, color, k, opt = {}) {   /* model: gt | proto | rally | f1-60 | f1-70 | f1-80 | f1-90 */
+  const m = String(model || '');
+  if (m === 'gt') return makeGTCar(color, opt); if (m === 'proto') return makeProto(color, opt); if (m === 'rally') return makeRallyCar(color, opt);
+  if (m.startsWith('f1-')) return makeF1Retro(color, m.slice(3), opt);
+  return null;
+}
