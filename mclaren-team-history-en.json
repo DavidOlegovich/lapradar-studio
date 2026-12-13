@@ -1,0 +1,86 @@
+{
+ "id": "mclaren-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 8.89,
+   "say": "It's the off-season, so LapRadar is starting a series about the teams. First up is McLaren, the team dreamed up by one young man from New Zealand."
+  },
+  {
+   "start": 8.89,
+   "dur": 12.15,
+   "say": "As a boy Bruce spent nearly three years in hospital with a hip disease. At twenty two he won the United States Grand Prix and became the youngest winner ever. That record stood for more than forty years."
+  },
+  {
+   "start": 21.04,
+   "dur": 7.92,
+   "say": "In nineteen sixty three he founded his own team. It started in a small workshop near London and reached Formula One in sixty six."
+  },
+  {
+   "start": 28.96,
+   "dur": 9.35,
+   "say": "In sixty eight Bruce himself won the Belgian Grand Prix at Spa in a car bearing his name. He didn't even realise straight away that he had finished first."
+  },
+  {
+   "start": 38.31,
+   "dur": 7.64,
+   "say": "In America the orange McLarens crushed the Can-Am series. Five titles in a row, and in sixty nine they won all eleven races."
+  },
+  {
+   "start": 45.95,
+   "dur": 8.21,
+   "say": "But on the second of June nineteen seventy Bruce was killed testing at Goodwood. He was only thirty two. The team carried on his work."
+  },
+  {
+   "start": 54.160000000000004,
+   "dur": 10.84,
+   "say": "In seventy four Emerson Fittipaldi brought the first drivers' title and the first constructors' crown. Two years later James Hunt was champion after his legendary fight with Lauda."
+  },
+  {
+   "start": 65,
+   "dur": 9.86,
+   "say": "In the eighties Ron Dennis took charge. In eighty one McLaren built the first Formula One chassis made entirely of carbon fibre. Today every car is built that way."
+  },
+  {
+   "start": 74.86,
+   "dur": 7.86,
+   "say": "Then came Senna and Prost. In eighty eight their McLaren won fifteen of sixteen races. One of the most dominant cars in history."
+  },
+  {
+   "start": 82.72,
+   "dur": 7.92,
+   "say": "From eighty four to ninety one McLaren drivers won seven titles in eight seasons. Lauda, Prost three times and Senna three times."
+  },
+  {
+   "start": 90.64,
+   "dur": 8.84,
+   "say": "Then the silver era. Mika Hakkinen was champion in ninety eight and ninety nine, and in two thousand eight a young Lewis Hamilton took the title."
+  },
+  {
+   "start": 99.48,
+   "dur": 8.32,
+   "say": "McLaren also won Le Mans at the first attempt and the Indy five hundred three times. It is the only team with motorsport's Triple Crown."
+  },
+  {
+   "start": 107.80000000000001,
+   "dur": 9.01,
+   "say": "After a long wait papaya was back on top. Constructors' titles in twenty twenty four and twenty twenty five, and Lando Norris became world champion."
+  },
+  {
+   "start": 116.81000000000002,
+   "dur": 6.78,
+   "say": "That makes thirteen drivers' titles and ten constructors' crowns. Only Ferrari has more constructors' titles."
+  },
+  {
+   "start": 123.59000000000002,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The McLaren story: from a small workshop to champions",
+ "caption": "Off-season means team stories. Episode one is McLaren: from Bruce McLaren's small workshop in 1963 to Norris's title. Which team should be next? #LapRadar #McLaren #F1 #Formula1 #history",
+ "slug": "mclaren-team-history"
+}

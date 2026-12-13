@@ -1,0 +1,61 @@
+{
+ "id": "how-wec-was-born",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 7.98,
+   "say": "The World Endurance Championship. Where did it come from, and why does it race prototypes and Hypercars instead of single seaters?"
+  },
+  {
+   "start": 7.98,
+   "dur": 9.41,
+   "say": "It all started in nineteen twenty three with the first Le Mans twenty four hours. The race is still going and today it is the championship's biggest event."
+  },
+  {
+   "start": 17.39,
+   "dur": 8.32,
+   "say": "In fifty three the FIA launched the first world championship for sports cars. The first race was at Sebring, and Ferrari took the title."
+  },
+  {
+   "start": 25.71,
+   "dur": 7.58,
+   "say": "The championship changed its name many times and folded in ninety two. There was no world endurance title for twenty years."
+  },
+  {
+   "start": 33.29,
+   "dur": 9.92,
+   "say": "The comeback began with the Intercontinental Le Mans Cup in twenty ten. In June twenty eleven the FIA and the Le Mans organisers announced a new world championship."
+  },
+  {
+   "start": 43.21,
+   "dur": 7.75,
+   "say": "The first WEC race was held in March twenty twelve, at Sebring again, just like sixty years earlier. Audi won the first title."
+  },
+  {
+   "start": 50.96,
+   "dur": 7.64,
+   "say": "Then came the hybrid prototype era. Audi, Porsche and Toyota took turns winning Le Mans, each at least three times in a row."
+  },
+  {
+   "start": 58.6,
+   "dur": 7.29,
+   "say": "In twenty twenty one Hypercar became the top class. It started with just three manufacturers, and now there are eight."
+  },
+  {
+   "start": 65.89,
+   "dur": 7.35,
+   "say": "Ferrari returned to the top class and won Le Mans three years in a row, from twenty twenty three to twenty twenty five."
+  },
+  {
+   "start": 73.24,
+   "dur": 5.35,
+   "say": "Do you watch endurance racing? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "How WEC was born: from Le Mans 1923 to Hypercars",
+ "caption": "Where the World Endurance Championship came from and why it races prototypes and Hypercars. The WEC story in a minute #LapRadar #WEC #LeMans #Hypercar #motorsport",
+ "slug": "how-wec-was-born"
+}
