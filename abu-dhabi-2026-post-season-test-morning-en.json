@@ -1,0 +1,43 @@
+{
+ "id": "abu-dhabi-2026-post-season-test-morning",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.21,
+   "say": "The season is over, but the cars are back out. The last test of the year is under way in Abu Dhabi."
+  },
+  {
+   "start": 6.21,
+   "dur": 4.21,
+   "say": "Oscar Piastri was quickest in the morning, with fifty-four laps."
+  },
+  {
+   "start": 10.42,
+   "dur": 6.44,
+   "say": "Leclerc was second, almost a second back. His Ferrari stopped at the pit entry after just nine minutes."
+  },
+  {
+   "start": 16.86,
+   "dur": 5.12,
+   "say": "McLaren young driver Leonardo Fornaroli was third. Bortoleto fifth, Sainz sixth."
+  },
+  {
+   "start": 21.98,
+   "dur": 8.44,
+   "say": "Race drivers are trying next year's prototype tyres and young drivers are getting laps in this year's cars. So lap times aren't the point."
+  },
+  {
+   "start": 30.42,
+   "dur": 4.15,
+   "say": "We'll bring you the full day tonight. Test results on LapRadar."
+  }
+ ],
+ "title": "Abu Dhabi test: Piastri quickest in the morning",
+ "caption": "The season is over but the cars are back out. Piastri led the Abu Dhabi test morning by almost a second, while Leclerc stopped after nine minutes #LapRadar #F1 #AbuDhabiGP #Piastri #F1Testing",
+ "slug": "abu-dhabi-2026-post-season-test-morning",
+ "digest": "1796e37ca1049a7b",
+ "studio": 2
+}

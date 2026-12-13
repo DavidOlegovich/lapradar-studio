@@ -1,0 +1,48 @@
+{
+ "id": "abu-dhabi-gp-2026-race-result",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.29,
+   "say": "Max Verstappen won the last race of the season, passing Piastri with one lap to go."
+  },
+  {
+   "start": 5.29,
+   "dur": 6.49,
+   "say": "Verstappen, Piastri and champion Antonelli on the podium. It was Max's last race with engineer Lambiase."
+  },
+  {
+   "start": 11.780000000000001,
+   "dur": 6.0,
+   "say": "Norris fourth, Russell fifth, then both Ferraris. Polesitter Hadjar only eighth."
+  },
+  {
+   "start": 17.78,
+   "dur": 7.35,
+   "say": "McLaren take third in the constructors' by one point from Red Bull. But Norris is under investigation for track limits."
+  },
+  {
+   "start": 25.130000000000003,
+   "dur": 6.26,
+   "say": "Russell stays third in the drivers' standings. And Bearman's point keeps Haas seventh ahead of Audi."
+  },
+  {
+   "start": 31.39,
+   "dur": 4.15,
+   "say": "That's the season done, with Andrea Kimi Antonelli as champion."
+  },
+  {
+   "start": 35.54,
+   "dur": 2.6,
+   "say": "Final standings are on LapRadar."
+  }
+ ],
+ "title": "Verstappen wins the Abu Dhabi finale",
+ "caption": "A pass on Piastri with a lap to go and Verstappen wins. McLaren third in the constructors', pending an investigation #LapRadar #F1 #AbuDhabiGP #Verstappen #McLaren",
+ "slug": "abu-dhabi-gp-2026-race-result",
+ "digest": "bdb60ef43903f02d",
+ "studio": 2
+}

@@ -1,0 +1,53 @@
+{
+ "id": "qatar-gp-2026-qualifying",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.01,
+   "say": "Who took pole in Qatar? George Russell, and Mercedes locked out the front row."
+  },
+  {
+   "start": 5.01,
+   "dur": 6.72,
+   "say": "Russell set a one twenty-one point six nine five. Antonelli was one hundred twenty-eight thousandths behind."
+  },
+  {
+   "start": 11.73,
+   "dur": 3.92,
+   "say": "Both McLarens are on row two: Norris third, Piastri fourth."
+  },
+  {
+   "start": 15.65,
+   "dur": 5.06,
+   "say": "Verstappen is only sixth, behind his teammate Hadjar. Red Bull share row three."
+  },
+  {
+   "start": 20.71,
+   "dur": 6.04,
+   "say": "Leclerc is seventh, Hamilton ninth, and Lawson completes the top ten. Both Racing Bulls made Q3."
+  },
+  {
+   "start": 26.75,
+   "dur": 5.0,
+   "say": "Out in Q2: Bearman, Gasly, Bortoleto, Colapinto, Camara and Hulkenberg."
+  },
+  {
+   "start": 31.75,
+   "dur": 5.0,
+   "say": "And out in Q1: Sainz, Albon, Alonso, Stroll, Bottas and Perez."
+  },
+  {
+   "start": 36.75,
+   "dur": 3.69,
+   "say": "Check the race start in your own time zone on LapRadar."
+  }
+ ],
+ "title": "Qatar qualifying: Russell on pole, Antonelli second",
+ "caption": "",
+ "slug": "qatar-gp-2026-qualifying",
+ "digest": "4f6166f3f825d635",
+ "studio": 2
+}

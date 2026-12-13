@@ -1,0 +1,43 @@
+{
+ "id": "abu-dhabi-gp-2026-race-preview",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.84,
+   "say": "Red Bull and McLaren both have four hundred fifty-six points. If it stays a tie, Red Bull keeps third on wins."
+  },
+  {
+   "start": 6.84,
+   "dur": 2.66,
+   "say": "Red Bull starts from pole and fourth."
+  },
+  {
+   "start": 9.5,
+   "dur": 5.58,
+   "say": "McLaren has fifth and seventh. To take third they need to outscore Red Bull in the race."
+  },
+  {
+   "start": 15.08,
+   "dur": 5.46,
+   "say": "Third in the drivers' standings: Russell starts third, Hamilton sixth, Norris seventh."
+  },
+  {
+   "start": 20.54,
+   "dur": 5.52,
+   "say": "Haas and Audi fight for seventh. Both start outside the top ten, so every point counts."
+  },
+  {
+   "start": 26.06,
+   "dur": 3.06,
+   "say": "Follow the race in the LapRadar live centre."
+  }
+ ],
+ "title": "Abu Dhabi finale: how they line up",
+ "caption": "456 apiece and Red Bull starts from pole and fourth. How it lines up before the last race #LapRadar #F1 #AbuDhabiGP #RedBull #McLaren",
+ "slug": "abu-dhabi-gp-2026-race-preview",
+ "digest": "2b505a9b957178f0",
+ "studio": 2
+}

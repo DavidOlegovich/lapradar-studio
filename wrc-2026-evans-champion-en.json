@@ -1,0 +1,48 @@
+{
+ "id": "wrc-2026-evans-champion",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.26,
+   "say": "Motorsport isn't only Formula One. Rallying had one of the wildest finales in its history this year."
+  },
+  {
+   "start": 6.26,
+   "dur": 6.95,
+   "say": "Elfyn Evans had finished second in the world championship five times. It looked like the title would never come."
+  },
+  {
+   "start": 13.21,
+   "dur": 6.04,
+   "say": "He led into the Sardinia finale, fighting two Toyota team-mates, Oliver Solberg and Sami Pajari."
+  },
+  {
+   "start": 19.25,
+   "dur": 7.86,
+   "say": "On the final stage Evans had a puncture and the title was slipping to Solberg. Then, two corners from the end, Solberg went off."
+  },
+  {
+   "start": 27.11,
+   "dur": 6.15,
+   "say": "Final score: Evans two hundred and forty-three, Solberg two thirty-eight, Pajari two thirty-seven."
+  },
+  {
+   "start": 33.26,
+   "dur": 7.18,
+   "say": "Evans is Wales' first champion and Britain's first world rally champion since Richard Burns in two thousand and one."
+  },
+  {
+   "start": 40.44,
+   "dur": 3.24,
+   "say": "More motorsport beyond Formula One on LapRadar."
+  }
+ ],
+ "title": "WRC 2026: Evans is finally champion",
+ "caption": "Five times runner-up and finally world rally champion. Evans took the title when Solberg crashed two corners from the end of the season #LapRadar #WRC #ElfynEvans #Rally #Toyota",
+ "slug": "wrc-2026-evans-champion",
+ "digest": "3de5000238328049",
+ "studio": 2
+}

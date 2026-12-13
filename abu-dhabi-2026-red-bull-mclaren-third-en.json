@@ -1,0 +1,46 @@
+{
+ "id": "abu-dhabi-2026-red-bull-mclaren-third",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.98,
+   "say": "Four hundred and fifty six each. Red Bull and McLaren arrive in Abu Dhabi dead level on points."
+  },
+  {
+   "start": 5.98,
+   "dur": 5.81,
+   "say": "Red Bull is third only on wins, four to three. If it ends level again, Red Bull keeps third."
+  },
+  {
+   "start": 11.79,
+   "dur": 6.78,
+   "say": "A team can score up to forty three points in the race. There is no sprint in Abu Dhabi, so Sunday decides it."
+  },
+  {
+   "start": 18.57,
+   "dur": 7.24,
+   "say": "Verstappen has scored almost seventy percent of Red Bull's points. McLaren usually gets both cars home in the points."
+  },
+  {
+   "start": 25.810000000000002,
+   "dur": 7.64,
+   "say": "Third is worth roughly ten to eleven million dollars more than fourth. That is an estimate, exact payouts are not published."
+  },
+  {
+   "start": 33.45,
+   "dur": 6.09,
+   "say": "In the drivers' table Russell, Hamilton and Norris fight for third. Just eight points cover them."
+  },
+  {
+   "start": 39.540000000000006,
+   "dur": 5.58,
+   "say": "Follow the December sixth finale on LapRadar. Check the race time in your own time zone."
+  }
+ ],
+ "title": "Red Bull and McLaren tied before Abu Dhabi",
+ "caption": "456 apiece. Third in the constructors' standings comes down to the last race #LapRadar #F1 #AbuDhabiGP #RedBull #McLaren",
+ "slug": "abu-dhabi-2026-red-bull-mclaren-third"
+}

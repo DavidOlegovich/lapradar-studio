@@ -1,0 +1,43 @@
+{
+ "id": "fia-awards-2026-shanghai-preview",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.12,
+   "say": "Tomorrow Kimi Antonelli finally gets his hands on the world championship trophy."
+  },
+  {
+   "start": 5.12,
+   "dur": 8.04,
+   "say": "He became champion on the first of November in Mexico City, but the trophy wasn't there. The FIA wouldn't even bring it for photos."
+  },
+  {
+   "start": 13.16,
+   "dur": 6.61,
+   "say": "By tradition the champion's trophy is only handed over at the FIA's end-of-year ceremony, never at a race."
+  },
+  {
+   "start": 19.77,
+   "dur": 6.55,
+   "say": "This year the ceremony is in China for the first time, in Shanghai, with champions from every FIA series."
+  },
+  {
+   "start": 26.32,
+   "dur": 8.26,
+   "say": "Only then does Norris stop being reigning champion and hand the trophy over. If Antonelli wants a copy at home, he pays for it himself."
+  },
+  {
+   "start": 34.58,
+   "dur": 5.64,
+   "say": "It's streamed on the FIA YouTube channel, and we'll bring you the highlights on LapRadar."
+  }
+ ],
+ "title": "Antonelli finally gets the trophy: FIA Awards in Shanghai",
+ "caption": "Antonelli became champion on 1 November but only gets the real trophy tomorrow. The FIA Awards head to China for the first time #LapRadar #F1 #Antonelli #FIAAwards #Mercedes",
+ "slug": "fia-awards-2026-shanghai-preview",
+ "digest": "2485f7b1d4dc1ef1",
+ "studio": 2
+}

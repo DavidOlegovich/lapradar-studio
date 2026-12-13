@@ -1,0 +1,88 @@
+{
+ "id": "f1-fan-quiz-hard-1",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.41,
+   "say": "Ready for the hard level? Six questions for real Formula One fans. Can you handle it?"
+  },
+  {
+   "start": 5.41,
+   "dur": 9.71,
+   "say": "Question one. Who is the only posthumous world champion? Villeneuve, Rindt, or Clark?"
+  },
+  {
+   "start": 15.120000000000001,
+   "dur": 5.24,
+   "say": "Jochen Rindt! He died at Monza in nineteen seventy, and the title stayed with him."
+  },
+  {
+   "start": 20.36,
+   "dur": 11.82,
+   "say": "Question two. How much of the race distance must the leader cover for full points? Ninety, fifty, or seventy-five percent?"
+  },
+  {
+   "start": 32.18,
+   "dur": 5.92,
+   "say": "Seventy-five percent! Less than that and points are cut on a scale, with none before two laps."
+  },
+  {
+   "start": 38.1,
+   "dur": 10.79,
+   "say": "Question three. Which track is the longest on the twenty twenty-six calendar? Spa, Baku, or Silverstone?"
+  },
+  {
+   "start": 48.89,
+   "dur": 5.29,
+   "say": "Spa-Francorchamps, seven kilometres and four metres! The longest lap of the season."
+  },
+  {
+   "start": 54.18,
+   "dur": 11.59,
+   "say": "Question four. Which team won the very first Constructors' title in nineteen fifty-eight? Ferrari, Cooper, or Vanwall?"
+  },
+  {
+   "start": 65.77,
+   "dur": 6.38,
+   "say": "Vanwall! The British team took the Cup, while Hawthorn of Ferrari won the drivers' title by one point."
+  },
+  {
+   "start": 72.14999999999999,
+   "dur": 11.54,
+   "say": "Now a trick question! What's gone from Formula One cars since twenty twenty-six? The halo, DRS, or the hybrid system?"
+  },
+  {
+   "start": 83.69,
+   "dur": 5.52,
+   "say": "DRS! The wings are now active on every car, and there's an overtake mode for attacking."
+  },
+  {
+   "start": 89.21,
+   "dur": 9.36,
+   "say": "Last one. Who has the most Monaco Grand Prix wins? Senna, Schumacher, or Prost?"
+  },
+  {
+   "start": 98.57,
+   "dur": 4.32,
+   "say": "Ayrton Senna, with six! Schumacher and Graham Hill have five each."
+  },
+  {
+   "start": 102.88999999999999,
+   "dur": 6.95,
+   "say": "Six out of six: you're a paddock legend! Four or five: a real expert. Fewer: practice on the medium level first."
+  },
+  {
+   "start": 109.83999999999999,
+   "dur": 5.06,
+   "say": "Drop your score in the comments, and follow the races on the LapRadar live map."
+  }
+ ],
+ "title": "How big an F1 fan are you? Hard level",
+ "caption": "How big an F1 fan are you? Hard level: 6 questions for real experts, 4 seconds each. Drop your score in the comments! Live race map: lapradar.com",
+ "slug": "f1-fan-quiz-hard-1",
+ "digest": "f0cf3b11f567a4f5",
+ "studio": 2
+}

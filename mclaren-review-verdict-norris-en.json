@@ -1,0 +1,43 @@
+{
+ "id": "mclaren-review-verdict-norris",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.21,
+   "say": "The stewards have ruled on McLaren's request. There will be no review, and Norris's penalty stands."
+  },
+  {
+   "start": 6.21,
+   "dur": 4.89,
+   "say": "McLaren brought three-sixty camera footage from Norris's and Russell's cars."
+  },
+  {
+   "start": 11.1,
+   "dur": 8.09,
+   "say": "But the stewards said that footage was available on race day and could have been requested earlier. And it added no new perspective."
+  },
+  {
+   "start": 19.189999999999998,
+   "dur": 5.86,
+   "say": "So nothing changes. Red Bull are third in the constructors', McLaren fourth, one point apart."
+  },
+  {
+   "start": 25.049999999999997,
+   "dur": 6.04,
+   "say": "A rejected review can't be appealed. Around ten million dollars in prize money goes to Red Bull."
+  },
+  {
+   "start": 31.089999999999996,
+   "dur": 4.66,
+   "say": "Fair call? Tell us in the comments. The full season wrap is on LapRadar."
+  }
+ ],
+ "title": "No review: Red Bull stay third",
+ "caption": "The stewards turned McLaren down and Norris's penalty stands. Red Bull are third by a single point and there is no appeal #LapRadar #F1 #McLaren #Norris #RedBull",
+ "slug": "mclaren-review-verdict-norris",
+ "digest": "3d4f3045b1528745",
+ "studio": 2
+}

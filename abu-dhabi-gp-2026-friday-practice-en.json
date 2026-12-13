@@ -1,0 +1,48 @@
+{
+ "id": "abu-dhabi-gp-2026-friday-practice",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.58,
+   "say": "The last Friday of the season. Verstappen topped first practice, Norris took the second."
+  },
+  {
+   "start": 5.58,
+   "dur": 7.01,
+   "say": "Norris set a one twenty-five point one seven eight. Verstappen was just one hundred forty-one thousandths behind."
+  },
+  {
+   "start": 12.59,
+   "dur": 6.0,
+   "say": "Russell and Leclerc came next. Champion Antonelli was fifth, almost eight tenths off the top."
+  },
+  {
+   "start": 18.59,
+   "dur": 6.78,
+   "say": "In first practice Verstappen beat Leclerc by a quarter of a second. Reserve drivers were in four of the cars."
+  },
+  {
+   "start": 25.37,
+   "dur": 6.32,
+   "say": "For the Red Bull and McLaren fight over third, Friday ended level. Hadjar was sixth, Piastri seventh."
+  },
+  {
+   "start": 31.69,
+   "dur": 5.64,
+   "say": "And in the fight for seventh, both Audis were ahead of both Haas cars in second practice."
+  },
+  {
+   "start": 37.33,
+   "dur": 4.78,
+   "say": "Qualifying is tomorrow. Check the start in your own time zone on LapRadar."
+  }
+ ],
+ "title": "Abu Dhabi Friday: Verstappen and Norris",
+ "caption": "Verstappen topped FP1, Norris took FP2. Friday before the last race of the season #LapRadar #F1 #AbuDhabiGP #Norris #Verstappen",
+ "slug": "abu-dhabi-gp-2026-friday-practice",
+ "digest": "268f018cbcd07c16",
+ "studio": 2
+}

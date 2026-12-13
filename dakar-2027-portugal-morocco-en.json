@@ -1,0 +1,41 @@
+{
+ "id": "dakar-2027-portugal-morocco",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 7.06,
+   "say": "The twenty twenty seven Dakar leaves Saudi Arabia. The rally returns to Africa for the first time in twenty years."
+  },
+  {
+   "start": 7.06,
+   "dur": 7.12,
+   "say": "From the ninth to the twenty third of January. The start is in Loulé in southern Portugal, the finish in Marrakech."
+  },
+  {
+   "start": 14.18,
+   "dur": 6.44,
+   "say": "A prologue and twelve stages. After stage one the field crosses the Mediterranean overnight to Morocco."
+  },
+  {
+   "start": 20.62,
+   "dur": 7.06,
+   "say": "The whole route is almost eight thousand kilometres, with more than four thousand three hundred against the clock."
+  },
+  {
+   "start": 27.68,
+   "dur": 7.98,
+   "say": "The Saudi route was cancelled because of the conflict in the Middle East. The fiftieth Dakar in twenty twenty eight returns there."
+  },
+  {
+   "start": 35.66,
+   "dur": 3.46,
+   "say": "Follow the Dakar and all of motorsport on LapRadar."
+  }
+ ],
+ "title": "Dakar 2027: Portugal and Morocco",
+ "caption": "Dakar goes back to Africa for the first time in 20 years. Start in Portugal, finish in Marrakech #LapRadar #Dakar #Dakar2027 #RallyRaid #Motorsport",
+ "slug": "dakar-2027-portugal-morocco"
+}

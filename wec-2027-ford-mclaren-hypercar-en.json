@@ -1,0 +1,46 @@
+{
+ "id": "wec-2027-ford-mclaren-hypercar",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.58,
+   "say": "Ford and McLaren are joining Hypercar. Peugeot, Porsche and Alpine are on their way out."
+  },
+  {
+   "start": 5.58,
+   "dur": 5.41,
+   "say": "Eight makes are expected in Hypercar in twenty twenty seven: six stay and two arrive."
+  },
+  {
+   "start": 10.99,
+   "dur": 5.52,
+   "say": "Ford builds its prototype with Oreca. McLaren works with Dallara and United Autosports."
+  },
+  {
+   "start": 16.509999999999998,
+   "dur": 5.75,
+   "say": "It is Ford's first factory prototype in the top class at Le Mans since nineteen eighty two."
+  },
+  {
+   "start": 22.259999999999998,
+   "dur": 5.86,
+   "say": "Nine rounds, from Qatar in March to Bahrain in November. Silverstone is back on the calendar."
+  },
+  {
+   "start": 28.119999999999997,
+   "dur": 4.04,
+   "say": "The big one, the Le Mans twenty four hours, runs in mid June."
+  },
+  {
+   "start": 32.16,
+   "dur": 2.89,
+   "say": "Follow endurance racing news on LapRadar."
+  }
+ ],
+ "title": "WEC 2027: Ford and McLaren join Hypercar",
+ "caption": "Two newcomers, three exits and nine rounds. What 2027 holds for Hypercar #LapRadar #WEC #LeMans #Hypercar #Endurance",
+ "slug": "wec-2027-ford-mclaren-hypercar"
+}

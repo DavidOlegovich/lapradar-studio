@@ -1,0 +1,48 @@
+{
+ "id": "lapradar-league-howto",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.58,
+   "say": "One track a week, one hot lap, one leaderboard. Can you beat everyone around Yas Marina?"
+  },
+  {
+   "start": 5.58,
+   "dur": 5.58,
+   "say": "Go to LapRadar and tap LapRadar League. On your phone it lives under More at the bottom."
+  },
+  {
+   "start": 11.16,
+   "dur": 6.32,
+   "say": "Sign in with Google, Telegram or a username. You can drive without it, but only signed-in laps count."
+  },
+  {
+   "start": 17.48,
+   "dur": 4.89,
+   "say": "Hit Play for this week and set a time. Only your best lap goes on the board."
+  },
+  {
+   "start": 22.37,
+   "dur": 5.98,
+   "say": "There are four categories: PC or phone, cockpit or chase cam. Top-down camera laps don't count."
+  },
+  {
+   "start": 28.35,
+   "dur": 5.64,
+   "say": "Every Monday we crown the week's fastest and open a new track. Right now it's Yas Marina."
+  },
+  {
+   "start": 33.99,
+   "dur": 3.69,
+   "say": "Free, no download. Show us what you've got on LapRadar."
+  }
+ ],
+ "title": "How to join LapRadar League",
+ "caption": "A race of the week in your browser: set the fastest lap at Yas Marina. Sign in with Google or Telegram, four categories, results every Monday. lapradar.com",
+ "slug": "lapradar-league-howto",
+ "digest": "faf3750be3d9db2c",
+ "studio": 2
+}

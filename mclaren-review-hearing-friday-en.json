@@ -1,0 +1,43 @@
+{
+ "id": "mclaren-review-hearing-friday",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.61,
+   "say": "McLaren are challenging Norris's penalty after all. The team lodged its review request on Tuesday evening."
+  },
+  {
+   "start": 6.61,
+   "dur": 7.52,
+   "say": "The FIA has accepted it. The hearing is on Friday, with McLaren's representatives and the FIA sporting director called in."
+  },
+  {
+   "start": 14.129999999999999,
+   "dur": 6.61,
+   "say": "First the stewards decide whether McLaren really have new and significant evidence. If not, it ends there."
+  },
+  {
+   "start": 20.74,
+   "dur": 7.18,
+   "say": "Only if the evidence is accepted will they look again at Norris's fight with Russell and decide on the five seconds."
+  },
+  {
+   "start": 27.919999999999998,
+   "dur": 6.15,
+   "say": "If the penalty goes, Norris is back to fourth and third in the constructors' goes back to McLaren."
+  },
+  {
+   "start": 34.07,
+   "dur": 4.61,
+   "say": "We'll bring you the verdict as soon as it's out. Follow it on LapRadar."
+  }
+ ],
+ "title": "McLaren review: hearing on Friday",
+ "caption": "McLaren are fighting for third after all. The FIA has accepted their review of Norris's penalty and the hearing is on Friday #LapRadar #F1 #McLaren #Norris #RedBull",
+ "slug": "mclaren-review-hearing-friday",
+ "digest": "3de1db25d9b77de7",
+ "studio": 2
+}

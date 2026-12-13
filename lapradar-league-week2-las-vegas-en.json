@@ -1,0 +1,43 @@
+{
+ "id": "lapradar-league-week2-las-vegas",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.95,
+   "say": "A new track in LapRadar League: next week we race through Las Vegas at night."
+  },
+  {
+   "start": 4.95,
+   "dur": 5.18,
+   "say": "For now Shevtsov leads at Yas Marina with a one nineteen point eight eight three."
+  },
+  {
+   "start": 10.129999999999999,
+   "dur": 5.46,
+   "say": "You can still beat him until Monday. At midnight UTC we close the week and open Vegas."
+  },
+  {
+   "start": 15.59,
+   "dur": 5.29,
+   "say": "Night streets, neon and a long run down the Strip. Every braking point counts here."
+  },
+  {
+   "start": 20.88,
+   "dur": 5.35,
+   "say": "Four categories: PC or phone, cockpit or chase cam. Your best lap goes on the board."
+  },
+  {
+   "start": 26.229999999999997,
+   "dur": 4.49,
+   "say": "Free, right in your browser. Go to LapRadar and pick LapRadar League."
+  }
+ ],
+ "title": "LapRadar League: week 2 in Las Vegas",
+ "caption": "Yas Marina closes on Monday, then it's night-time Las Vegas. Beat the leader first, it's free in your browser #LapRadar #F1 #LasVegasGP #SimRacing #F1Game",
+ "slug": "lapradar-league-week2-las-vegas",
+ "digest": "838ab0b158f1766f",
+ "studio": 2
+}

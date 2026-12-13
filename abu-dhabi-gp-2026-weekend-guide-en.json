@@ -1,0 +1,41 @@
+{
+ "id": "abu-dhabi-gp-2026-weekend-guide",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.55,
+   "say": "The last round of the season, the Abu Dhabi Grand Prix. Here is what you need to know before the weekend."
+  },
+  {
+   "start": 6.55,
+   "dur": 7.75,
+   "say": "Fifty eight laps of Yas Marina, more than three hundred kilometres. The lap is five point three kilometres, run anticlockwise."
+  },
+  {
+   "start": 14.3,
+   "dur": 6.49,
+   "say": "The race has run here since two thousand nine. It starts in sunshine and finishes under the floodlights."
+  },
+  {
+   "start": 20.79,
+   "dur": 6.66,
+   "say": "There is no sprint. Two practices on Friday, final practice and qualifying on Saturday, the race on Sunday."
+  },
+  {
+   "start": 27.45,
+   "dur": 7.92,
+   "say": "Antonelli and Mercedes already have the titles. Third place for teams and drivers is still open, and so is seventh for the teams."
+  },
+  {
+   "start": 35.37,
+   "dur": 4.21,
+   "say": "Follow every session on LapRadar, with the live map and results."
+  }
+ ],
+ "title": "Abu Dhabi season finale guide",
+ "caption": "58 laps, a race from day into night and three fights still open #LapRadar #F1 #AbuDhabiGP #YasMarina #Formula1",
+ "slug": "abu-dhabi-gp-2026-weekend-guide"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "f1-2026-season-review",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.75,
+   "say": "Twenty-three races, new rules, eleven teams. Here's what made the twenty twenty-six season."
+  },
+  {
+   "start": 5.75,
+   "dur": 6.78,
+   "say": "The headline: Kimi Antonelli is world champion. At twenty, he's the youngest champion in Formula One history."
+  },
+  {
+   "start": 12.530000000000001,
+   "dur": 7.86,
+   "say": "Ten wins and four hundred forty-two points. He won five in a row early on, from China to Monaco, and sealed the title in Mexico."
+  },
+  {
+   "start": 20.39,
+   "dur": 3.64,
+   "say": "Mercedes got the new rules right and took both titles."
+  },
+  {
+   "start": 24.03,
+   "dur": 6.66,
+   "say": "Verstappen was second. Five wins, including the Abu Dhabi finale, where he passed Piastri with a lap to go."
+  },
+  {
+   "start": 30.69,
+   "dur": 6.55,
+   "say": "That was Max's last race with engineer Gianpiero Lambiase. They had worked together since twenty sixteen."
+  },
+  {
+   "start": 37.24,
+   "dur": 3.64,
+   "say": "Russell finished third, the best result of his career."
+  },
+  {
+   "start": 40.88,
+   "dur": 7.06,
+   "say": "Hamilton finally won in red, in Barcelona in June. He's the first driver to win for McLaren, Mercedes and Ferrari."
+  },
+  {
+   "start": 47.940000000000005,
+   "dur": 4.49,
+   "say": "And he beat Leclerc over a season for the first time, fifth to sixth."
+  },
+  {
+   "start": 52.43000000000001,
+   "dur": 7.46,
+   "say": "Last year's champion Norris gave up the crown and finished fourth, one point ahead of Hamilton. Piastri was only seventh."
+  },
+  {
+   "start": 59.89000000000001,
+   "dur": 7.86,
+   "say": "In his first Red Bull season Hadjar scored one hundred thirty points and took his first pole in the last qualifying of the year."
+  },
+  {
+   "start": 67.75000000000001,
+   "dur": 8.55,
+   "say": "Third in the constructors' came down to one point. McLaren lost it after the flag: Norris got a five-second penalty and Red Bull took third."
+  },
+  {
+   "start": 76.30000000000001,
+   "dur": 7.58,
+   "say": "Newcomers Cadillac, with Perez and Bottas, are still waiting for a point. Aston Martin and Honda ended the year with seven."
+  },
+  {
+   "start": 83.88000000000001,
+   "dur": 6.5,
+   "say": "Here's the final top ten."
+  },
+  {
+   "start": 90.38000000000001,
+   "dur": 5.41,
+   "say": "All the standings and season stories are on LapRadar. See you in twenty twenty-seven."
+  }
+ ],
+ "title": "Formula 1 2026: the season in review",
+ "caption": "The youngest champion, Hamilton's first Ferrari win and Max's farewell to Lambiase. The whole 2026 season in one video #LapRadar #F1 #Antonelli #F1Season #Formula1",
+ "slug": "f1-2026-season-review",
+ "digest": "dce8956d686ec7cd",
+ "studio": 2
+}

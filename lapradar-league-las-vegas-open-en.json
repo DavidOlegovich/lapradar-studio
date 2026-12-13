@@ -1,0 +1,43 @@
+{
+ "id": "lapradar-league-las-vegas-open",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.44,
+   "say": "Night-time Las Vegas is open. Week two of LapRadar League has begun."
+  },
+  {
+   "start": 4.44,
+   "dur": 5.12,
+   "say": "Shevtsov won week one at Yas Marina with a one nineteen point eight eight three."
+  },
+  {
+   "start": 9.56,
+   "dur": 5.58,
+   "say": "MACTXEB was second, six tenths back. Vladimir took third, and he was driving on a phone."
+  },
+  {
+   "start": 15.14,
+   "dur": 6.49,
+   "say": "Now everyone starts from zero. Night streets, neon and a long straight where every braking point counts."
+  },
+  {
+   "start": 21.630000000000003,
+   "dur": 6.49,
+   "say": "Vegas is open until next Monday, then it's Suzuka. Four categories, and your best lap goes on the board."
+  },
+  {
+   "start": 28.120000000000005,
+   "dur": 4.49,
+   "say": "Free, right in your browser. Go to LapRadar and pick LapRadar League."
+  }
+ ],
+ "title": "LapRadar League: Las Vegas is open",
+ "caption": "Yas Marina week is done and Shevtsov won it. Now it's night-time Las Vegas until next Monday, free in your browser #LapRadar #F1 #LasVegasGP #SimRacing #F1Game",
+ "slug": "lapradar-league-las-vegas-open",
+ "digest": "636fa27bc9b0e0e3",
+ "studio": 2
+}

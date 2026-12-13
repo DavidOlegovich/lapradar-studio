@@ -1,0 +1,41 @@
+{
+ "id": "honda-new-battery-2027",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 7.64,
+   "say": "Honda will redesign its engine battery for twenty twenty seven. The reason is the failures that hit Aston Martin all season."
+  },
+  {
+   "start": 7.64,
+   "dur": 5.98,
+   "say": "Stroll has fourteen retirements this season. In Brazil his battery failed twice in one weekend."
+  },
+  {
+   "start": 13.620000000000001,
+   "dur": 5.75,
+   "say": "In winter testing strong engine vibrations damaged the battery and Aston Martin barely ran."
+  },
+  {
+   "start": 19.37,
+   "dur": 7.52,
+   "say": "Quick fixes are no longer enough. For next season Honda changes the structure inside the battery to make it more reliable."
+  },
+  {
+   "start": 26.89,
+   "dur": 5.24,
+   "say": "Aston Martin is tenth in the constructors' standings, nine points behind Williams."
+  },
+  {
+   "start": 32.13,
+   "dur": 2.61,
+   "say": "Follow Formula One news on LapRadar."
+  }
+ ],
+ "title": "Honda redesigns its battery for 2027",
+ "caption": "14 Stroll retirements, vibrations and a new battery. What Honda changes for 2027 #LapRadar #F1 #Honda #AstonMartin #F12027",
+ "slug": "honda-new-battery-2027"
+}

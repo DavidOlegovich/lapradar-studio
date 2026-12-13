@@ -1,0 +1,53 @@
+{
+ "id": "valencia-motogp-2026-result",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.44,
+   "say": "Márquez was saying goodbye to MotoGP, but he did not win the finale. Raúl Fernández did, on an Aprilia."
+  },
+  {
+   "start": 6.44,
+   "dur": 4.15,
+   "say": "Márquez lost by two point two seconds. Pedro Acosta took third."
+  },
+  {
+   "start": 10.59,
+   "dur": 4.72,
+   "say": "It was Márquez's last MotoGP race. He ended his career with second place."
+  },
+  {
+   "start": 15.309999999999999,
+   "dur": 4.6,
+   "say": "Aprilia won the constructors' title and ended Ducati's six-year run."
+  },
+  {
+   "start": 19.909999999999997,
+   "dur": 6.95,
+   "say": "The fight for second in the championship. Bezzecchi finished fourth, Martín fifth, and silver went to Bezzecchi."
+  },
+  {
+   "start": 26.859999999999996,
+   "dur": 4.32,
+   "say": "In Moto2 the title went to Manuel González, ahead of Izan Guevara."
+  },
+  {
+   "start": 31.179999999999996,
+   "dur": 6.78,
+   "say": "It was the last race of the thousand cc era. From twenty twenty-seven the engines are eight hundred fifty cc."
+  },
+  {
+   "start": 37.959999999999994,
+   "dur": 3.69,
+   "say": "Season results and the live race map, only on LapRadar."
+  }
+ ],
+ "title": "Valencia result: Fernández wins, Márquez says goodbye and Aprilia takes its first title",
+ "caption": "",
+ "slug": "valencia-motogp-2026-result",
+ "digest": "214557efef5e2127",
+ "studio": 2
+}

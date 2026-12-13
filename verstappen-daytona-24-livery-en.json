@@ -1,0 +1,48 @@
+{
+ "id": "verstappen-daytona-24-livery",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.44,
+   "say": "While everyone else rests, Verstappen heads to America. In January he makes his Daytona 24 Hours debut."
+  },
+  {
+   "start": 6.44,
+   "dur": 3.98,
+   "say": "The race is at the end of January and opens the IMSA season."
+  },
+  {
+   "start": 10.42,
+   "dur": 4.38,
+   "say": "He'll drive a GT3 car with his number three, for Verstappen Racing."
+  },
+  {
+   "start": 14.8,
+   "dur": 7.64,
+   "say": "His team-mates are Jules Gounon and Dani Juncadella, who already won their class at Daytona together in twenty twenty-three."
+  },
+  {
+   "start": 22.44,
+   "dur": 6.55,
+   "say": "The livery was revealed this week: blue and silver like an energy drink can, with red and yellow details."
+  },
+  {
+   "start": 28.990000000000002,
+   "dur": 7.06,
+   "say": "At the Nurburgring 24 in May he was leading until a driveshaft failed four hours from the end. Now he tries again."
+  },
+  {
+   "start": 36.050000000000004,
+   "dur": 5.52,
+   "say": "Can Max win at the first attempt? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "Verstappen is going to the Daytona 24",
+ "caption": "No winter break for Verstappen. He makes his Daytona 24 debut in January, in a car painted like an energy drink can #LapRadar #Verstappen #Daytona24 #IMSA #F1",
+ "slug": "verstappen-daytona-24-livery",
+ "digest": "a9989ca68282af01",
+ "studio": 2
+}
