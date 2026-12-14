@@ -1,0 +1,46 @@
+{
+ "id": "lapradar-league-las-vegas-results",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.26,
+   "say": "Las Vegas week is over. The table flipped in the final days, and LapRadar League has a new champion."
+  },
+  {
+   "start": 6.26,
+   "dur": 5.35,
+   "say": "Philippe won with a one twenty-five point zero seven five. And he did it on a phone."
+  },
+  {
+   "start": 11.61,
+   "dur": 8.38,
+   "say": "Shevtsov, the Yas Marina winner, led for most of the week and even improved his lap. But he ended up second, one and a half seconds back."
+  },
+  {
+   "start": 19.990000000000002,
+   "dur": 4.78,
+   "say": "Artem was third, also on a phone, less than three tenths away from second."
+  },
+  {
+   "start": 24.770000000000003,
+   "dur": 5.58,
+   "say": "Nine drivers set times on the night track this week. Two weeks, two different champions."
+  },
+  {
+   "start": 30.35,
+   "dur": 6.21,
+   "say": "Now it's Suzuka, one of the toughest tracks on the calendar. It's open until next Monday, then Spa."
+  },
+  {
+   "start": 36.56,
+   "dur": 4.32,
+   "say": "Free, right in your browser. Go to LapRadar and try to win Suzuka."
+  }
+ ],
+ "title": "LapRadar League: Vegas results, Suzuka is open",
+ "caption": "Las Vegas is done. Philippe won it on a phone, Shevtsov was second and Artem third. Now it's Suzuka until next Monday, free in your browser #LapRadar #F1 #Suzuka #SimRacing #F1Game",
+ "slug": "lapradar-league-las-vegas-results"
+}

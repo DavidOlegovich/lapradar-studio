@@ -1,0 +1,51 @@
+{
+ "id": "feeney-supercars-champion-to-nascar",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.98,
+   "say": "The new Supercars champion is swapping Australia for America. Broc Feeney is heading to NASCAR."
+  },
+  {
+   "start": 5.98,
+   "dur": 7.46,
+   "say": "This year the Australian won Supercars, the country's top touring car series, for the first time. He is only twenty four."
+  },
+  {
+   "start": 13.440000000000001,
+   "dur": 5.75,
+   "say": "Now he has signed a multi-year deal with RFK Racing. His car will carry number ninety nine."
+  },
+  {
+   "start": 19.19,
+   "dur": 7.01,
+   "say": "His Cup Series debut is set for March seventh in Austin. Next season he will race a significant number of rounds."
+  },
+  {
+   "start": 26.200000000000003,
+   "dur": 6.38,
+   "say": "And he will still race the full Supercars season next year. Two series on opposite sides of the world."
+  },
+  {
+   "start": 32.580000000000005,
+   "dur": 3.58,
+   "say": "From twenty twenty eight he goes full time in NASCAR."
+  },
+  {
+   "start": 36.160000000000004,
+   "dur": 6.49,
+   "say": "Feeney will be the third Supercars star to move to NASCAR, after Marcos Ambrose and Shane van Gisbergen."
+  },
+  {
+   "start": 42.650000000000006,
+   "dur": 4.55,
+   "say": "Will he make it? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "Supercars champion Broc Feeney heads to NASCAR",
+ "caption": "Broc Feeney won Supercars and signed a multi-year deal with RFK Racing. Debut on March 7 in Austin, full NASCAR season from 2028 #LapRadar #NASCAR #Supercars #BrocFeeney #motorsport",
+ "slug": "feeney-supercars-champion-to-nascar"
+}
