@@ -1,0 +1,46 @@
+{
+ "id": "vasseur-resigns-ferrari",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 8.09,
+   "say": "Breaking news. Fred Vasseur is no longer Ferrari team principal. The team has accepted his resignation, and he leaves straight away."
+  },
+  {
+   "start": 8.09,
+   "dur": 6.15,
+   "say": "Vasseur arrived in Maranello in twenty twenty three from Sauber and ran the team for four seasons."
+  },
+  {
+   "start": 14.24,
+   "dur": 6.09,
+   "say": "In that time Ferrari finished second in the constructors championship twice, including this year."
+  },
+  {
+   "start": 20.33,
+   "dur": 6.49,
+   "say": "Officially he is leaving for personal reasons. And it comes less than two weeks after the season finale."
+  },
+  {
+   "start": 26.82,
+   "dur": 7.92,
+   "say": "It was a tense season. The drivers clashed on track and there was anger on the radio. But Ferrari bosses publicly backed Vasseur."
+  },
+  {
+   "start": 34.74,
+   "dur": 10.09,
+   "say": "For now Ferrari chief executive Benedetto Vigna runs the team. A new boss will be chosen before the twenty twenty seven season starts, from inside or outside the team."
+  },
+  {
+   "start": 44.83,
+   "dur": 7.46,
+   "say": "So, did he jump or was he pushed? And who would you put in charge? Tell us in the comments. More Formula One on LapRadar."
+  }
+ ],
+ "title": "Vasseur quits Ferrari",
+ "caption": "Fred Vasseur is no longer Ferrari team principal. He resigned with immediate effect and Benedetto Vigna takes interim charge. Did he jump or was he pushed? Who should replace him? #LapRadar #F1 #Ferrari #Vasseur #Formula1",
+ "slug": "vasseur-resigns-ferrari"
+}
