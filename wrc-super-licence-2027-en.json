@@ -1,0 +1,46 @@
+{
+ "id": "wrc-super-licence-2027",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.46,
+   "say": "Rallying is getting its own super licence, just like Formula One. Here's what changes."
+  },
+  {
+   "start": 5.46,
+   "dur": 5.64,
+   "say": "The decision was made at the FIA World Motor Sport Council in Shanghai on December tenth."
+  },
+  {
+   "start": 11.1,
+   "dur": 6.84,
+   "say": "WRC becomes the second FIA world championship after Formula One where you can't start without a super licence."
+  },
+  {
+   "start": 17.939999999999998,
+   "dur": 5.86,
+   "say": "The licence will be required for crews in the top Rally1 class, drivers and co-drivers alike."
+  },
+  {
+   "start": 23.799999999999997,
+   "dur": 5.41,
+   "say": "It all starts in twenty twenty seven, together with the new generation of rally cars."
+  },
+  {
+   "start": 29.209999999999997,
+   "dur": 4.89,
+   "say": "And the main drivers' title will be renamed WRC1, open only to Rally1 crews."
+  },
+  {
+   "start": 34.099999999999994,
+   "dur": 5.64,
+   "say": "Does rallying need a super licence? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "WRC brings in a super licence, just like F1",
+ "caption": "From 2027 Rally1 drivers and co-drivers will need an FIA super licence. WRC becomes the second world championship after F1 with such a system #LapRadar #WRC #Rally #FIA #motorsport",
+ "slug": "wrc-super-licence-2027"
+}

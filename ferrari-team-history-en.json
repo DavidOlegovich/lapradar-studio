@@ -1,0 +1,76 @@
+{
+ "id": "ferrari-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 9.01,
+   "say": "Episode two of our team series. With Vasseur gone, it's the perfect time to look back at how Ferrari became the most successful team in Formula One."
+  },
+  {
+   "start": 9.01,
+   "dur": 7.12,
+   "say": "Enzo Ferrari founded the Scuderia back in nineteen twenty nine. At first it raced other people's cars, Alfa Romeos."
+  },
+  {
+   "start": 16.13,
+   "dur": 5.01,
+   "say": "After the war, in forty seven, Enzo built the first car carrying his own name."
+  },
+  {
+   "start": 21.14,
+   "dur": 6.21,
+   "say": "Ferrari is the only team that has raced in every Formula One season, right from the very first one."
+  },
+  {
+   "start": 27.35,
+   "dur": 6.78,
+   "say": "The first Formula One win came from Argentina's Jose Froilan Gonzalez at the British Grand Prix in fifty one."
+  },
+  {
+   "start": 34.13,
+   "dur": 5.98,
+   "say": "Then Alberto Ascari brought Ferrari its first championship titles in fifty two and fifty three."
+  },
+  {
+   "start": 40.11,
+   "dur": 5.58,
+   "say": "The seventies belonged to Niki Lauda. He was champion in seventy five and seventy seven."
+  },
+  {
+   "start": 45.69,
+   "dur": 8.89,
+   "say": "After Jody Scheckter in seventy nine came the drought. Twenty one years without a drivers' champion, and in eighty eight Enzo himself passed away."
+  },
+  {
+   "start": 54.58,
+   "dur": 7.41,
+   "say": "Michael Schumacher changed everything. From two thousand to two thousand four he was world champion five times in a row."
+  },
+  {
+   "start": 61.989999999999995,
+   "dur": 7.98,
+   "say": "The most recent drivers' title came from Kimi Raikkonen in two thousand seven. The last constructors' crown followed a year later."
+  },
+  {
+   "start": 69.97,
+   "dur": 5.69,
+   "say": "That's fifteen drivers' titles and sixteen constructors' crowns. More than any other team."
+  },
+  {
+   "start": 75.66,
+   "dur": 6.78,
+   "say": "Today Hamilton and Leclerc drive for Ferrari, and the team is looking for a new boss. Can he end the drought?"
+  },
+  {
+   "start": 82.44,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Ferrari story: from Enzo to Hamilton",
+ "caption": "Team stories, episode 2: Ferrari. The only team in every Formula 1 season, 15 drivers' titles and 16 constructors' crowns. Which team should be next? #LapRadar #Ferrari #F1 #Formula1 #history",
+ "slug": "ferrari-team-history"
+}
