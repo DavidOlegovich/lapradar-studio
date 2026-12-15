@@ -1,0 +1,15 @@
+name: probe
+# Проверка озвученных роликов на lapradar.com: скачивает файлы из probe.sh и кладёт в ветку probe-results
+on: { push: { branches: [probe] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p out; bash probe.sh > probe.txt 2>&1 || true
+          git config user.name DavidOlegovich; git config user.email DavidOlegovich@users.noreply.github.com
+          mkdir /tmp/r && cp -r out probe.txt /tmp/r/
+          git checkout --orphan probe-results && git rm -rq --cached . && rm -rf ./* .github
+          cp -r /tmp/r/* . && git add -A && git commit -qm "probe $(date -u +%FT%TZ)" && git push -f origin probe-results
