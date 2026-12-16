@@ -1,0 +1,46 @@
+{
+ "id": "lapradar-league-suzuka-midweek",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.26,
+   "say": "Half of Suzuka week is done. Let's see who leads LapRadar League."
+  },
+  {
+   "start": 4.26,
+   "dur": 6.66,
+   "say": "Vegas winner Philippe is on top again with a one twenty-two point nine two five, and once again on a phone."
+  },
+  {
+   "start": 10.92,
+   "dur": 4.32,
+   "say": "Shevtsov, on PC in the cockpit view, is almost two seconds behind."
+  },
+  {
+   "start": 15.24,
+   "dur": 3.81,
+   "say": "Malcolm is third, with half a week left to close the gap."
+  },
+  {
+   "start": 19.05,
+   "dur": 3.98,
+   "say": "And in fourth is this week's newcomer Vladimir from Germany."
+  },
+  {
+   "start": 23.03,
+   "dur": 6.15,
+   "say": "Suzuka is open until Monday. Then it's Spa, with the Eau Rouge climb we've just added to the game."
+  },
+  {
+   "start": 29.18,
+   "dur": 4.66,
+   "say": "Free, right in your browser. Go to LapRadar and try to beat the leaders."
+  }
+ ],
+ "title": "LapRadar League: Suzuka midweek",
+ "caption": "Suzuka midweek. Philippe leads again with a 1:22.925, Shevtsov is second and Malcolm third. Time to beat them until Monday, free in your browser #LapRadar #F1 #Suzuka #SimRacing #F1Game",
+ "slug": "lapradar-league-suzuka-midweek"
+}

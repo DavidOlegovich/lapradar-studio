@@ -1,0 +1,76 @@
+{
+ "id": "williams-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 8.15,
+   "say": "Episode three of our team series. Williams started in an old carpet warehouse and became one of the most successful teams in history."
+  },
+  {
+   "start": 8.15,
+   "dur": 8.44,
+   "say": "In seventy seven Frank Williams and engineer Patrick Head founded a new team. Frank had already run two teams before, and both had failed."
+  },
+  {
+   "start": 16.59,
+   "dur": 6.04,
+   "say": "The first win came in seventy nine, when Swiss driver Clay Regazzoni won the British Grand Prix."
+  },
+  {
+   "start": 22.63,
+   "dur": 6.55,
+   "say": "A year later Australian Alan Jones became world champion, and the team won its first constructors' title."
+  },
+  {
+   "start": 29.18,
+   "dur": 6.09,
+   "say": "Then Keke Rosberg in eighty two and Nelson Piquet in eighty seven became champions with Williams."
+  },
+  {
+   "start": 35.269999999999996,
+   "dur": 7.64,
+   "say": "In eighty six Frank himself was badly injured in a road accident and ended up in a wheelchair. But he kept running the team."
+  },
+  {
+   "start": 42.91,
+   "dur": 7.29,
+   "say": "In the nineties Williams was the team to beat. Mansell, Prost, Damon Hill and Jacques Villeneuve all became champions."
+  },
+  {
+   "start": 50.199999999999996,
+   "dur": 5.92,
+   "say": "The darkest day came in ninety four, when Ayrton Senna was killed at Imola driving a Williams."
+  },
+  {
+   "start": 56.12,
+   "dur": 7.35,
+   "say": "In total, nine constructors' titles and seven drivers' crowns. Only Ferrari and McLaren have more constructors' titles."
+  },
+  {
+   "start": 63.47,
+   "dur": 4.21,
+   "say": "The team's most recent win came in Spain, with Pastor Maldonado."
+  },
+  {
+   "start": 67.67999999999999,
+   "dur": 5.75,
+   "say": "In twenty twenty the Williams family sold the team, and a year later Sir Frank passed away."
+  },
+  {
+   "start": 73.42999999999999,
+   "dur": 5.06,
+   "say": "Today Alex Albon and Carlos Sainz drive for Williams. Can the legend win again?"
+  },
+  {
+   "start": 78.49,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Williams story: from a carpet warehouse to 9 titles",
+ "caption": "Team stories, episode 3: Williams. Frank Williams and Patrick Head, 9 constructors' titles and 7 drivers' crowns. Which team should be next? #LapRadar #Williams #F1 #Formula1 #history",
+ "slug": "williams-team-history"
+}
