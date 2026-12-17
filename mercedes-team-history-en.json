@@ -1,0 +1,81 @@
+{
+ "id": "mercedes-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.98,
+   "say": "Episode four of our team series. This year's champions Mercedes once started out in a woodshed."
+  },
+  {
+   "start": 5.98,
+   "dur": 9.29,
+   "say": "Ken Tyrrell realised he would never be a top driver, so he started running cars in junior formulas. His workshop was the woodshed of the family business."
+  },
+  {
+   "start": 15.27,
+   "dur": 6.78,
+   "say": "At first Tyrrell raced other people's chassis, and in 1970 the first Tyrrell car was built in that same shed."
+  },
+  {
+   "start": 22.05,
+   "dur": 6.84,
+   "say": "Jackie Stewart gave the team two drivers' titles, and in 1971 Tyrrell also won the constructors' championship."
+  },
+  {
+   "start": 28.89,
+   "dur": 5.12,
+   "say": "Tyrrell won 23 races in total. But results faded, and in 1998 the team was sold."
+  },
+  {
+   "start": 34.01,
+   "dur": 6.84,
+   "say": "The new owners called it BAR and built a factory in the town of Brackley. The team is still based there today."
+  },
+  {
+   "start": 40.849999999999994,
+   "dur": 3.35,
+   "say": "Yet in six seasons BAR did not win a single race."
+  },
+  {
+   "start": 44.199999999999996,
+   "dur": 7.75,
+   "say": "Then Honda took full control. Three wins, and at the end of 2008, in the middle of the financial crisis, Honda left Formula 1."
+  },
+  {
+   "start": 51.949999999999996,
+   "dur": 5.24,
+   "say": "Team boss Ross Brawn saved the team. The car built for Honda got Mercedes engines."
+  },
+  {
+   "start": 57.19,
+   "dur": 5.81,
+   "say": "Brawn GP lasted one season: 17 races, 8 wins and both titles. Jenson Button became champion."
+  },
+  {
+   "start": 63,
+   "dur": 5.06,
+   "say": "Then Mercedes bought the champions and returned to Formula 1 with its own team."
+  },
+  {
+   "start": 68.06,
+   "dur": 6.95,
+   "say": "From 2014 to 2021 Mercedes won eight constructors' titles in a row, and Lewis Hamilton took six drivers' crowns."
+  },
+  {
+   "start": 75.01,
+   "dur": 6.49,
+   "say": "This season brought title number nine, and Kimi Antonelli became the youngest champion in history at 20."
+  },
+  {
+   "start": 81.5,
+   "dur": 10.26,
+   "say": "Counting Tyrrell and Brawn, the team from the shed has eleven constructors' titles. Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Mercedes story: from a woodshed to 9 titles",
+ "caption": "Team stories, episode 4: Mercedes. Tyrrell, BAR, Honda, Brawn and only then Mercedes. Which team should be next? #LapRadar #Mercedes #F1 #Formula1 #history",
+ "slug": "mercedes-team-history"
+}

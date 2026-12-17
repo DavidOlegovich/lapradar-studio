@@ -1,0 +1,46 @@
+{
+ "id": "germany-f1-tv-2028",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 7.81,
+   "say": "German fans are losing the Formula 1 they grew up with. RTL and Sky have pulled out of the race for broadcast rights from 2028."
+  },
+  {
+   "start": 7.81,
+   "dur": 8.55,
+   "say": "RTL has shown races since 1991. That is when Michael Schumacher made his debut, and Germans watched all seven of his titles on that channel."
+  },
+  {
+   "start": 16.36,
+   "dur": 7.86,
+   "say": "According to Bild, the asking price is more than 100 million euros a season. RTL says sports rights have to make economic sense."
+  },
+  {
+   "start": 24.22,
+   "dur": 7.01,
+   "say": "Audiences have shrunk too. In 2022 about two million people watched a race on RTL, this season about 1.2 million."
+  },
+  {
+   "start": 31.229999999999997,
+   "dur": 6.09,
+   "say": "Sky and RTL will still show the whole of next season. After that, F1 in Germany needs a new home."
+  },
+  {
+   "start": 37.31999999999999,
+   "dur": 7.01,
+   "say": "Nobody knows yet. Bild names Amazon, Apple, DAZN and Paramount+. Most likely, fans will need a paid subscription."
+  },
+  {
+   "start": 44.32999999999999,
+   "dur": 5.29,
+   "say": "Where do you watch Formula 1? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "Germany losing F1 on TV? RTL and Sky walk away",
+ "caption": "From 2028 neither RTL nor Sky will show F1 in Germany. Who gets the rights, and where do you watch? #LapRadar #F1 #Formula1 #Germany #TV",
+ "slug": "germany-f1-tv-2028"
+}
