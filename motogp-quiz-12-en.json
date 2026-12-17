@@ -1,0 +1,156 @@
+{
+ "id": "motogp-quiz-12",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.69,
+   "say": "How big a MotoGP fan are you? Twelve questions: easy, medium and hard. Three seconds each!"
+  },
+  {
+   "start": 5.69,
+   "dur": 6.65,
+   "say": "Question one. Which country is Marc Márquez from?"
+  },
+  {
+   "start": 12.34,
+   "dur": 3.2,
+   "say": "Spain! Márquez comes from Catalonia."
+  },
+  {
+   "start": 15.54,
+   "dur": 7.62,
+   "say": "Question two. What does a rider touch the tarmac with in a corner?"
+  },
+  {
+   "start": 23.16,
+   "dur": 3.64,
+   "say": "The knee! Leathers have plastic sliders just for that."
+  },
+  {
+   "start": 26.8,
+   "dur": 6.48,
+   "say": "Question three. Who won the 2026 MotoGP title?"
+  },
+  {
+   "start": 33.28,
+   "dur": 5.41,
+   "say": "Marc Márquez! He defended his title on a Ducati and retired at the end of the season."
+  },
+  {
+   "start": 38.69,
+   "dur": 6.36,
+   "say": "Question four. Which country is Ducati from?"
+  },
+  {
+   "start": 45.05,
+   "dur": 3.64,
+   "say": "Italy! Ducati's factory is in Borgo Panigale, Bologna."
+  },
+  {
+   "start": 48.69,
+   "dur": 2.6,
+   "say": "Medium level. It gets trickier."
+  },
+  {
+   "start": 51.29,
+   "dur": 7.79,
+   "say": "Question five. How many premier-class titles did Valentino Rossi win?"
+  },
+  {
+   "start": 59.08,
+   "dur": 3.2,
+   "say": "Seven! And nine across all classes."
+  },
+  {
+   "start": 62.28,
+   "dur": 8.59,
+   "say": "Question six. Who does Márquez now share the record of 8 premier-class titles with?"
+  },
+  {
+   "start": 70.87,
+   "dur": 4.32,
+   "say": "Giacomo Agostini! The Italian won his eight back in the 500cc era."
+  },
+  {
+   "start": 75.19,
+   "dur": 8.08,
+   "say": "Question seven. In which year was the first motorcycle world championship?"
+  },
+  {
+   "start": 83.27,
+   "dur": 3.69,
+   "say": "1949! One year before the first Formula 1 championship."
+  },
+  {
+   "start": 86.96,
+   "dur": 7.05,
+   "say": "Question eight. What was the MotoGP engine size in 2026?"
+  },
+  {
+   "start": 94.00999999999999,
+   "dur": 3.92,
+   "say": "1000cc! Since 2012, and 2026 was the last season like that."
+  },
+  {
+   "start": 97.92999999999999,
+   "dur": 2.72,
+   "say": "Hard level. Even experts slip up here."
+  },
+  {
+   "start": 100.64999999999999,
+   "dur": 7.68,
+   "say": "Question nine. Who won the first title in the MotoGP class in 2002?"
+  },
+  {
+   "start": 108.32999999999998,
+   "dur": 4.55,
+   "say": "Valentino Rossi! That year four-stroke MotoGP bikes replaced the 500s."
+  },
+  {
+   "start": 112.87999999999998,
+   "dur": 7.51,
+   "say": "Question ten. Which bike did Casey Stoner win the 2007 title on?"
+  },
+  {
+   "start": 120.38999999999999,
+   "dur": 3.2,
+   "say": "Ducati! It was Ducati's first MotoGP title."
+  },
+  {
+   "start": 123.58999999999999,
+   "dur": 7.28,
+   "say": "Question eleven. What engine size will MotoGP use from 2027?"
+  },
+  {
+   "start": 130.86999999999998,
+   "dur": 3.58,
+   "say": "850cc! Engines are getting smaller to cut top speeds."
+  },
+  {
+   "start": 134.45,
+   "dur": 7.79,
+   "say": "Last question. How big a points deficit did Márquez overturn in 2026?"
+  },
+  {
+   "start": 142.23999999999998,
+   "dur": 3.46,
+   "say": "102 points! The biggest comeback in MotoGP history."
+  },
+  {
+   "start": 145.7,
+   "dur": 8.15,
+   "say": "Twelve out of twelve: you're a paddock legend! Eight or more: a True fan. Four or more: a solid fan. Fewer: time to watch more races."
+  },
+  {
+   "start": 153.85,
+   "dur": 3.81,
+   "say": "Drop your score in the comments. More racing on LapRadar."
+  }
+ ],
+ "title": "How big a MotoGP fan are you? 12 questions",
+ "caption": "How big a MotoGP fan are you? 12 questions: easy, medium and hard, 3 seconds each. Drop your score in the comments #LapRadar #MotoGP #motorcycleracing #quiz #Marquez",
+ "slug": "motogp-quiz-12"
+}

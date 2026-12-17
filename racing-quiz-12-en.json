@@ -1,0 +1,156 @@
+{
+ "id": "racing-quiz-12",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.84,
+   "say": "How big a racing fan are you? Twelve questions about Le Mans, NASCAR, rally and the Dakar. Three seconds each!"
+  },
+  {
+   "start": 6.84,
+   "dur": 7.16,
+   "say": "Question one. Which flag is waved at the finish of a race?"
+  },
+  {
+   "start": 14,
+   "dur": 3.52,
+   "say": "Chequered! Everyone who makes it to the end sees it."
+  },
+  {
+   "start": 17.52,
+   "dur": 7.16,
+   "say": "Question two. Which country hosts the 24 Hours of Le Mans?"
+  },
+  {
+   "start": 24.68,
+   "dur": 3.86,
+   "say": "France! The Circuit de la Sarthe near the town of Le Mans."
+  },
+  {
+   "start": 28.54,
+   "dur": 7.74,
+   "say": "Question three. In rallying, who reads the pace notes to the driver?"
+  },
+  {
+   "start": 36.28,
+   "dur": 3.86,
+   "say": "The co-driver! Sitting alongside and calling every corner."
+  },
+  {
+   "start": 40.14,
+   "dur": 7.79,
+   "say": "Question four. Which famous race crosses desert and off-road terrain?"
+  },
+  {
+   "start": 47.93,
+   "dur": 3.35,
+   "say": "The Dakar! Cars, bikes and even trucks take part."
+  },
+  {
+   "start": 51.28,
+   "dur": 2.6,
+   "say": "Medium level. It gets trickier."
+  },
+  {
+   "start": 53.88,
+   "dur": 7.39,
+   "say": "Question five. Which race is called «The Great American Race»?"
+  },
+  {
+   "start": 61.27,
+   "dur": 3.58,
+   "say": "The Daytona 500! NASCAR's biggest race of the season."
+  },
+  {
+   "start": 64.85000000000001,
+   "dur": 7.34,
+   "say": "Question six. What is the Nürburgring Nordschleife nicknamed?"
+  },
+  {
+   "start": 72.19000000000001,
+   "dur": 3.46,
+   "say": "«The Green Hell»! Jackie Stewart gave it that name."
+  },
+  {
+   "start": 75.65,
+   "dur": 7.16,
+   "say": "Question seven. Which make has won Le Mans the most times?"
+  },
+  {
+   "start": 82.81,
+   "dur": 3.35,
+   "say": "Porsche! Nineteen overall wins, more than anyone."
+  },
+  {
+   "start": 86.16,
+   "dur": 8.31,
+   "say": "Question eight. NASCAR record: 7 titles for Richard Petty, Dale Earnhardt and…"
+  },
+  {
+   "start": 94.47,
+   "dur": 3.29,
+   "say": "Jimmie Johnson! Five of his seven came in a row."
+  },
+  {
+   "start": 97.76,
+   "dur": 2.72,
+   "say": "Hard level. Even experts slip up here."
+  },
+  {
+   "start": 100.48,
+   "dur": 8.19,
+   "say": "Question nine. How many Le Mans wins does record holder Tom Kristensen have?"
+  },
+  {
+   "start": 108.67,
+   "dur": 3.2,
+   "say": "Nine! The most in the race's history."
+  },
+  {
+   "start": 111.87,
+   "dur": 7.74,
+   "say": "Question ten. How many times has Stéphane Peterhansel won the Dakar?"
+  },
+  {
+   "start": 119.61,
+   "dur": 3.2,
+   "say": "Fourteen! Six on bikes and eight in cars."
+  },
+  {
+   "start": 122.81,
+   "dur": 7.05,
+   "say": "Question eleven. When was the first 24 Hours of Le Mans?"
+  },
+  {
+   "start": 129.86,
+   "dur": 3.24,
+   "say": "1923! Le Mans is more than a hundred years old."
+  },
+  {
+   "start": 133.10000000000002,
+   "dur": 6.65,
+   "say": "Last question. Where will the 2027 Dakar be held?"
+  },
+  {
+   "start": 139.75000000000003,
+   "dur": 5.12,
+   "say": "Portugal and Morocco! The race moved out of Saudi Arabia, but only for one year."
+  },
+  {
+   "start": 144.87000000000003,
+   "dur": 8.72,
+   "say": "Twelve out of twelve: you're a motorsport expert! Eight or more: a True fan. Four or more: a solid fan. Fewer: time to look beyond Formula One."
+  },
+  {
+   "start": 153.59000000000003,
+   "dur": 4.04,
+   "say": "Drop your score in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "How big a racing fan are you? 12 questions beyond F1 and MotoGP",
+ "caption": "How big a racing fan are you? Le Mans, NASCAR, rally and Dakar: 12 questions beyond F1 and MotoGP, 3 seconds each. Drop your score in the comments #LapRadar #motorsport #LeMans #Dakar #quiz",
+ "slug": "racing-quiz-12"
+}

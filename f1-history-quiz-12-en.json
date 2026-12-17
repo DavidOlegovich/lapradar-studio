@@ -1,0 +1,156 @@
+{
+ "id": "f1-history-quiz-12",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.44,
+   "say": "How big a Formula One fan are you? Twelve history questions: easy, medium and hard. Three seconds each!"
+  },
+  {
+   "start": 6.44,
+   "dur": 8.19,
+   "say": "Question one. Where was the very first World Championship race held in 1950?"
+  },
+  {
+   "start": 14.629999999999999,
+   "dur": 3.52,
+   "say": "Silverstone! On 13 May 1950, and Nino Farina won it."
+  },
+  {
+   "start": 18.15,
+   "dur": 6.65,
+   "say": "Question two. Which country is Ayrton Senna from?"
+  },
+  {
+   "start": 24.799999999999997,
+   "dur": 3.2,
+   "say": "Brazil! Senna was a three-time world champion."
+  },
+  {
+   "start": 27.999999999999996,
+   "dur": 6.71,
+   "say": "Question three. Who was nicknamed «The Professor»?"
+  },
+  {
+   "start": 34.709999999999994,
+   "dur": 3.41,
+   "say": "Alain Prost! For his calculated, low-risk driving."
+  },
+  {
+   "start": 38.11999999999999,
+   "dur": 8.02,
+   "say": "Question four. What is the protective bar above the driver's head called?"
+  },
+  {
+   "start": 46.139999999999986,
+   "dur": 3.2,
+   "say": "The Halo! It has been on every car since 2018."
+  },
+  {
+   "start": 49.33999999999999,
+   "dur": 2.6,
+   "say": "Medium level. It gets trickier."
+  },
+  {
+   "start": 51.93999999999999,
+   "dur": 7.51,
+   "say": "Question five. How many world titles did Michael Schumacher win?"
+  },
+  {
+   "start": 59.44999999999999,
+   "dur": 3.75,
+   "say": "Seven! Two with Benetton and five in a row with Ferrari."
+  },
+  {
+   "start": 63.19999999999999,
+   "dur": 7.39,
+   "say": "Question six. Who was the very first Formula 1 world champion?"
+  },
+  {
+   "start": 70.58999999999999,
+   "dur": 3.98,
+   "say": "Nino Farina! The Italian won the 1950 title with Alfa Romeo."
+  },
+  {
+   "start": 74.57,
+   "dur": 8.71,
+   "say": "Question seven. In which year did Niki Lauda have his fiery crash at the Nürburgring?"
+  },
+  {
+   "start": 83.28,
+   "dur": 3.64,
+   "say": "1976! And just six weeks later Lauda was racing again."
+  },
+  {
+   "start": 86.92,
+   "dur": 6.94,
+   "say": "Question eight. Who won five titles back in the 1950s?"
+  },
+  {
+   "start": 93.86,
+   "dur": 4.32,
+   "say": "Fangio! His record of five titles stood for almost half a century."
+  },
+  {
+   "start": 98.18,
+   "dur": 2.72,
+   "say": "Hard level. Even experts slip up here."
+  },
+  {
+   "start": 100.9,
+   "dur": 8.25,
+   "say": "Question nine. Who is the only champion to win in a car bearing his own name?"
+  },
+  {
+   "start": 109.15,
+   "dur": 3.2,
+   "say": "Jack Brabham! In 1966, in his own Brabham."
+  },
+  {
+   "start": 112.35000000000001,
+   "dur": 8.02,
+   "say": "Question ten. Who is the only world champion on both two and four wheels?"
+  },
+  {
+   "start": 120.37,
+   "dur": 4.38,
+   "say": "John Surtees! Seven motorcycle titles and the 1964 Formula 1 crown."
+  },
+  {
+   "start": 124.75,
+   "dur": 8.19,
+   "say": "Question eleven. How many races were in the very first championship in 1950?"
+  },
+  {
+   "start": 132.94,
+   "dur": 3.46,
+   "say": "Seven! Six Grands Prix in Europe plus the Indy 500."
+  },
+  {
+   "start": 136.4,
+   "dur": 7.45,
+   "say": "Last question. Who scored the first win for a turbocharged car?"
+  },
+  {
+   "start": 143.85,
+   "dur": 4.32,
+   "say": "Jean-Pierre Jabouille! In a Renault at the 1979 French Grand Prix."
+  },
+  {
+   "start": 148.17,
+   "dur": 7.98,
+   "say": "Twelve out of twelve: you're a paddock legend! Eight or more: a True fan. Four or more: a solid fan. Fewer: time for some history."
+  },
+  {
+   "start": 156.14999999999998,
+   "dur": 5.06,
+   "say": "Drop your score in the comments, and follow the races on the LapRadar live map."
+  }
+ ],
+ "title": "How big an F1 fan are you? 12 history questions",
+ "caption": "How big an F1 fan are you? 12 Formula 1 history questions: easy, medium and hard, 3 seconds each. Drop your score in the comments #LapRadar #F1 #Formula1 #quiz #history",
+ "slug": "f1-history-quiz-12"
+}
