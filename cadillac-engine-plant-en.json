@@ -1,0 +1,46 @@
+{
+ "id": "cadillac-engine-plant",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.81,
+   "say": "Cadillac now has its own Formula 1 engine plant. It opened on 18 December in North Carolina."
+  },
+  {
+   "start": 5.81,
+   "dur": 4.61,
+   "say": "Cadillac joined Formula 1 this season as the eleventh team on the grid."
+  },
+  {
+   "start": 10.42,
+   "dur": 5.69,
+   "say": "The new General Motors centre will design, build and test the power unit for its own team."
+  },
+  {
+   "start": 16.11,
+   "dur": 6.55,
+   "say": "The FIA has already approved GM as an engine supplier from 2029. Until then the team uses someone else's."
+  },
+  {
+   "start": 22.66,
+   "dur": 8.32,
+   "say": "The team itself works on two continents: a headquarters is going up in Fishers near Indianapolis, and some production is at Silverstone."
+  },
+  {
+   "start": 30.98,
+   "dur": 6.49,
+   "say": "The plan is simple: become a full works team by the end of the decade, building both chassis and engine."
+  },
+  {
+   "start": 37.47,
+   "dur": 5.46,
+   "say": "Can an American team win a race? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "Cadillac opens its own F1 engine plant",
+ "caption": "Cadillac opened a US plant to build its own F1 engine for 2029. Can an American team win a race? #LapRadar #Cadillac #F1 #Formula1 #USA",
+ "slug": "cadillac-engine-plant"
+}

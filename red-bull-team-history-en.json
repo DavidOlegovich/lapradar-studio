@@ -1,0 +1,81 @@
+{
+ "id": "red-bull-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.15,
+   "say": "Episode five of our team series. How Red Bull bought an F1 team for one dollar and won six titles."
+  },
+  {
+   "start": 6.15,
+   "dur": 6.95,
+   "say": "It began with the team of triple champion Jackie Stewart and his son Paul. Debut in 1997, base in Milton Keynes."
+  },
+  {
+   "start": 13.100000000000001,
+   "dur": 6.72,
+   "say": "In three seasons Stewart won just once: Johnny Herbert took the 1999 European Grand Prix at the Nürburgring."
+  },
+  {
+   "start": 19.82,
+   "dur": 3.98,
+   "say": "Then Ford bought the whole team and painted it Jaguar green."
+  },
+  {
+   "start": 23.8,
+   "dur": 5.98,
+   "say": "But in five seasons Jaguar managed only two podiums, and in 2004 Ford put the team up for sale."
+  },
+  {
+   "start": 29.78,
+   "dur": 6.44,
+   "say": "The buyer was Red Bull. The price was a symbolic one dollar, but the team came with big costs attached."
+  },
+  {
+   "start": 36.22,
+   "dur": 6.49,
+   "say": "In its first season Red Bull scored more points in two races than Jaguar had in the whole previous year."
+  },
+  {
+   "start": 42.71,
+   "dur": 6.78,
+   "say": "From 2010 to 2013 Sebastian Vettel won four titles in a row, and Red Bull took all four constructors' crowns."
+  },
+  {
+   "start": 49.49,
+   "dur": 4.15,
+   "say": "Then came Max Verstappen, with four straight titles of his own."
+  },
+  {
+   "start": 53.64,
+   "dur": 5.52,
+   "say": "In total the Milton Keynes team has six constructors' titles and eight drivers' titles."
+  },
+  {
+   "start": 59.16,
+   "dur": 8.15,
+   "say": "And this season the story came full circle: Red Bull now builds its engine with Ford, the company that sold it the team for a dollar."
+  },
+  {
+   "start": 67.31,
+   "dur": 4.44,
+   "say": "Verstappen won the last Grand Prix of the season in a Red Bull Ford."
+  },
+  {
+   "start": 71.75,
+   "dur": 3.35,
+   "say": "It may be the best purchase in Formula 1 history."
+  },
+  {
+   "start": 75.1,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Red Bull story: an F1 team for one dollar",
+ "caption": "Team stories, episode 5: Red Bull. Stewart, Jaguar, a one dollar deal and 6 titles. Which team should be next? #LapRadar #RedBull #F1 #Formula1 #history",
+ "slug": "red-bull-team-history"
+}
