@@ -1,0 +1,46 @@
+{
+ "id": "abkhazava-kazakhstan-f3",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.04,
+   "say": "Kazakhstan will have its first ever FIA Formula 3 driver. He is 20-year-old Alexander Abkhazava."
+  },
+  {
+   "start": 6.04,
+   "dur": 6.38,
+   "say": "In 2027 he will race for the French team DAMS. He has already tested with them in Jerez and Barcelona."
+  },
+  {
+   "start": 12.42,
+   "dur": 5.69,
+   "say": "Alexander has raced single-seaters since 2023, starting in Formula 4 in the UAE and Spain."
+  },
+  {
+   "start": 18.11,
+   "dur": 6.21,
+   "say": "This season he took his first podium in Formula Regional Europe: second place at the legendary Spa."
+  },
+  {
+   "start": 24.32,
+   "dur": 6.15,
+   "say": "His year with MP Motorsport ended with third in the Middle East winter series and sixth in Europe."
+  },
+  {
+   "start": 30.47,
+   "dur": 7.41,
+   "say": "Formula 3 sits one step below Formula 2 and Formula 1. It is a step towards Kazakhstan one day having its own F1 driver."
+  },
+  {
+   "start": 37.879999999999995,
+   "dur": 5.64,
+   "say": "Will you be cheering for Alexander? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "Kazakhstan's first F3 driver: Alexander Abkhazava",
+ "caption": "Alexander Abkhazava will be Kazakhstan's first FIA Formula 3 driver, racing for DAMS in 2027. Will you be cheering? #LapRadar #F3 #Kazakhstan #Abkhazava #motorsport",
+ "slug": "abkhazava-kazakhstan-f3"
+}
