@@ -1,0 +1,46 @@
+{
+ "id": "wec-2027-entry-list",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.89,
+   "say": "The World Endurance Championship entry list for 2027 is out. Hypercar gets two big newcomers: Ford and McLaren."
+  },
+  {
+   "start": 6.89,
+   "dur": 5.06,
+   "say": "There are thirty five cars in total: seventeen Hypercars and eighteen GT3 cars."
+  },
+  {
+   "start": 11.95,
+   "dur": 7.35,
+   "say": "The top class has eight manufacturers: Toyota, Ferrari, Aston Martin, BMW, Cadillac, Genesis, and now Ford and McLaren."
+  },
+  {
+   "start": 19.299999999999997,
+   "dur": 6.72,
+   "say": "Ford will run two cars numbered sixty six and sixty seven, a nod to its first Le Mans wins in 1966 and 1967."
+  },
+  {
+   "start": 26.019999999999996,
+   "dur": 6.09,
+   "say": "McLaren returns to the top class thirty two years after its car won Le Mans at the first attempt."
+  },
+  {
+   "start": 32.11,
+   "dur": 6.32,
+   "say": "But Alpine and Peugeot are leaving, so the grid does not grow: it stays the same size as this season."
+  },
+  {
+   "start": 38.43,
+   "dur": 5.29,
+   "say": "Who will win Le Mans in 2027? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "WEC 2027: Ford and McLaren join Hypercar",
+ "caption": "WEC 2027 entry list: 35 cars, Ford and McLaren join Hypercar, Alpine and Peugeot leave. Who wins Le Mans? #LapRadar #WEC #LeMans #Hypercar #motorsport",
+ "slug": "wec-2027-entry-list"
+}

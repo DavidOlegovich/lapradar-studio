@@ -1,0 +1,86 @@
+{
+ "id": "aston-martin-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.98,
+   "say": "Episode six of our team series. Aston Martin: one team from Silverstone that has had six names."
+  },
+  {
+   "start": 5.98,
+   "dur": 5.35,
+   "say": "It began with Irishman Eddie Jordan. His team debuted in 1991, based at Silverstone."
+  },
+  {
+   "start": 11.33,
+   "dur": 4.66,
+   "say": "That same year at Spa, Michael Schumacher made his F1 debut in a Jordan."
+  },
+  {
+   "start": 15.99,
+   "dur": 6.21,
+   "say": "The first win also came at Spa, in the rain. Damon Hill won with Ralf Schumacher second, a one two."
+  },
+  {
+   "start": 22.2,
+   "dur": 5.06,
+   "say": "In 1999 Frentzen won two races and Jordan finished third in both championships."
+  },
+  {
+   "start": 27.259999999999998,
+   "dur": 5.64,
+   "say": "Fisichella took the fourth and final win in Brazil, in a race stopped by torrential rain."
+  },
+  {
+   "start": 32.9,
+   "dur": 6.32,
+   "say": "Then the team was sold to Midland, then to Spyker. One point in two years: Sutil in the rain at Fuji."
+  },
+  {
+   "start": 39.22,
+   "dur": 4.78,
+   "say": "Indian businessman Vijay Mallya bought the team and it became Force India."
+  },
+  {
+   "start": 44,
+   "dur": 5.86,
+   "say": "Spa again. Fisichella took a shock pole and finished second, Force India's first ever points."
+  },
+  {
+   "start": 49.86,
+   "dur": 5.86,
+   "say": "A few years later the small team was fourth in the constructors' standings two years running."
+  },
+  {
+   "start": 55.72,
+   "dur": 7.24,
+   "say": "In 2018 the team went bust. A consortium led by Lawrence Stroll saved it, and it restarted mid season on zero points."
+  },
+  {
+   "start": 62.96,
+   "dur": 5.75,
+   "say": "In 2020 Sergio Perez won the Sakhir Grand Prix, the team's first win since the Jordan days."
+  },
+  {
+   "start": 68.71000000000001,
+   "dur": 6.55,
+   "say": "Since 2021 it has been Aston Martin. In 2023 Alonso took eight podiums, and in 2025 Adrian Newey arrived."
+  },
+  {
+   "start": 75.26,
+   "dur": 8.55,
+   "say": "Jordan, Midland, Spyker, Force India, Racing Point and Aston Martin. Six names, and still the same factory opposite the Silverstone circuit."
+  },
+  {
+   "start": 83.81,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Aston Martin story: one team, six names",
+ "caption": "Team stories, episode 6: Aston Martin. Jordan, Midland, Spyker, Force India, Racing Point and Aston Martin, one base at Silverstone. Which team should be next? #LapRadar #AstonMartin #F1 #Formula1 #history",
+ "slug": "aston-martin-team-history"
+}
