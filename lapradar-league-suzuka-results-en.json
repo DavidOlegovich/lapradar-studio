@@ -1,0 +1,46 @@
+{
+ "id": "lapradar-league-suzuka-results",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.55,
+   "say": "Suzuka week is over. Let's see who took week three of LapRadar League."
+  },
+  {
+   "start": 4.55,
+   "dur": 7.24,
+   "say": "Philippe won with a one twenty-two point nine two five, on a phone again. That's his second win in a row after Vegas."
+  },
+  {
+   "start": 11.79,
+   "dur": 6.15,
+   "say": "Shevtsov, the Yas Marina winner, was second. Close again, but he couldn't find almost two seconds."
+  },
+  {
+   "start": 17.939999999999998,
+   "dur": 5.81,
+   "say": "Mika was third, also on a phone. He jumped into the top three in the final days of the week."
+  },
+  {
+   "start": 23.749999999999996,
+   "dur": 6.72,
+   "say": "Nine drivers set times at Suzuka this week. Three weeks in, and two champions so far: Shevtsov and Philippe."
+  },
+  {
+   "start": 30.469999999999995,
+   "dur": 9.12,
+   "say": "Now it's Spa with the Eau Rouge climb. New here: five clean laps in a row and your next lap has no traffic. And if a bot hits you, there's no penalty."
+  },
+  {
+   "start": 39.589999999999996,
+   "dur": 4.15,
+   "say": "Free, right in your browser. Go to LapRadar and try to win Spa."
+  }
+ ],
+ "title": "LapRadar League: Suzuka results, Spa is open",
+ "caption": "Suzuka is done. Philippe won again on a phone, two weeks in a row. Shevtsov was second and Mika third. Now it's Spa until next Monday, free in your browser #LapRadar #F1 #Spa #SimRacing #F1Game",
+ "slug": "lapradar-league-suzuka-results"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "f1-2026-teammate-battles",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 7.29,
+   "say": "The season is over, so let's count the team-mate battles. At two top teams everything flipped compared with last year."
+  },
+  {
+   "start": 7.29,
+   "dur": 5.81,
+   "say": "Champion Kimi Antonelli finished ahead of George Russell in seventeen of twenty three races."
+  },
+  {
+   "start": 13.1,
+   "dur": 7.18,
+   "say": "A year earlier it was the other way round: in 2025 Russell beat rookie Antonelli in twenty one of twenty four races."
+  },
+  {
+   "start": 20.28,
+   "dur": 4.89,
+   "say": "At Ferrari, Lewis Hamilton beat Charles Leclerc in races by thirteen to ten."
+  },
+  {
+   "start": 25.17,
+   "dur": 6.55,
+   "say": "Another reversal: in his first Ferrari season Hamilton lost the race battle to Leclerc three to eighteen."
+  },
+  {
+   "start": 31.720000000000002,
+   "dur": 5.52,
+   "say": "At McLaren, Lando Norris came out on top against Oscar Piastri again, thirteen to nine."
+  },
+  {
+   "start": 37.24,
+   "dur": 5.46,
+   "say": "Which battle surprised you most? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "F1 2026 team-mate battles: two big reversals",
+ "caption": "2026 team-mate battles: Antonelli beat Russell 17–6 and Hamilton beat Leclerc 13–10, the reverse of a year ago. Which one surprised you? #LapRadar #F1 #Formula1 #Antonelli #Hamilton",
+ "slug": "f1-2026-teammate-battles"
+}
