@@ -1,0 +1,46 @@
+{
+ "id": "f1-2026-in-numbers",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.61,
+   "say": "Formula 1 has wrapped up 2026, and it was record after record. Here are the biggest numbers of the season."
+  },
+  {
+   "start": 6.61,
+   "dur": 4.09,
+   "say": "Every single Grand Prix of the season was a complete sell out."
+  },
+  {
+   "start": 10.7,
+   "dur": 10.49,
+   "say": "The British Grand Prix drew five hundred sixty four thousand fans over four days. The biggest event in F1 history, beating Adelaide's record that stood for over thirty years."
+  },
+  {
+   "start": 21.189999999999998,
+   "dur": 5.29,
+   "say": "And the whole season beat last year's attendance record of six point seven million."
+  },
+  {
+   "start": 26.479999999999997,
+   "dur": 4.89,
+   "say": "Nearly eighty million people around the world watched the Monaco Grand Prix."
+  },
+  {
+   "start": 31.369999999999997,
+   "dur": 6.49,
+   "say": "In total Formula 1 has more than eight hundred thirty million fans. Forty two percent of them are women."
+  },
+  {
+   "start": 37.86,
+   "dur": 5.75,
+   "say": "Did you go to a Grand Prix this year? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "F1 2026 in numbers: record after record",
+ "caption": "F1 2026 in numbers: every Grand Prix sold out, 564,000 fans at Silverstone, nearly 80M watching Monaco and 830M fans worldwide. Did you go to a race this year? #LapRadar #F1 #Formula1 #BritishGP #Silverstone",
+ "slug": "f1-2026-in-numbers"
+}

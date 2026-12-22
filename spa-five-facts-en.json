@@ -1,0 +1,46 @@
+{
+ "id": "spa-five-facts",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.58,
+   "say": "This week LapRadar League races at Spa. Five facts about the longest track in Formula 1."
+  },
+  {
+   "start": 5.58,
+   "dur": 5.58,
+   "say": "Seven kilometres and four metres. It is the longest lap on the whole Formula 1 calendar."
+  },
+  {
+   "start": 11.16,
+   "dur": 7.41,
+   "say": "The track was built in 1921 on ordinary roads between Ardennes villages, and the lap was almost fifteen kilometres long."
+  },
+  {
+   "start": 18.57,
+   "dur": 5.41,
+   "say": "In 1979 it was cut to half its length for safety, but Eau Rouge and Raidillon stayed."
+  },
+  {
+   "start": 23.98,
+   "dur": 4.95,
+   "say": "Michael Schumacher has won the most at Spa, six times. Ayrton Senna won five."
+  },
+  {
+   "start": 28.93,
+   "dur": 4.09,
+   "say": "And Jim Clark won four races in a row here, from 1962 to 1965."
+  },
+  {
+   "start": 33.019999999999996,
+   "dur": 7.24,
+   "say": "Drive Spa in LapRadar League. Five clean laps in a row and your next lap has no traffic. Free, right in your browser."
+  }
+ ],
+ "title": "Spa: 5 facts about F1's longest track",
+ "caption": "Spa: 7 km, once almost 15 km of public roads, 6 wins for Schumacher and 4 in a row for Clark. This week LapRadar League races at Spa, free in your browser #LapRadar #F1 #Spa #SpaFrancorchamps #SimRacing",
+ "slug": "spa-five-facts"
+}
