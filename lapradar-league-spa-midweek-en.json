@@ -1,0 +1,46 @@
+{
+ "id": "lapradar-league-spa-midweek",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.81,
+   "say": "It's midweek at Spa. Let's see who leads LapRadar League."
+  },
+  {
+   "start": 3.81,
+   "dur": 7.18,
+   "say": "Philippe leads with a one thirty-eight point five three three, on a phone again. He is chasing a third win in a row."
+  },
+  {
+   "start": 10.99,
+   "dur": 4.61,
+   "say": "Shevtsov is one point three seconds back. Closer than he was at Suzuka."
+  },
+  {
+   "start": 15.600000000000001,
+   "dur": 3.92,
+   "say": "A new name in the top three: riincxd, plus two point seven."
+  },
+  {
+   "start": 19.520000000000003,
+   "dur": 4.21,
+   "say": "Mika, third at Suzuka, is fourth for now, three point four back."
+  },
+  {
+   "start": 23.730000000000004,
+   "dur": 5.01,
+   "say": "There's still time. Five clean laps in a row and your next lap has no traffic."
+  },
+  {
+   "start": 28.740000000000002,
+   "dur": 4.49,
+   "say": "Free, right in your browser. Go to LapRadar and try to beat Philippe."
+  }
+ ],
+ "title": "LapRadar League: Spa midweek",
+ "caption": "Spa midweek. Philippe leads again with a 1:38.533 on a phone, Shevtsov is 1.3 seconds back and riincxd is in the top three. Week runs until Monday, free in your browser #LapRadar #F1 #Spa #SimRacing #F1Game",
+ "slug": "lapradar-league-spa-midweek"
+}
