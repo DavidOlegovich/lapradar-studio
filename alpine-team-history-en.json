@@ -1,0 +1,76 @@
+{
+ "id": "alpine-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.58,
+   "say": "Episode seven of our team series. Alpine: the team from Enstone that has had five names."
+  },
+  {
+   "start": 5.58,
+   "dur": 5.18,
+   "say": "It began as Toleman in 1981. In the first season each driver qualified just once."
+  },
+  {
+   "start": 10.76,
+   "dur": 5.46,
+   "say": "But in 1984 Ayrton Senna made his debut here. All three of Toleman's podiums were his."
+  },
+  {
+   "start": 16.22,
+   "dur": 6.66,
+   "say": "Then the clothing company Benetton bought the team. In 1986 Gerhard Berger scored its first win, in Mexico."
+  },
+  {
+   "start": 22.88,
+   "dur": 6.89,
+   "say": "At Benetton Michael Schumacher won his first two titles, and in 1995 the team took the constructors' crown too."
+  },
+  {
+   "start": 29.77,
+   "dur": 4.26,
+   "say": "In total the team won twenty seven races under the Benetton name."
+  },
+  {
+   "start": 34.03,
+   "dur": 5.06,
+   "say": "Renault bought the team in 2000, and from 2002 it raced under the Renault name."
+  },
+  {
+   "start": 39.09,
+   "dur": 6.26,
+   "say": "Back on top: Fernando Alonso was champion twice, and both times Renault won the constructors' title."
+  },
+  {
+   "start": 45.35,
+   "dur": 5.52,
+   "say": "For four seasons it was called Lotus and won two races. The last of those came in 2013."
+  },
+  {
+   "start": 50.870000000000005,
+   "dur": 5.92,
+   "say": "Since 2021 it has been Alpine. That year Ocon won in Hungary, the team's first win since 2013."
+  },
+  {
+   "start": 56.790000000000006,
+   "dur": 4.61,
+   "say": "Across all its names, the Enstone team has fifty wins and seven titles."
+  },
+  {
+   "start": 61.400000000000006,
+   "dur": 6.32,
+   "say": "And in 2027 it gets a new full name: a fashion house becomes its title sponsor, a first in Formula 1."
+  },
+  {
+   "start": 67.72,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Alpine story: five names, one Enstone team",
+ "caption": "Team stories, episode 7: Alpine. Toleman, Benetton, Renault, Lotus and Alpine: Senna's debut, titles for Schumacher and Alonso, 50 wins. Which team should be next? #LapRadar #Alpine #F1 #Formula1 #history",
+ "slug": "alpine-team-history"
+}
