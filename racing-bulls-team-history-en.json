@@ -1,0 +1,66 @@
+{
+ "id": "racing-bulls-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.38,
+   "say": "Episode eight of our team series. Racing Bulls: the team from Faenza in Italy that has had five names."
+  },
+  {
+   "start": 6.38,
+   "dur": 5.86,
+   "say": "It began with Giancarlo Minardi. His Faenza team debuted in Brazil in 1985 with just one car."
+  },
+  {
+   "start": 12.24,
+   "dur": 5.12,
+   "say": "Minardi was a team for rookies. In 2001 Fernando Alonso started his career here."
+  },
+  {
+   "start": 17.36,
+   "dur": 7.69,
+   "say": "In 2002 Mark Webber scored points in his very first race, at home in Australia. They were the team's only points that season."
+  },
+  {
+   "start": 25.05,
+   "dur": 5.41,
+   "say": "Then the owner of Red Bull bought the team and it became Toro Rosso, the junior team."
+  },
+  {
+   "start": 30.46,
+   "dur": 5.35,
+   "say": "Two years later, a miracle: Sebastian Vettel took pole and won in the rain at Monza."
+  },
+  {
+   "start": 35.81,
+   "dur": 6.15,
+   "say": "In 2015 Max Verstappen made his debut here at seventeen, the youngest driver in Formula 1 history."
+  },
+  {
+   "start": 41.96,
+   "dur": 5.06,
+   "say": "From 2020 it was AlphaTauri, and that same year Pierre Gasly also won at Monza."
+  },
+  {
+   "start": 47.02,
+   "dur": 2.84,
+   "say": "Then came RB and, finally, Racing Bulls."
+  },
+  {
+   "start": 49.86,
+   "dur": 9.81,
+   "say": "When Isack Hadjar reached the podium in 2025, it was only the team's sixth podium in forty years. But Vettel, Ricciardo, Verstappen and Albon all came through it."
+  },
+  {
+   "start": 59.67,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Racing Bulls story: five names, one Faenza team",
+ "caption": "Team stories, episode 8: Racing Bulls. Minardi, Toro Rosso, AlphaTauri, RB and Racing Bulls: Alonso's debut, Vettel's Monza win and Verstappen at 17. Which team should be next? #LapRadar #RacingBulls #F1 #Formula1 #history",
+ "slug": "racing-bulls-team-history"
+}
