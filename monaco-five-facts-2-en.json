@@ -1,0 +1,46 @@
+{
+ "id": "monaco-five-facts-2",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.49,
+   "say": "This week LapRadar League races in Monaco. Five facts about the most famous street circuit in Formula 1."
+  },
+  {
+   "start": 6.49,
+   "dur": 11.92,
+   "say": "Three point three three seven kilometres, the shortest lap on the calendar. So the race is only about two hundred and sixty kilometres, the one exception to the three hundred and five kilometre rule."
+  },
+  {
+   "start": 18.41,
+   "dur": 6.21,
+   "say": "The Fairmont hairpin is the slowest corner of the season, taken at under fifty kilometres per hour."
+  },
+  {
+   "start": 24.62,
+   "dur": 6.89,
+   "say": "Right after it comes the only tunnel in Formula 1. The kink inside is taken at more than two hundred and sixty."
+  },
+  {
+   "start": 31.51,
+   "dur": 5.81,
+   "say": "Ayrton Senna has won the most in Monaco, six times, five of them in a row from 1989 to 1993."
+  },
+  {
+   "start": 37.32,
+   "dur": 4.95,
+   "say": "The first race was held in 1929. William Grover-Williams won it in a Bugatti."
+  },
+  {
+   "start": 42.27,
+   "dur": 7.29,
+   "say": "Drive Monaco in LapRadar League: narrow streets, the tunnel and a harbour full of yachts. Free, right in your browser."
+  }
+ ],
+ "title": "Monaco: 5 facts about F1's most famous track",
+ "caption": "Monaco: the shortest lap, the slowest corner, the only tunnel, 6 wins for Senna and the first race in 1929. This week LapRadar League races in Monaco, free in your browser #LapRadar #F1 #Monaco #MonacoGP #SimRacing",
+ "slug": "monaco-five-facts-2"
+}
