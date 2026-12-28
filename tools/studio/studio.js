@@ -1511,7 +1511,8 @@ function hqWorld(w, refs, tr) {
   const asp = hqAsphalt(); asp.repeat.set(1, 1);
   refs.asphalt.material = new THREE.MeshStandardMaterial({ color: T.asphalt, map: asp, roughnessMap: asp, roughness: day ? 0.85 : 0.62, metalness: 0, envMapIntensity: day ? 0.4 : 0.75 }); refs.asphalt.material.color.multiplyScalar(day ? 1.5 : 1.9);
   refs.runoff.material = new THREE.MeshStandardMaterial({ color: street ? '#6e6d70' : T.runoff, map: hqConcrete(), roughness: 0.92, envMapIntensity: 0.3 });
-  refs.ground.material = new THREE.MeshStandardMaterial({ color: T.ground, roughness: 1, envMapIntensity: 0.2 });
+  // городская трасса: земля между дорогой и стеной — серый асфальт/бетон, а не трава
+  refs.ground.material = new THREE.MeshStandardMaterial({ color: street ? '#77757a' : T.ground, map: street ? hqConcrete() : null, roughness: 1, envMapIntensity: 0.2 });
   refs.lines.forEach(m => { m.material = new THREE.MeshStandardMaterial({ color: '#f2f2ee', roughness: 0.45, envMapIntensity: 0.6 }); m.receiveShadow = true; });
   refs.kerbs.forEach(m => { m.geometry.computeVertexNormals(); m.material = new THREE.MeshStandardMaterial({ vertexColors: true, side: THREE.DoubleSide, roughness: 0.5, envMapIntensity: 0.7 }); m.receiveShadow = true; });
   [refs.asphalt, refs.runoff, refs.ground].forEach(m => { m.receiveShadow = true; });
@@ -2761,7 +2762,7 @@ function cinWorld(w, refs, tr) {
   const gc = cinGrassCanvas(), gt = cinTex(gc), gn = cinNormal(gc, 3);
   const grass = (rep, base = '#ffffff') => { const t = gt.clone(), n = gn.clone(); t.repeat.set(rep[0], rep[1]); n.repeat.set(rep[0], rep[1]); t.needsUpdate = n.needsUpdate = true;
     return cinMacro(new THREE.MeshStandardMaterial({ color: base, map: t, normalMap: n, normalScale: new THREE.Vector2(0.8, 0.8), roughness: 0.97, metalness: 0, envMapIntensity: 0.45 }), 0.008, 0.28); };
-  if (!night) {   /* ночью (пустыня, город) обочины и земля остаются из HQ */
+  if (!night && !w.hq?.street) {   /* ночью (пустыня, город) и на городской трассе (Монако днём) обочины и земля остаются из HQ: серый бетон, не трава */
   refs.runoff.material = grass([10, 1], '#f2f6e8');   /* лента ±24 м: u поперёк (48 м), v вдоль по 48 м */
   refs.runoff.material.map.repeat.set(10, 10); refs.runoff.material.normalMap.repeat.set(10, 10);
   refs.ground.material = grass([5000, 5000], '#e6ecd8'); refs.ground.position.y = -0.6; }

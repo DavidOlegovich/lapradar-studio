@@ -1,10 +1,10 @@
-# Монако: 5 фактов, промо недели LapRadar League в Монако (выпуск 28.12.2026). Факты, по два источника:
+# Монако: 5 фактов, промо недели LapRadar League в Монако (выпуск 28.12.2026, v2: город, без травы у дороги). Факты, по два источника:
 # 3,337 км, самая короткая трасса календаря, 78 кругов, ~260 км, единственное исключение из 305 км (Mercedes-AMG F1, Williams F1, Motorsport.com);
 # шпилька Fairmont самый медленный поворот сезона, меньше 50 км/ч (Pirelli, Mercedes-AMG F1 45–48 км/ч, Williams ~30 mph);
 # единственный тоннель в F1, изгиб в нём быстрее 260 км/ч (Pirelli, Williams F1, Wikipedia); Сенна 6 побед, 5 подряд 1989–1993 (Wikipedia, Motorsport.com, Sportskeeda);
 # первая гонка 14.04.1929, победил William Grover-Williams на Bugatti (Motorsport.com, Autosport, Ferrari). Игровое Монако: LapRadar 27.12.
 VIDEO = {
- "slug": "monaco-five-facts",
+ "slug": "monaco-five-facts-2",
  "track": "monaco",
  "theme": "day",
  "hq": {
@@ -22,7 +22,8 @@ VIDEO = {
     "#f3f4f6"
    ]
   ],
-  "lampFade": True
+  "lampFade": True,
+  "street": True
  },
  "look": "cinema",
  "titles": {
@@ -375,5 +376,6 @@ VIDEO = {
  "captions": {
   "ru": "Монако: самый короткий круг, самый медленный поворот, единственный тоннель, 6 побед Сенны и первая гонка в 1929. Эту неделю гоняем Монако в LapRadar League, бесплатно в браузере #LapRadar #F1 #Monaco #MonacoGP #SimRacing",
   "en": "Monaco: the shortest lap, the slowest corner, the only tunnel, 6 wins for Senna and the first race in 1929. This week LapRadar League races in Monaco, free in your browser #LapRadar #F1 #Monaco #MonacoGP #SimRacing"
- }
+ },
+ "city": True
 }
