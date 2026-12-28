@@ -1,0 +1,46 @@
+{
+ "id": "lapradar-league-spa-results",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.32,
+   "say": "Spa week is over. Let's see who took week four of LapRadar League."
+  },
+  {
+   "start": 4.32,
+   "dur": 7.52,
+   "say": "Philippe won with a one thirty-eight point five three three, on a phone again. Vegas, Suzuka and Spa: three wins in a row."
+  },
+  {
+   "start": 11.84,
+   "dur": 6.78,
+   "say": "Shevtsov was second. He found more than three tenths late in the week, but ended up less than a second short."
+  },
+  {
+   "start": 18.62,
+   "dur": 3.98,
+   "say": "riincxd was third, a new name on the LapRadar League podium."
+  },
+  {
+   "start": 22.6,
+   "dur": 3.35,
+   "say": "Mika, third at Suzuka, finished fourth this time."
+  },
+  {
+   "start": 25.950000000000003,
+   "dur": 7.92,
+   "say": "Now it's Monaco: narrow streets, the climb to the Casino, the tunnel and a harbour full of yachts. The walls are very close here."
+  },
+  {
+   "start": 33.870000000000005,
+   "dur": 5.06,
+   "say": "Free, right in your browser. Go to LapRadar and try to stop Philippe in Monaco."
+  }
+ ],
+ "title": "LapRadar League: Spa results, Monaco is open",
+ "caption": "Spa is done. Philippe won a third week in a row, on a phone again. Shevtsov was second, 0.967 seconds back, and riincxd third. Now it's Monaco until next Monday, free in your browser #LapRadar #F1 #Monaco #SimRacing #F1Game",
+ "slug": "lapradar-league-spa-results"
+}
