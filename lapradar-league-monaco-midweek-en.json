@@ -1,0 +1,46 @@
+{
+ "id": "lapradar-league-monaco-midweek",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.75,
+   "say": "Half of Monaco week is done. Let's see who leads on the narrowest track in LapRadar League."
+  },
+  {
+   "start": 5.75,
+   "dur": 7.06,
+   "say": "Philippe leads with a fifty-nine point three two five, on a phone again. He has won the last three weeks in a row."
+  },
+  {
+   "start": 12.809999999999999,
+   "dur": 6.49,
+   "say": "Shevtsov is just over half a second behind. At Spa the gap was almost a second, so this fight is closer."
+  },
+  {
+   "start": 19.299999999999997,
+   "dur": 4.15,
+   "say": "Artem is third, and he has been on the podium before, in Vegas."
+  },
+  {
+   "start": 23.449999999999996,
+   "dur": 3.46,
+   "say": "The week runs until Monday, so there is still time."
+  },
+  {
+   "start": 26.909999999999997,
+   "dur": 6.44,
+   "say": "Narrow streets, the tunnel and the climb to the Casino: in Monaco every touch of the wall costs tenths."
+  },
+  {
+   "start": 33.349999999999994,
+   "dur": 4.49,
+   "say": "Free, right in your browser. Go to LapRadar and try to beat Philippe."
+  }
+ ],
+ "title": "LapRadar League: Monaco, midweek",
+ "caption": "Midweek in Monaco. Philippe leads again with a 59.325 on a phone. Shevtsov is only 0.550 back and Artem is third. There's still time until Monday, play in your browser #LapRadar #F1 #Monaco #SimRacing #F1Game",
+ "slug": "lapradar-league-monaco-midweek"
+}
