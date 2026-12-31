@@ -1,0 +1,46 @@
+{
+ "id": "lapradar-league-2026-year",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.98,
+   "say": "It is the last day of the year, so let's look back at LapRadar League. Five weeks, five tracks."
+  },
+  {
+   "start": 5.98,
+   "dur": 6.04,
+   "say": "Yas Marina, Las Vegas, Suzuka, Spa and Monaco. Fourteen drivers set times over those five weeks."
+  },
+  {
+   "start": 12.02,
+   "dur": 5.58,
+   "say": "Shevtsov won the first week at Yas Marina and became the league's first weekly champion."
+  },
+  {
+   "start": 17.6,
+   "dur": 6.04,
+   "say": "Then Philippe arrived and won three weeks in a row: Vegas, Suzuka and Spa. All three on a phone."
+  },
+  {
+   "start": 23.64,
+   "dur": 10.32,
+   "say": "And Shevtsov has been on the podium every week, five out of five. Right now he leads in Monaco with a fifty-eight point eight four two, half a second faster than Philippe."
+  },
+  {
+   "start": 33.96,
+   "dur": 4.38,
+   "say": "Monaco week ends on Monday. Who will start the new year with a win?"
+  },
+  {
+   "start": 38.34,
+   "dur": 5.98,
+   "say": "Happy New Year! Thanks to everyone who raced with us. Free, right in your browser, on LapRadar."
+  }
+ ],
+ "title": "LapRadar League: 2026 in review",
+ "caption": "LapRadar League 2026 in review. Five weeks: Yas Marina, Vegas, Suzuka, Spa and Monaco. Philippe won three weeks in a row, Shevtsov was on the podium every week and now leads in Monaco. Happy New Year and see you on track #LapRadar #F1 #SimRacing #F1Game #HappyNewYear",
+ "slug": "lapradar-league-2026-year"
+}
