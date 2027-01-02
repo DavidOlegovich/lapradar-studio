@@ -1,0 +1,56 @@
+{
+ "id": "cadillac-team-history",
+ "lang": "en",
+ "variant": "tall",
+ "fps": 30,
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 6.66,
+   "say": "Episode eleven of our team series. Cadillac: the newest team in Formula 1 and its first, very tough season."
+  },
+  {
+   "start": 6.66,
+   "dur": 6.26,
+   "say": "In 2026 Cadillac became the eleventh team on the grid, the first completely new entrant in a decade."
+  },
+  {
+   "start": 12.92,
+   "dur": 7.18,
+   "say": "It signed two experienced drivers, Valtteri Bottas and Sergio Perez. Between them they have sixteen Grand Prix wins."
+  },
+  {
+   "start": 20.1,
+   "dur": 6.66,
+   "say": "In the first race, in Australia, Perez finished sixteenth and Bottas retired with a steering wheel problem."
+  },
+  {
+   "start": 26.76,
+   "dur": 7.35,
+   "say": "The best result of the year came as early as round two: thirteenth for Bottas in China. The team never finished higher."
+  },
+  {
+   "start": 34.11,
+   "dur": 6.84,
+   "say": "The first year ended with zero points, last place in the constructors' championship and seventeen retirements."
+  },
+  {
+   "start": 40.95,
+   "dur": 5.98,
+   "say": "During the season the original team principal, Graeme Lowdon, was replaced by Marcin Budkowski."
+  },
+  {
+   "start": 46.93000000000001,
+   "dur": 5.24,
+   "say": "Bottas and Perez both stay for 2027. Now there is only one goal: the first points."
+  },
+  {
+   "start": 52.17000000000001,
+   "dur": 5.46,
+   "say": "Which team should we cover next? Tell us in the comments. More motorsport on LapRadar."
+  }
+ ],
+ "title": "The Cadillac story: a newcomer's first year",
+ "caption": "Team stories, episode 11: Cadillac. The eleventh team, Bottas and Perez, a best result of 13th and zero points in year one. What do you expect from them in 2027? #LapRadar #CadillacF1 #F1 #Formula1 #history",
+ "slug": "cadillac-team-history"
+}
